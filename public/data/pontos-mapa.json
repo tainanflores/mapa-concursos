@@ -886,6 +886,27 @@
         "inscricaoFim": "2026-11-25"
       },
       {
+        "id": "saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354:5300108",
+        "concursoId": "saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
+        "codigoIbge": 5300108,
+        "cidade": "Brasília",
+        "uf": "DF",
+        "latitude": -15.7795,
+        "longitude": -47.9297,
+        "tipoLocalidade": "prova",
+        "confiancaLocalidade": "media",
+        "contextoLocalidade": "A prova objetiva está prevista para 17 de janeiro de 2027, em Belém (PA), Brasília (DF), Belo Horizonte (MG), Curitiba (PR), Goiânia (GO), Recife (PE) e São Paulo (SP), conforme a escolha do candidato na inscrição.",
+        "orgao": "Ministério da Saúde",
+        "titulo": "SAA MS abre processo seletivo com salários de até R$ 10.354,29",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
+        "vagas": 300,
+        "salarioMaximo": 10354.29,
+        "inscricaoTexto": "14/12/2026",
+        "inscricaoFim": "2026-12-14"
+      },
+      {
         "id": "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao:5300108",
         "concursoId": "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
         "codigoIbge": 5300108,
@@ -905,27 +926,6 @@
         "salarioMaximo": 14972.56,
         "inscricaoTexto": "23/11 a17/12/2026",
         "inscricaoFim": "2026-12-17"
-      },
-      {
-        "id": "saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354:5300108",
-        "concursoId": "saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
-        "codigoIbge": 5300108,
-        "cidade": "Brasília",
-        "uf": "DF",
-        "latitude": -15.7795,
-        "longitude": -47.9297,
-        "tipoLocalidade": "prova",
-        "confiancaLocalidade": "media",
-        "contextoLocalidade": "A prova objetiva está prevista para 17 de janeiro de 2027, em Belém (PA), Brasília (DF), Belo Horizonte (MG), Curitiba (PR), Goiânia (GO), Recife (PE) e São Paulo (SP), conforme a escolha do candidato na inscrição.",
-        "orgao": "SAA MS - Subsecretaria de Assuntos Administrativos do Ministério da Saúde",
-        "titulo": "SAA MS abre processo seletivo com salários de até R$ 10.354,29",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
-        "vagas": 300,
-        "salarioMaximo": 10354.29,
-        "inscricaoTexto": "14/12/2026",
-        "inscricaoFim": "2026-12-14"
       },
       {
         "id": "abdi-df-processo-seletivo-abre-vagas-para-analistas-de-produtividade-e-inovacao:5300108",
@@ -971,6 +971,37 @@
       }
     ],
     "totalConcursos": 5
+  },
+  {
+    "codigoIbge": 3200201,
+    "cidade": "Alegre",
+    "uf": "ES",
+    "latitude": -20.758,
+    "longitude": -41.5382,
+    "concursos": [
+      {
+        "id": "fafia-es-abre-processos-seletivos-para-docentes-e-agentes-administrativos:3200201",
+        "concursoId": "fafia-es-abre-processos-seletivos-para-docentes-e-agentes-administrativos",
+        "codigoIbge": 3200201,
+        "cidade": "Alegre",
+        "uf": "ES",
+        "latitude": -20.758,
+        "longitude": -41.5382,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "FAFIA - Faculdade de Filosofia, Ciências e Letras de Alegre — FAFIA - ES abre processos seletivos para docentes e agentes administrativos",
+        "orgao": "FAFIA - Faculdade de Filosofia, Ciências e Letras de Alegre",
+        "titulo": "FAFIA - ES abre processos seletivos para docentes e agentes administrativos",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/fafia-es-abre-processos-seletivos-para-docentes-e-agentes-administrativos",
+        "vagas": 10,
+        "salarioMaximo": 1621,
+        "inscricaoTexto": "23 a25/11/2026",
+        "inscricaoFim": "2026-11-25"
+      }
+    ],
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3200409,
@@ -2388,7 +2419,7 @@
         "tipoLocalidade": "prova",
         "confiancaLocalidade": "media",
         "contextoLocalidade": "A prova objetiva está prevista para 17 de janeiro de 2027, em Belém (PA), Brasília (DF), Belo Horizonte (MG), Curitiba (PR), Goiânia (GO), Recife (PE) e São Paulo (SP), conforme a escolha do candidato na inscrição.",
-        "orgao": "SAA MS - Subsecretaria de Assuntos Administrativos do Ministério da Saúde",
+        "orgao": "Ministério da Saúde",
         "titulo": "SAA MS abre processo seletivo com salários de até R$ 10.354,29",
         "status": "aberto",
         "tipoSelecao": "processo_seletivo",
@@ -3218,27 +3249,6 @@
     "longitude": -43.9639,
     "concursos": [
       {
-        "id": "prefeitura-de-ibertioga-mg-abre-processo-seletivo-com-salarios-de-ate-15479:3129400",
-        "concursoId": "prefeitura-de-ibertioga-mg-abre-processo-seletivo-com-salarios-de-ate-15479",
-        "codigoIbge": 3129400,
-        "cidade": "Ibertioga",
-        "uf": "MG",
-        "latitude": -21.433,
-        "longitude": -43.9639,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Ibertioga — Prefeitura de Ibertioga - MG abre processo seletivo com salários de até R$ 15.479,20",
-        "orgao": "Prefeitura de Ibertioga",
-        "titulo": "Prefeitura de Ibertioga - MG abre processo seletivo com salários de até R$ 15.479,20",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ibertioga-mg-abre-processo-seletivo-com-salarios-de-ate-15479",
-        "vagas": 47,
-        "salarioMaximo": 15479.2,
-        "inscricaoTexto": "20/11/2026",
-        "inscricaoFim": "2026-11-20"
-      },
-      {
         "id": "prefeitura-de-ibertioga-mg-abre-selecao-para-operadores-de-maquinas-e-tratoristas:3129400",
         "concursoId": "prefeitura-de-ibertioga-mg-abre-selecao-para-operadores-de-maquinas-e-tratoristas",
         "codigoIbge": 3129400,
@@ -3260,7 +3270,7 @@
         "inscricaoFim": "2026-11-23"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3130903,
@@ -3601,27 +3611,6 @@
         "inscricaoFim": "2026-11-25"
       },
       {
-        "id": "prefeitura-de-leopoldina-mg-abre-selecao-com-salarios-de-ate-4462:3138401",
-        "concursoId": "prefeitura-de-leopoldina-mg-abre-selecao-com-salarios-de-ate-4462",
-        "codigoIbge": 3138401,
-        "cidade": "Leopoldina",
-        "uf": "MG",
-        "latitude": -21.5296,
-        "longitude": -42.6421,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Leopoldina — Prefeitura de Leopoldina - MG abre seleção com salários de até R$ 4.462,11",
-        "orgao": "Prefeitura de Leopoldina",
-        "titulo": "Prefeitura de Leopoldina - MG abre seleção com salários de até R$ 4.462,11",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-leopoldina-mg-abre-selecao-com-salarios-de-ate-4462",
-        "vagas": 9,
-        "salarioMaximo": 4462.11,
-        "inscricaoTexto": "20/11/2026",
-        "inscricaoFim": "2026-11-20"
-      },
-      {
         "id": "prefeitura-de-leopoldina-mg-abre-processo-seletivo-para-medico-veterinario:3138401",
         "concursoId": "prefeitura-de-leopoldina-mg-abre-processo-seletivo-para-medico-veterinario",
         "codigoIbge": 3138401,
@@ -3643,7 +3632,7 @@
         "inscricaoFim": "2026-12-04"
       }
     ],
-    "totalConcursos": 3
+    "totalConcursos": 2
   },
   {
     "codigoIbge": 3138682,
@@ -4530,37 +4519,6 @@
         "salarioMaximo": 4786.59,
         "inscricaoTexto": "17/12/2026",
         "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 3162955,
-    "cidade": "São José da Lapa",
-    "uf": "MG",
-    "latitude": -19.6971,
-    "longitude": -43.9586,
-    "concursos": [
-      {
-        "id": "prefeitura-de-sao-jose-da-lapa-mg-abre-processo-seletivo-com-8-vagas-e-cadastro-de-reserva:3162955",
-        "concursoId": "prefeitura-de-sao-jose-da-lapa-mg-abre-processo-seletivo-com-8-vagas-e-cadastro-de-reserva",
-        "codigoIbge": 3162955,
-        "cidade": "São José da Lapa",
-        "uf": "MG",
-        "latitude": -19.6971,
-        "longitude": -43.9586,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de São José da Lapa — Prefeitura de São José da Lapa - MG abre processo seletivo com 8 vagas e cadastro de reserva",
-        "orgao": "Prefeitura de São José da Lapa",
-        "titulo": "Prefeitura de São José da Lapa - MG abre processo seletivo com 8 vagas e cadastro de reserva",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-da-lapa-mg-abre-processo-seletivo-com-8-vagas-e-cadastro-de-reserva",
-        "vagas": 8,
-        "salarioMaximo": 2931.8,
-        "inscricaoTexto": "20/11/2026",
-        "inscricaoFim": "2026-11-20"
       }
     ],
     "totalConcursos": 1
@@ -6000,7 +5958,7 @@
         "tipoLocalidade": "prova",
         "confiancaLocalidade": "media",
         "contextoLocalidade": "A prova objetiva está prevista para 17 de janeiro de 2027, em Belém (PA), Brasília (DF), Belo Horizonte (MG), Curitiba (PR), Goiânia (GO), Recife (PE) e São Paulo (SP), conforme a escolha do candidato na inscrição.",
-        "orgao": "SAA MS - Subsecretaria de Assuntos Administrativos do Ministério da Saúde",
+        "orgao": "Ministério da Saúde",
         "titulo": "SAA MS abre processo seletivo com salários de até R$ 10.354,29",
         "status": "aberto",
         "tipoSelecao": "processo_seletivo",
@@ -6009,30 +5967,9 @@
         "salarioMaximo": 10354.29,
         "inscricaoTexto": "14/12/2026",
         "inscricaoFim": "2026-12-14"
-      },
-      {
-        "id": "trt-8-pa-ap-publica-edital-de-concurso-para-tecnicos-e-analistas-judiciarios:1501402",
-        "concursoId": "trt-8-pa-ap-publica-edital-de-concurso-para-tecnicos-e-analistas-judiciarios",
-        "codigoIbge": 1501402,
-        "cidade": "Belém",
-        "uf": "PA",
-        "latitude": -1.4554,
-        "longitude": -48.4898,
-        "tipoLocalidade": "prova",
-        "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas objetivas e discursivas estão previstas para o dia 17 de janeiro de 2027, nas cidades de Belém/PA, Marabá/PA, Santarém/PA e Macapá/AP.",
-        "orgao": "TRT 8ª Região - Tribunal Regional do Trabalho da 8ª Região",
-        "titulo": "TRT 8 - PA/AP publica edital de concurso para técnicos e analistas judiciários",
-        "status": "encerrado",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/trt-8-pa-ap-publica-edital-de-concurso-para-tecnicos-e-analistas-judiciarios",
-        "vagas": null,
-        "salarioMaximo": 16040.88,
-        "inscricaoTexto": "05/11/2026",
-        "inscricaoFim": "2026-11-05"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 1504208,
@@ -6061,30 +5998,9 @@
         "salarioMaximo": 2076.4,
         "inscricaoTexto": "28/12/2026",
         "inscricaoFim": "2026-12-28"
-      },
-      {
-        "id": "trt-8-pa-ap-publica-edital-de-concurso-para-tecnicos-e-analistas-judiciarios:1504208",
-        "concursoId": "trt-8-pa-ap-publica-edital-de-concurso-para-tecnicos-e-analistas-judiciarios",
-        "codigoIbge": 1504208,
-        "cidade": "Marabá",
-        "uf": "PA",
-        "latitude": -5.38075,
-        "longitude": -49.1327,
-        "tipoLocalidade": "prova",
-        "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas objetivas e discursivas estão previstas para o dia 17 de janeiro de 2027, nas cidades de Belém/PA, Marabá/PA, Santarém/PA e Macapá/AP.",
-        "orgao": "TRT 8ª Região - Tribunal Regional do Trabalho da 8ª Região",
-        "titulo": "TRT 8 - PA/AP publica edital de concurso para técnicos e analistas judiciários",
-        "status": "encerrado",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/trt-8-pa-ap-publica-edital-de-concurso-para-tecnicos-e-analistas-judiciarios",
-        "vagas": null,
-        "salarioMaximo": 16040.88,
-        "inscricaoTexto": "05/11/2026",
-        "inscricaoFim": "2026-11-05"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 1504422,
@@ -6144,37 +6060,6 @@
         "salarioMaximo": 4723.31,
         "inscricaoTexto": "Prorrogado até29/11/2026",
         "inscricaoFim": "2026-11-29"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 1506807,
-    "cidade": "Santarém",
-    "uf": "PA",
-    "latitude": -2.43849,
-    "longitude": -54.6996,
-    "concursos": [
-      {
-        "id": "trt-8-pa-ap-publica-edital-de-concurso-para-tecnicos-e-analistas-judiciarios:1506807",
-        "concursoId": "trt-8-pa-ap-publica-edital-de-concurso-para-tecnicos-e-analistas-judiciarios",
-        "codigoIbge": 1506807,
-        "cidade": "Santarém",
-        "uf": "PA",
-        "latitude": -2.43849,
-        "longitude": -54.6996,
-        "tipoLocalidade": "prova",
-        "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas objetivas e discursivas estão previstas para o dia 17 de janeiro de 2027, nas cidades de Belém/PA, Marabá/PA, Santarém/PA e Macapá/AP.",
-        "orgao": "TRT 8ª Região - Tribunal Regional do Trabalho da 8ª Região",
-        "titulo": "TRT 8 - PA/AP publica edital de concurso para técnicos e analistas judiciários",
-        "status": "encerrado",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/trt-8-pa-ap-publica-edital-de-concurso-para-tecnicos-e-analistas-judiciarios",
-        "vagas": null,
-        "salarioMaximo": 16040.88,
-        "inscricaoTexto": "05/11/2026",
-        "inscricaoFim": "2026-11-05"
       }
     ],
     "totalConcursos": 1
@@ -6366,37 +6251,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 2507101,
-    "cidade": "Itapororoca",
-    "uf": "PB",
-    "latitude": -6.82374,
-    "longitude": -35.2406,
-    "concursos": [
-      {
-        "id": "prefeitura-de-itapororoca-pb-abre-concurso-com-salarios-de-ate-10000:2507101",
-        "concursoId": "prefeitura-de-itapororoca-pb-abre-concurso-com-salarios-de-ate-10000",
-        "codigoIbge": 2507101,
-        "cidade": "Itapororoca",
-        "uf": "PB",
-        "latitude": -6.82374,
-        "longitude": -35.2406,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Itapororoca — Prefeitura de Itapororoca - PB abre concurso com salários de até R$ 10.000,00",
-        "orgao": "Prefeitura de Itapororoca",
-        "titulo": "Prefeitura de Itapororoca - PB abre concurso com salários de até R$ 10.000,00",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapororoca-pb-abre-concurso-com-salarios-de-ate-10000",
-        "vagas": 175,
-        "salarioMaximo": 10000,
-        "inscricaoTexto": "20/11/2026",
-        "inscricaoFim": "2026-11-20"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 2507507,
     "cidade": "João Pessoa",
     "uf": "PB",
@@ -6578,6 +6432,37 @@
         "salarioMaximo": 3651,
         "inscricaoTexto": "29/11/2026",
         "inscricaoFim": "2026-11-29"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 2601102,
+    "cidade": "Araripina",
+    "uf": "PE",
+    "latitude": -7.57073,
+    "longitude": -40.494,
+    "concursos": [
+      {
+        "id": "prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos:2601102",
+        "concursoId": "prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos",
+        "codigoIbge": 2601102,
+        "cidade": "Araripina",
+        "uf": "PE",
+        "latitude": -7.57073,
+        "longitude": -40.494,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Araripina — Prefeitura de Araripina - PE abre 1.099 vagas em processos seletivos",
+        "orgao": "Prefeitura de Araripina",
+        "titulo": "Prefeitura de Araripina - PE abre 1.099 vagas em processos seletivos",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos",
+        "vagas": 1099,
+        "salarioMaximo": 16100,
+        "inscricaoTexto": "23/11 a06/12/2026",
+        "inscricaoFim": "2026-12-06"
       }
     ],
     "totalConcursos": 1
@@ -7366,7 +7251,7 @@
         "tipoLocalidade": "prova",
         "confiancaLocalidade": "media",
         "contextoLocalidade": "A prova objetiva está prevista para 17 de janeiro de 2027, em Belém (PA), Brasília (DF), Belo Horizonte (MG), Curitiba (PR), Goiânia (GO), Recife (PE) e São Paulo (SP), conforme a escolha do candidato na inscrição.",
-        "orgao": "SAA MS - Subsecretaria de Assuntos Administrativos do Ministério da Saúde",
+        "orgao": "Ministério da Saúde",
         "titulo": "SAA MS abre processo seletivo com salários de até R$ 10.354,29",
         "status": "aberto",
         "tipoSelecao": "processo_seletivo",
@@ -7375,27 +7260,6 @@
         "salarioMaximo": 10354.29,
         "inscricaoTexto": "14/12/2026",
         "inscricaoFim": "2026-12-14"
-      },
-      {
-        "id": "prefeitura-de-curitiba-pr-retifica-concursos-publicos-com-vagas-imediatas-e-cadastro-de-reserva:4106902",
-        "concursoId": "prefeitura-de-curitiba-pr-retifica-concursos-publicos-com-vagas-imediatas-e-cadastro-de-reserva",
-        "codigoIbge": 4106902,
-        "cidade": "Curitiba",
-        "uf": "PR",
-        "latitude": -25.4195,
-        "longitude": -49.2646,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "PMC - Prefeitura de Curitiba — Prefeitura de Curitiba - PR retifica concursos públicos com vagas imediatas e cadastro de reserva",
-        "orgao": "PMC - Prefeitura de Curitiba",
-        "titulo": "Prefeitura de Curitiba - PR retifica concursos públicos com vagas imediatas e cadastro de reserva",
-        "status": "encerrado",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-curitiba-pr-retifica-concursos-publicos-com-vagas-imediatas-e-cadastro-de-reserva",
-        "vagas": 348,
-        "salarioMaximo": 14117.18,
-        "inscricaoTexto": "05/11/2026",
-        "inscricaoFim": "2026-11-05"
       },
       {
         "id": "unespar-pr-abre-processo-seletivo-para-agente-universitario-profissional:4106902",
@@ -7419,7 +7283,7 @@
         "inscricaoFim": "2026-11-30"
       }
     ],
-    "totalConcursos": 3
+    "totalConcursos": 2
   },
   {
     "codigoIbge": 4107009,
@@ -9074,27 +8938,6 @@
         "inscricaoFim": "2026-12-04"
       },
       {
-        "id": "prefeitura-de-porto-alegre-rs-publica-concurso-publico-com-salarios-de-ate-9135:4314902",
-        "concursoId": "prefeitura-de-porto-alegre-rs-publica-concurso-publico-com-salarios-de-ate-9135",
-        "codigoIbge": 4314902,
-        "cidade": "Porto Alegre",
-        "uf": "RS",
-        "latitude": -30.0318,
-        "longitude": -51.2065,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Porto Alegre — Prefeitura de Porto Alegre - RS publica concurso público com salários de até R$ 9.135,44",
-        "orgao": "Prefeitura de Porto Alegre",
-        "titulo": "Prefeitura de Porto Alegre - RS publica concurso público com salários de até R$ 9.135,44",
-        "status": "encerrado",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-alegre-rs-publica-concurso-publico-com-salarios-de-ate-9135",
-        "vagas": 19,
-        "salarioMaximo": 9135.44,
-        "inscricaoTexto": "05/11/2026",
-        "inscricaoFim": "2026-11-05"
-      },
-      {
         "id": "prefeitura-de-porto-alegre-rs-abre-selecao-para-programa-de-residencia-tecnico-superior:4314902",
         "concursoId": "prefeitura-de-porto-alegre-rs-abre-selecao-para-programa-de-residencia-tecnico-superior",
         "codigoIbge": 4314902,
@@ -9116,7 +8959,7 @@
         "inscricaoFim": "2026-12-14"
       }
     ],
-    "totalConcursos": 4
+    "totalConcursos": 3
   },
   {
     "codigoIbge": 4315149,
@@ -9508,37 +9351,6 @@
         "salarioMaximo": 2903.27,
         "inscricaoTexto": "20/12/2026",
         "inscricaoFim": "2026-12-20"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 4201273,
-    "cidade": "Arabutã",
-    "uf": "SC",
-    "latitude": -27.1587,
-    "longitude": -52.1423,
-    "concursos": [
-      {
-        "id": "cmdca-de-arabuta-sc-prorroga-inscricoes-de-processo-para-escolha-suplementar-de-conselheiro-tutelar:4201273",
-        "concursoId": "cmdca-de-arabuta-sc-prorroga-inscricoes-de-processo-para-escolha-suplementar-de-conselheiro-tutelar",
-        "codigoIbge": 4201273,
-        "cidade": "Arabutã",
-        "uf": "SC",
-        "latitude": -27.1587,
-        "longitude": -52.1423,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Conselho Tutelar de Arabutã — CMDCA de Arabutã - SC prorroga inscrições de processo para escolha suplementar de conselheiro tutelar",
-        "orgao": "Conselho Tutelar de Arabutã",
-        "titulo": "CMDCA de Arabutã - SC prorroga inscrições de processo para escolha suplementar de conselheiro tutelar",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/cmdca-de-arabuta-sc-prorroga-inscricoes-de-processo-para-escolha-suplementar-de-conselheiro-tutelar",
-        "vagas": 1,
-        "salarioMaximo": 2735.45,
-        "inscricaoTexto": "Prorrogado até20/11/2026",
-        "inscricaoFim": "2026-11-20"
       }
     ],
     "totalConcursos": 1
@@ -10031,37 +9843,6 @@
     "totalConcursos": 3
   },
   {
-    "codigoIbge": 4205209,
-    "cidade": "Erval Velho",
-    "uf": "SC",
-    "latitude": -27.2743,
-    "longitude": -51.443,
-    "concursos": [
-      {
-        "id": "camara-de-erval-velho-sc-abre-concurso-publico-com-salarios-de-ate-6497:4205209",
-        "concursoId": "camara-de-erval-velho-sc-abre-concurso-publico-com-salarios-de-ate-6497",
-        "codigoIbge": 4205209,
-        "cidade": "Erval Velho",
-        "uf": "SC",
-        "latitude": -27.2743,
-        "longitude": -51.443,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Câmara de Vereadores de Erval Velho — Câmara de Erval Velho - SC abre concurso público com salários de até R$ 6.497,10",
-        "orgao": "Câmara de Vereadores de Erval Velho",
-        "titulo": "Câmara de Erval Velho - SC abre concurso público com salários de até R$ 6.497,10",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/camara-de-erval-velho-sc-abre-concurso-publico-com-salarios-de-ate-6497",
-        "vagas": 3,
-        "salarioMaximo": 6497.1,
-        "inscricaoTexto": "20/11/2026",
-        "inscricaoFim": "2026-11-20"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 4205308,
     "cidade": "Faxinal dos Guedes",
     "uf": "SC",
@@ -10140,27 +9921,6 @@
         "salarioMaximo": 4546.46,
         "inscricaoTexto": "Prorrogado até22/11/2026",
         "inscricaoFim": "2026-11-22"
-      },
-      {
-        "id": "fahece-sc-abre-vaga-para-assistente-administrativo-i-no-cepon-de-florianopolis:4205407",
-        "concursoId": "fahece-sc-abre-vaga-para-assistente-administrativo-i-no-cepon-de-florianopolis",
-        "codigoIbge": 4205407,
-        "cidade": "Florianópolis",
-        "uf": "SC",
-        "latitude": -27.5945,
-        "longitude": -48.5477,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "FAHECE — FAHECE - SC abre vaga para Assistente Administrativo I no CEPON de Florianópolis",
-        "orgao": "FAHECE",
-        "titulo": "FAHECE - SC abre vaga para Assistente Administrativo I no CEPON de Florianópolis",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/fahece-sc-abre-vaga-para-assistente-administrativo-i-no-cepon-de-florianopolis",
-        "vagas": 1,
-        "salarioMaximo": 2519.21,
-        "inscricaoTexto": "20/11/2026",
-        "inscricaoFim": "2026-11-20"
       },
       {
         "id": "fahece-sc-abre-processo-seletivo-para-cargo-de-farmaceutico-em-florianopolis:4205407",
@@ -10268,7 +10028,7 @@
         "inscricaoFim": "2026-11-26"
       }
     ],
-    "totalConcursos": 8
+    "totalConcursos": 7
   },
   {
     "codigoIbge": 4205506,
@@ -12297,27 +12057,6 @@
         "inscricaoFim": "2026-12-14"
       },
       {
-        "id": "setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428:3509502",
-        "concursoId": "setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428",
-        "codigoIbge": 3509502,
-        "cidade": "Campinas",
-        "uf": "SP",
-        "latitude": -22.9053,
-        "longitude": -47.0659,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "SETEC - Serviços Técnicos Gerais de Campinas — SETEC Campinas - SP abre concurso público com salários de até R$ 10.428,05",
-        "orgao": "SETEC - Serviços Técnicos Gerais de Campinas",
-        "titulo": "SETEC Campinas - SP abre concurso público com salários de até R$ 10.428,05",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428",
-        "vagas": 39,
-        "salarioMaximo": 10428.05,
-        "inscricaoTexto": "04/12/2026",
-        "inscricaoFim": "2026-12-04"
-      },
-      {
         "id": "prefeitura-de-campinas-sp-abre-100-vagas-para-guarda-municipal-de-3-classe:3509502",
         "concursoId": "prefeitura-de-campinas-sp-abre-100-vagas-para-guarda-municipal-de-3-classe",
         "codigoIbge": 3509502,
@@ -12337,6 +12076,27 @@
         "salarioMaximo": 3796.61,
         "inscricaoTexto": "25/11/2026 a08/01/2027",
         "inscricaoFim": "2027-01-08"
+      },
+      {
+        "id": "setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428:3509502",
+        "concursoId": "setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428",
+        "codigoIbge": 3509502,
+        "cidade": "Campinas",
+        "uf": "SP",
+        "latitude": -22.9053,
+        "longitude": -47.0659,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "SETEC - Serviços Técnicos Gerais de Campinas — SETEC Campinas - SP abre concurso público com salários de até R$ 10.428,05",
+        "orgao": "SETEC - Serviços Técnicos Gerais de Campinas",
+        "titulo": "SETEC Campinas - SP abre concurso público com salários de até R$ 10.428,05",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428",
+        "vagas": 39,
+        "salarioMaximo": 10428.05,
+        "inscricaoTexto": "04/12/2026",
+        "inscricaoFim": "2026-12-04"
       },
       {
         "id": "setec-campinas-sp-abre-concurso-publico-para-o-cargo-de-procurador:3509502",
@@ -14534,6 +14294,27 @@
         "inscricaoFim": "2026-12-14"
       },
       {
+        "id": "sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070:3550308",
+        "concursoId": "sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070",
+        "codigoIbge": 3550308,
+        "cidade": "São Paulo",
+        "uf": "SP",
+        "latitude": -23.5329,
+        "longitude": -46.6395,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "SP-Águas - Agência de Águas do Estado de São Paulo — SP-Águas - SP abre concurso público com salários de até R$ 12.070,00",
+        "orgao": "SP-Águas - Agência de Águas do Estado de São Paulo",
+        "titulo": "SP-Águas - SP abre concurso público com salários de até R$ 12.070,00",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070",
+        "vagas": 190,
+        "salarioMaximo": 12070,
+        "inscricaoTexto": "17/12/2026",
+        "inscricaoFim": "2026-12-17"
+      },
+      {
         "id": "hfasp-sp-abre-selecao-para-residencia-multiprofissional:3550308",
         "concursoId": "hfasp-sp-abre-selecao-para-residencia-multiprofissional",
         "codigoIbge": 3550308,
@@ -14595,27 +14376,6 @@
         "salarioMaximo": 9365,
         "inscricaoTexto": "24/11/2026",
         "inscricaoFim": "2026-11-24"
-      },
-      {
-        "id": "sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070:3550308",
-        "concursoId": "sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070",
-        "codigoIbge": 3550308,
-        "cidade": "São Paulo",
-        "uf": "SP",
-        "latitude": -23.5329,
-        "longitude": -46.6395,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "SP-Águas - Agência de Águas do Estado de São Paulo — SP-Águas - SP abre concurso público com salários de até R$ 12.070,00",
-        "orgao": "SP-Águas - Agência de Águas do Estado de São Paulo",
-        "titulo": "SP-Águas - SP abre concurso público com salários de até R$ 12.070,00",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070",
-        "vagas": 190,
-        "salarioMaximo": 12070,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       },
       {
         "id": "usp-sp-abre-10-novos-concursos-publicos-para-diversos-cargos:3550308",
@@ -14976,7 +14736,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-urania-sp-abre-concurso-publico-com-salarios-de-ate-4252",
         "vagas": 3,
         "salarioMaximo": 4252.53,
-        "inscricaoTexto": "21/11 a20/12/2026",
+        "inscricaoTexto": "20/12/2026",
         "inscricaoFim": "2026-12-20"
       }
     ],
