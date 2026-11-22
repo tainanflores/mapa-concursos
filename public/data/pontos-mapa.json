@@ -491,30 +491,9 @@
         "salarioMaximo": 14972.56,
         "inscricaoTexto": "23/11 a17/12/2026",
         "inscricaoFim": "2026-12-17"
-      },
-      {
-        "id": "ufba-ba-publica-retificacoes-de-concurso-publico-para-tecnicos-administrativos-em-educacao:2927408",
-        "concursoId": "ufba-ba-publica-retificacoes-de-concurso-publico-para-tecnicos-administrativos-em-educacao",
-        "codigoIbge": 2927408,
-        "cidade": "Salvador",
-        "uf": "BA",
-        "latitude": -12.9718,
-        "longitude": -38.5011,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "O 1º termo de retificação do edital transferiu a lotação de Técnico de Laboratório/Análises Clínicas de Salvador para o campus Vitória da Conquista.",
-        "orgao": "UFBA - Universidade Federal da Bahia",
-        "titulo": "UFBA - BA publica retificações de concurso público para técnicos-administrativos em educação",
-        "status": "encerrado",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/ufba-ba-publica-retificacoes-de-concurso-publico-para-tecnicos-administrativos-em-educacao",
-        "vagas": 147,
-        "salarioMaximo": 5215.39,
-        "inscricaoTexto": "Prorrogado até06/11/2026",
-        "inscricaoFim": "2026-11-06"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 2928406,
@@ -548,6 +527,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 2928901,
+    "cidade": "São Desidério",
+    "uf": "BA",
+    "latitude": -12.3572,
+    "longitude": -44.9769,
+    "concursos": [
+      {
+        "id": "prefeitura-de-sao-desiderio-ba-abre-selecao-com-salarios-de-ate-8032:2928901",
+        "concursoId": "prefeitura-de-sao-desiderio-ba-abre-selecao-com-salarios-de-ate-8032",
+        "codigoIbge": 2928901,
+        "cidade": "São Desidério",
+        "uf": "BA",
+        "latitude": -12.3572,
+        "longitude": -44.9769,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de São Desidério — Prefeitura de São Desidério - BA abre seleção com salários de até R$ 8.032,62",
+        "orgao": "Prefeitura de São Desidério",
+        "titulo": "Prefeitura de São Desidério - BA abre seleção com salários de até R$ 8.032,62",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-desiderio-ba-abre-selecao-com-salarios-de-ate-8032",
+        "vagas": 236,
+        "salarioMaximo": 8032.62,
+        "inscricaoTexto": "26/11/2026",
+        "inscricaoFim": "2026-11-26"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 2931905,
     "cidade": "Tucano",
     "uf": "BA",
@@ -574,37 +584,6 @@
         "salarioMaximo": 3000,
         "inscricaoTexto": "25/11/2026",
         "inscricaoFim": "2026-11-25"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 2933307,
-    "cidade": "Vitória da Conquista",
-    "uf": "BA",
-    "latitude": -14.8615,
-    "longitude": -40.8442,
-    "concursos": [
-      {
-        "id": "ufba-ba-publica-retificacoes-de-concurso-publico-para-tecnicos-administrativos-em-educacao:2933307",
-        "concursoId": "ufba-ba-publica-retificacoes-de-concurso-publico-para-tecnicos-administrativos-em-educacao",
-        "codigoIbge": 2933307,
-        "cidade": "Vitória da Conquista",
-        "uf": "BA",
-        "latitude": -14.8615,
-        "longitude": -40.8442,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "O 1º termo de retificação do edital transferiu a lotação de Técnico de Laboratório/Análises Clínicas de Salvador para o campus Vitória da Conquista.",
-        "orgao": "UFBA - Universidade Federal da Bahia",
-        "titulo": "UFBA - BA publica retificações de concurso público para técnicos-administrativos em educação",
-        "status": "encerrado",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/ufba-ba-publica-retificacoes-de-concurso-publico-para-tecnicos-administrativos-em-educacao",
-        "vagas": 147,
-        "salarioMaximo": 5215.39,
-        "inscricaoTexto": "Prorrogado até06/11/2026",
-        "inscricaoFim": "2026-11-06"
       }
     ],
     "totalConcursos": 1
@@ -1704,37 +1683,6 @@
         "salarioMaximo": 13530,
         "inscricaoTexto": "Reaberto até03/12/2026",
         "inscricaoFim": "2026-12-03"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 5208707,
-    "cidade": "Goiânia",
-    "uf": "GO",
-    "latitude": -16.6864,
-    "longitude": -49.2643,
-    "concursos": [
-      {
-        "id": "tce-go-retifica-concurso-publico-para-tecnicos-de-controle-externo:5208707",
-        "concursoId": "tce-go-retifica-concurso-publico-para-tecnicos-de-controle-externo",
-        "codigoIbge": 5208707,
-        "cidade": "Goiânia",
-        "uf": "GO",
-        "latitude": -16.6864,
-        "longitude": -49.2643,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "A seleção será composta por prova objetiva e por prova discursiva (redação ou estudo de caso, conforme o cargo), com aplicação prevista para o dia 17 de janeiro de 2027, em Goiânia/GO.",
-        "orgao": "TCE - Tribunal de Contas do Estado de Goiás",
-        "titulo": "TCE - GO retifica concurso público para técnicos de controle externo",
-        "status": "encerrado",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/tce-go-retifica-concurso-publico-para-tecnicos-de-controle-externo",
-        "vagas": 16,
-        "salarioMaximo": 11862.19,
-        "inscricaoTexto": "06/11/2026",
-        "inscricaoFim": "2026-11-06"
       }
     ],
     "totalConcursos": 1
@@ -7172,6 +7120,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 4102406,
+    "cidade": "Bandeirantes",
+    "uf": "PR",
+    "latitude": -23.1078,
+    "longitude": -50.3704,
+    "concursos": [
+      {
+        "id": "prefeitura-de-bandeirantes-pr-abre-selecao-com-29-vagas-para-motorista-e-vigia:4102406",
+        "concursoId": "prefeitura-de-bandeirantes-pr-abre-selecao-com-29-vagas-para-motorista-e-vigia",
+        "codigoIbge": 4102406,
+        "cidade": "Bandeirantes",
+        "uf": "PR",
+        "latitude": -23.1078,
+        "longitude": -50.3704,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Bandeirantes — Prefeitura de Bandeirantes - PR abre seleção com 29 vagas para Motorista e Vigia",
+        "orgao": "Prefeitura de Bandeirantes",
+        "titulo": "Prefeitura de Bandeirantes - PR abre seleção com 29 vagas para Motorista e Vigia",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bandeirantes-pr-abre-selecao-com-29-vagas-para-motorista-e-vigia",
+        "vagas": 29,
+        "salarioMaximo": 2250.92,
+        "inscricaoTexto": "23/11 a02/12/2026",
+        "inscricaoFim": "2026-12-02"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 4104808,
     "cidade": "Cascavel",
     "uf": "PR",
@@ -7976,6 +7955,27 @@
         "inscricaoFim": "2026-11-11"
       },
       {
+        "id": "cefet-rj-rj-abre-processo-seletivo-com-310-vagas-para-cursos-tecnicos-subsequentes:3304557",
+        "concursoId": "cefet-rj-rj-abre-processo-seletivo-com-310-vagas-para-cursos-tecnicos-subsequentes",
+        "codigoIbge": 3304557,
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ",
+        "latitude": -22.9129,
+        "longitude": -43.2003,
+        "tipoLocalidade": "lotacao",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "No Rio de Janeiro (RJ), o Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (Cefet/RJ) abriu processo seletivo para preencher 310 vagas em cursos técnicos subsequentes ao ensino médio no primeiro semestre letivo de 2027.",
+        "orgao": "Cefet/RJ - Centro Federal de Educação Tecnológica Celso Suckow da Fonseca",
+        "titulo": "Cefet/RJ - RJ abre processo seletivo com 310 vagas para cursos técnicos subsequentes",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/cefet-rj-rj-abre-processo-seletivo-com-310-vagas-para-cursos-tecnicos-subsequentes",
+        "vagas": 310,
+        "salarioMaximo": null,
+        "inscricaoTexto": "30/11/2026",
+        "inscricaoFim": "2026-11-30"
+      },
+      {
         "id": "crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313:3304557",
         "concursoId": "crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313",
         "codigoIbge": 3304557,
@@ -7997,7 +7997,7 @@
         "inscricaoFim": "2026-12-17"
       }
     ],
-    "totalConcursos": 3
+    "totalConcursos": 4
   },
   {
     "codigoIbge": 3304904,
@@ -8450,6 +8450,37 @@
         "salarioMaximo": 4863,
         "inscricaoTexto": "24/11/2026",
         "inscricaoFim": "2026-11-24"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4306908,
+    "cidade": "Encruzilhada do Sul",
+    "uf": "RS",
+    "latitude": -30.543,
+    "longitude": -52.5204,
+    "concursos": [
+      {
+        "id": "prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas:4306908",
+        "concursoId": "prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
+        "codigoIbge": 4306908,
+        "cidade": "Encruzilhada do Sul",
+        "uf": "RS",
+        "latitude": -30.543,
+        "longitude": -52.5204,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Encruzilhada do Sul — Prefeitura de Encruzilhada do Sul - RS abre processo seletivo para cadastro reserva em diversas áreas",
+        "orgao": "Prefeitura de Encruzilhada do Sul",
+        "titulo": "Prefeitura de Encruzilhada do Sul - RS abre processo seletivo para cadastro reserva em diversas áreas",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
+        "vagas": null,
+        "salarioMaximo": 3552.97,
+        "inscricaoTexto": "03/12/2026",
+        "inscricaoFim": "2026-12-03"
       }
     ],
     "totalConcursos": 1
@@ -9242,6 +9273,37 @@
     "totalConcursos": 2
   },
   {
+    "codigoIbge": 4200101,
+    "cidade": "Abelardo Luz",
+    "uf": "SC",
+    "latitude": -26.5716,
+    "longitude": -52.3229,
+    "concursos": [
+      {
+        "id": "prefeitura-de-abelardo-luz-sc-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva:4200101",
+        "concursoId": "prefeitura-de-abelardo-luz-sc-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva",
+        "codigoIbge": 4200101,
+        "cidade": "Abelardo Luz",
+        "uf": "SC",
+        "latitude": -26.5716,
+        "longitude": -52.3229,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Abelardo Luz — Prefeitura de Abelardo Luz - SC abre processo seletivo com 12 vagas e cadastro reserva",
+        "orgao": "Prefeitura de Abelardo Luz",
+        "titulo": "Prefeitura de Abelardo Luz - SC abre processo seletivo com 12 vagas e cadastro reserva",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-abelardo-luz-sc-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva",
+        "vagas": 13,
+        "salarioMaximo": 5467.13,
+        "inscricaoTexto": "02/12/2026",
+        "inscricaoFim": "2026-12-02"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 4200309,
     "cidade": "Agronômica",
     "uf": "SC",
@@ -9529,6 +9591,48 @@
         "inscricaoFim": "2026-12-02"
       },
       {
+        "id": "furb-sc-abre-processo-seletivo-para-aprimoramento-profissional-em-medicina-veterinaria:4202404",
+        "concursoId": "furb-sc-abre-processo-seletivo-para-aprimoramento-profissional-em-medicina-veterinaria",
+        "codigoIbge": 4202404,
+        "cidade": "Blumenau",
+        "uf": "SC",
+        "latitude": -26.9155,
+        "longitude": -49.0709,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "FURB - Fundação Universidade Regional de Blumenau — FURB - SC abre processo seletivo para aprimoramento profissional em medicina veterinária",
+        "orgao": "FURB - Fundação Universidade Regional de Blumenau",
+        "titulo": "FURB - SC abre processo seletivo para aprimoramento profissional em medicina veterinária",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/furb-sc-abre-processo-seletivo-para-aprimoramento-profissional-em-medicina-veterinaria",
+        "vagas": 3,
+        "salarioMaximo": null,
+        "inscricaoTexto": "26/11/2026",
+        "inscricaoFim": "2026-11-26"
+      },
+      {
+        "id": "furb-sc-abre-processo-seletivo-para-formacao-de-cadastro-reserva-com-ganhos-de-ate-5906:4202404",
+        "concursoId": "furb-sc-abre-processo-seletivo-para-formacao-de-cadastro-reserva-com-ganhos-de-ate-5906",
+        "codigoIbge": 4202404,
+        "cidade": "Blumenau",
+        "uf": "SC",
+        "latitude": -26.9155,
+        "longitude": -49.0709,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "FURB - Fundação Universidade Regional de Blumenau — FURB - SC abre processo seletivo para formação de cadastro reserva com ganhos de até R$ 5.906,88",
+        "orgao": "FURB - Fundação Universidade Regional de Blumenau",
+        "titulo": "FURB - SC abre processo seletivo para formação de cadastro reserva com ganhos de até R$ 5.906,88",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/furb-sc-abre-processo-seletivo-para-formacao-de-cadastro-reserva-com-ganhos-de-ate-5906",
+        "vagas": null,
+        "salarioMaximo": 5906.88,
+        "inscricaoTexto": "02/12/2026",
+        "inscricaoFim": "2026-12-02"
+      },
+      {
         "id": "prefeitura-de-blumenau-sc-abre-concurso-publico-para-a-area-da-educacao:4202404",
         "concursoId": "prefeitura-de-blumenau-sc-abre-concurso-publico-para-a-area-da-educacao",
         "codigoIbge": 4202404,
@@ -9548,9 +9652,30 @@
         "salarioMaximo": 5130.63,
         "inscricaoTexto": "09/12/2026",
         "inscricaoFim": "2026-12-09"
+      },
+      {
+        "id": "prefeitura-de-blumenau-sc-abre-concurso-com-19-vagas-e-cadastro-de-reserva-no-magisterio:4202404",
+        "concursoId": "prefeitura-de-blumenau-sc-abre-concurso-com-19-vagas-e-cadastro-de-reserva-no-magisterio",
+        "codigoIbge": 4202404,
+        "cidade": "Blumenau",
+        "uf": "SC",
+        "latitude": -26.9155,
+        "longitude": -49.0709,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Blumenau — Prefeitura de Blumenau - SC abre concurso com 19 vagas e cadastro de reserva no magistério",
+        "orgao": "Prefeitura de Blumenau",
+        "titulo": "Prefeitura de Blumenau - SC abre concurso com 19 vagas e cadastro de reserva no magistério",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-blumenau-sc-abre-concurso-com-19-vagas-e-cadastro-de-reserva-no-magisterio",
+        "vagas": 19,
+        "salarioMaximo": 5130.63,
+        "inscricaoTexto": "09/12/2026",
+        "inscricaoFim": "2026-12-09"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 5
   },
   {
     "codigoIbge": 4202602,
@@ -9615,6 +9740,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 4202909,
+    "cidade": "Brusque",
+    "uf": "SC",
+    "latitude": -27.0977,
+    "longitude": -48.9107,
+    "concursos": [
+      {
+        "id": "prefeitura-de-brusque-sc-abre-selecao-com-20-vagas-e-cadastro-reserva-na-educacao:4202909",
+        "concursoId": "prefeitura-de-brusque-sc-abre-selecao-com-20-vagas-e-cadastro-reserva-na-educacao",
+        "codigoIbge": 4202909,
+        "cidade": "Brusque",
+        "uf": "SC",
+        "latitude": -27.0977,
+        "longitude": -48.9107,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Brusque — Prefeitura de Brusque - SC abre seleção com 20 vagas e cadastro reserva na Educação",
+        "orgao": "Prefeitura de Brusque",
+        "titulo": "Prefeitura de Brusque - SC abre seleção com 20 vagas e cadastro reserva na Educação",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brusque-sc-abre-selecao-com-20-vagas-e-cadastro-reserva-na-educacao",
+        "vagas": 20,
+        "salarioMaximo": 5780.1,
+        "inscricaoTexto": "06/12/2026",
+        "inscricaoFim": "2026-12-06"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 4203709,
     "cidade": "Canelinha",
     "uf": "SC",
@@ -9672,6 +9828,37 @@
         "salarioMaximo": 21291.71,
         "inscricaoTexto": "24/11 a23/12/2026",
         "inscricaoFim": "2026-12-23"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4204251,
+    "cidade": "Cocal do Sul",
+    "uf": "SC",
+    "latitude": -28.5986,
+    "longitude": -49.3335,
+    "concursos": [
+      {
+        "id": "prefeitura-de-cocal-do-sul-sc-abre-processo-seletivo-para-a-secretaria-de-educacao:4204251",
+        "concursoId": "prefeitura-de-cocal-do-sul-sc-abre-processo-seletivo-para-a-secretaria-de-educacao",
+        "codigoIbge": 4204251,
+        "cidade": "Cocal do Sul",
+        "uf": "SC",
+        "latitude": -28.5986,
+        "longitude": -49.3335,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Cocal do Sul — Prefeitura de Cocal do Sul - SC abre processo seletivo para a Secretaria de Educação",
+        "orgao": "Prefeitura de Cocal do Sul",
+        "titulo": "Prefeitura de Cocal do Sul - SC abre processo seletivo para a Secretaria de Educação",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cocal-do-sul-sc-abre-processo-seletivo-para-a-secretaria-de-educacao",
+        "vagas": null,
+        "salarioMaximo": 5208.14,
+        "inscricaoTexto": "30/11/2026",
+        "inscricaoFim": "2026-11-30"
       }
     ],
     "totalConcursos": 1
@@ -9923,27 +10110,6 @@
         "inscricaoFim": "2026-11-22"
       },
       {
-        "id": "fahece-sc-abre-processo-seletivo-para-cargo-de-farmaceutico-em-florianopolis:4205407",
-        "concursoId": "fahece-sc-abre-processo-seletivo-para-cargo-de-farmaceutico-em-florianopolis",
-        "codigoIbge": 4205407,
-        "cidade": "Florianópolis",
-        "uf": "SC",
-        "latitude": -27.5945,
-        "longitude": -48.5477,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "FAHECE — FAHECE - SC abre processo seletivo para cargo de farmacêutico em Florianópolis",
-        "orgao": "FAHECE",
-        "titulo": "FAHECE - SC abre processo seletivo para cargo de farmacêutico em Florianópolis",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/fahece-sc-abre-processo-seletivo-para-cargo-de-farmaceutico-em-florianopolis",
-        "vagas": 1,
-        "salarioMaximo": 5126.88,
-        "inscricaoTexto": "21/11/2026",
-        "inscricaoFim": "2026-11-21"
-      },
-      {
         "id": "fahece-sc-anuncia-vaga-de-assistente-administrativo-em-florianopolis:4205407",
         "concursoId": "fahece-sc-anuncia-vaga-de-assistente-administrativo-em-florianopolis",
         "codigoIbge": 4205407,
@@ -10028,7 +10194,7 @@
         "inscricaoFim": "2026-11-26"
       }
     ],
-    "totalConcursos": 7
+    "totalConcursos": 6
   },
   {
     "codigoIbge": 4205506,
@@ -10880,6 +11046,68 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 4211702,
+    "cidade": "Orleans",
+    "uf": "SC",
+    "latitude": -28.3487,
+    "longitude": -49.2986,
+    "concursos": [
+      {
+        "id": "prefeitura-de-orleans-sc-abre-processo-seletivo-para-o-setor-da-educacao-em-2027:4211702",
+        "concursoId": "prefeitura-de-orleans-sc-abre-processo-seletivo-para-o-setor-da-educacao-em-2027",
+        "codigoIbge": 4211702,
+        "cidade": "Orleans",
+        "uf": "SC",
+        "latitude": -28.3487,
+        "longitude": -49.2986,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Orleans — Prefeitura de Orleans - SC abre processo seletivo para o setor da educação em 2027",
+        "orgao": "Prefeitura de Orleans",
+        "titulo": "Prefeitura de Orleans - SC abre processo seletivo para o setor da educação em 2027",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-orleans-sc-abre-processo-seletivo-para-o-setor-da-educacao-em-2027",
+        "vagas": null,
+        "salarioMaximo": 5130.63,
+        "inscricaoTexto": "27/11/2026",
+        "inscricaoFim": "2026-11-27"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4212106,
+    "cidade": "Palmitos",
+    "uf": "SC",
+    "latitude": -27.0702,
+    "longitude": -53.1586,
+    "concursos": [
+      {
+        "id": "prefeitura-de-palmitos-sc-abre-processo-seletivo-com-salarios-de-ate-26258:4212106",
+        "concursoId": "prefeitura-de-palmitos-sc-abre-processo-seletivo-com-salarios-de-ate-26258",
+        "codigoIbge": 4212106,
+        "cidade": "Palmitos",
+        "uf": "SC",
+        "latitude": -27.0702,
+        "longitude": -53.1586,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Palmitos — Prefeitura de Palmitos - SC abre processo seletivo com salários de até R$ 26.258,84",
+        "orgao": "Prefeitura de Palmitos",
+        "titulo": "Prefeitura de Palmitos - SC abre processo seletivo com salários de até R$ 26.258,84",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmitos-sc-abre-processo-seletivo-com-salarios-de-ate-26258",
+        "vagas": null,
+        "salarioMaximo": 26258.84,
+        "inscricaoTexto": "12/12/2026",
+        "inscricaoFim": "2026-12-12"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 4213203,
     "cidade": "Pomerode",
     "uf": "SC",
@@ -11227,9 +11455,30 @@
         "salarioMaximo": 3800,
         "inscricaoTexto": "Suspenso",
         "inscricaoFim": null
+      },
+      {
+        "id": "prefeitura-de-santa-terezinha-do-progresso-sc-abre-concurso-publico-com-salarios-de-ate-10000:4215687",
+        "concursoId": "prefeitura-de-santa-terezinha-do-progresso-sc-abre-concurso-publico-com-salarios-de-ate-10000",
+        "codigoIbge": 4215687,
+        "cidade": "Santa Terezinha do Progresso",
+        "uf": "SC",
+        "latitude": -26.624,
+        "longitude": -53.1997,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Santa Terezinha do Progresso — Prefeitura de Santa Terezinha do Progresso - SC abre concurso público com salários de até R$ 10.000,00",
+        "orgao": "Prefeitura de Santa Terezinha do Progresso",
+        "titulo": "Prefeitura de Santa Terezinha do Progresso - SC abre concurso público com salários de até R$ 10.000,00",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-terezinha-do-progresso-sc-abre-concurso-publico-com-salarios-de-ate-10000",
+        "vagas": 8,
+        "salarioMaximo": 10000,
+        "inscricaoTexto": "25/11/2026",
+        "inscricaoFim": "2026-11-25"
       }
     ],
-    "totalConcursos": 3
+    "totalConcursos": 4
   },
   {
     "codigoIbge": 4215802,
@@ -11344,6 +11593,37 @@
       }
     ],
     "totalConcursos": 2
+  },
+  {
+    "codigoIbge": 4216503,
+    "cidade": "São Joaquim",
+    "uf": "SC",
+    "latitude": -28.2887,
+    "longitude": -49.9457,
+    "concursos": [
+      {
+        "id": "prefeitura-de-sao-joaquim-sc-abre-selecao-para-cadastro-reserva-em-diversas-areas:4216503",
+        "concursoId": "prefeitura-de-sao-joaquim-sc-abre-selecao-para-cadastro-reserva-em-diversas-areas",
+        "codigoIbge": 4216503,
+        "cidade": "São Joaquim",
+        "uf": "SC",
+        "latitude": -28.2887,
+        "longitude": -49.9457,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de São Joaquim — Prefeitura de São Joaquim - SC abre seleção para cadastro reserva em diversas áreas",
+        "orgao": "Prefeitura de São Joaquim",
+        "titulo": "Prefeitura de São Joaquim - SC abre seleção para cadastro reserva em diversas áreas",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joaquim-sc-abre-selecao-para-cadastro-reserva-em-diversas-areas",
+        "vagas": null,
+        "salarioMaximo": 5130.63,
+        "inscricaoTexto": "06/12/2026",
+        "inscricaoFim": "2026-12-06"
+      }
+    ],
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 4216909,
@@ -11538,6 +11818,37 @@
         "salarioMaximo": 9500,
         "inscricaoTexto": "26/11/2026",
         "inscricaoFim": "2026-11-26"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4218400,
+    "cidade": "Treze de Maio",
+    "uf": "SC",
+    "latitude": -28.5537,
+    "longitude": -49.1565,
+    "concursos": [
+      {
+        "id": "prefeitura-de-treze-de-maio-sc-altera-edital-de-processo-seletivo-para-cargos-temporarios:4218400",
+        "concursoId": "prefeitura-de-treze-de-maio-sc-altera-edital-de-processo-seletivo-para-cargos-temporarios",
+        "codigoIbge": 4218400,
+        "cidade": "Treze de Maio",
+        "uf": "SC",
+        "latitude": -28.5537,
+        "longitude": -49.1565,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Treze de Maio — Prefeitura de Treze de Maio - SC altera edital de processo seletivo para cargos temporários",
+        "orgao": "Prefeitura de Treze de Maio",
+        "titulo": "Prefeitura de Treze de Maio - SC altera edital de processo seletivo para cargos temporários",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-treze-de-maio-sc-altera-edital-de-processo-seletivo-para-cargos-temporarios",
+        "vagas": 7,
+        "salarioMaximo": 17435.11,
+        "inscricaoTexto": "22/11/2026",
+        "inscricaoFim": "2026-11-22"
       }
     ],
     "totalConcursos": 1
@@ -12463,37 +12774,6 @@
       }
     ],
     "totalConcursos": 3
-  },
-  {
-    "codigoIbge": 3513603,
-    "cidade": "Cunha",
-    "uf": "SP",
-    "latitude": -23.0731,
-    "longitude": -44.9576,
-    "concursos": [
-      {
-        "id": "prefeitura-de-cunha-sp-abre-concurso-publico-com-salarios-de-ate-9147:3513603",
-        "concursoId": "prefeitura-de-cunha-sp-abre-concurso-publico-com-salarios-de-ate-9147",
-        "codigoIbge": 3513603,
-        "cidade": "Cunha",
-        "uf": "SP",
-        "latitude": -23.0731,
-        "longitude": -44.9576,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Cunha — Prefeitura de Cunha - SP abre concurso público com salários de até R$ 9.147,62",
-        "orgao": "Prefeitura de Cunha",
-        "titulo": "Prefeitura de Cunha - SP abre concurso público com salários de até R$ 9.147,62",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cunha-sp-abre-concurso-publico-com-salarios-de-ate-9147",
-        "vagas": null,
-        "salarioMaximo": 9147.62,
-        "inscricaoTexto": "21/11/2026",
-        "inscricaoFim": "2026-11-21"
-      }
-    ],
-    "totalConcursos": 1
   },
   {
     "codigoIbge": 3514007,
@@ -13437,6 +13717,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 3538709,
+    "cidade": "Piracicaba",
+    "uf": "SP",
+    "latitude": -22.7338,
+    "longitude": -47.6476,
+    "concursos": [
+      {
+        "id": "fascamp-sp-abre-processos-seletivos-para-o-hospital-regional-de-piracicaba:3538709",
+        "concursoId": "fascamp-sp-abre-processos-seletivos-para-o-hospital-regional-de-piracicaba",
+        "codigoIbge": 3538709,
+        "cidade": "Piracicaba",
+        "uf": "SP",
+        "latitude": -22.7338,
+        "longitude": -47.6476,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "FASCAMP - Fundação da Área da Saúde de Campinas — FASCAMP - SP abre processos seletivos para o Hospital Regional de Piracicaba",
+        "orgao": "FASCAMP - Fundação da Área da Saúde de Campinas",
+        "titulo": "FASCAMP - SP abre processos seletivos para o Hospital Regional de Piracicaba",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/fascamp-sp-abre-processos-seletivos-para-o-hospital-regional-de-piracicaba",
+        "vagas": 2,
+        "salarioMaximo": 5297.44,
+        "inscricaoTexto": "23/11/2026",
+        "inscricaoFim": "2026-11-23"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 3539103,
     "cidade": "Pirapora do Bom Jesus",
     "uf": "SP",
@@ -14240,30 +14551,9 @@
         "salarioMaximo": 8971.98,
         "inscricaoTexto": "14/12/2026",
         "inscricaoFim": "2026-12-14"
-      },
-      {
-        "id": "ipsm-de-sao-jose-dos-campos-sp-divulga-retificacoes-de-concurso-publico:3549904",
-        "concursoId": "ipsm-de-sao-jose-dos-campos-sp-divulga-retificacoes-de-concurso-publico",
-        "codigoIbge": 3549904,
-        "cidade": "São José dos Campos",
-        "uf": "SP",
-        "latitude": -23.1896,
-        "longitude": -45.8841,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "IPSM - Instituto de Previdência do Servidor Municipal — IPSM de São José dos Campos - SP divulga retificações de concurso público",
-        "orgao": "IPSM - Instituto de Previdência do Servidor Municipal",
-        "titulo": "IPSM de São José dos Campos - SP divulga retificações de concurso público",
-        "status": "encerrado",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/ipsm-de-sao-jose-dos-campos-sp-divulga-retificacoes-de-concurso-publico",
-        "vagas": 17,
-        "salarioMaximo": 5860.31,
-        "inscricaoTexto": "Prorrogado até06/11/2026",
-        "inscricaoFim": "2026-11-06"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3550308,
@@ -14588,6 +14878,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 3552809,
+    "cidade": "Taboão da Serra",
+    "uf": "SP",
+    "latitude": -23.6019,
+    "longitude": -46.7526,
+    "concursos": [
+      {
+        "id": "ibfc-sp-abre-selecao-para-curso-gratuito-de-capacitacao-profissional-em-taboao-da-serra:3552809",
+        "concursoId": "ibfc-sp-abre-selecao-para-curso-gratuito-de-capacitacao-profissional-em-taboao-da-serra",
+        "codigoIbge": 3552809,
+        "cidade": "Taboão da Serra",
+        "uf": "SP",
+        "latitude": -23.6019,
+        "longitude": -46.7526,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "IBFC - Instituto Brasileiro de Formação e Capacitação — IBFC - SP abre seleção para curso gratuito de capacitação profissional em Taboão da Serra",
+        "orgao": "IBFC - Instituto Brasileiro de Formação e Capacitação",
+        "titulo": "IBFC - SP abre seleção para curso gratuito de capacitação profissional em Taboão da Serra",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/ibfc-sp-abre-selecao-para-curso-gratuito-de-capacitacao-profissional-em-taboao-da-serra",
+        "vagas": 40,
+        "salarioMaximo": null,
+        "inscricaoTexto": "01/12/2026",
+        "inscricaoFim": "2026-12-01"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 3553302,
     "cidade": "Tambaú",
     "uf": "SP",
@@ -14645,6 +14966,37 @@
         "salarioMaximo": 7991.27,
         "inscricaoTexto": "14/12/2026",
         "inscricaoFim": "2026-12-14"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 3554607,
+    "cidade": "Timburi",
+    "uf": "SP",
+    "latitude": -23.2057,
+    "longitude": -49.6096,
+    "concursos": [
+      {
+        "id": "prefeitura-de-timburi-sp-abre-processo-seletivo-para-conselheiros-tutelares-com-salario-de-2600:3554607",
+        "concursoId": "prefeitura-de-timburi-sp-abre-processo-seletivo-para-conselheiros-tutelares-com-salario-de-2600",
+        "codigoIbge": 3554607,
+        "cidade": "Timburi",
+        "uf": "SP",
+        "latitude": -23.2057,
+        "longitude": -49.6096,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Conselho Tutelar de Timburi — Prefeitura de Timburi - SP abre processo seletivo para conselheiros tutelares com salário de R$ 2.600,00",
+        "orgao": "Conselho Tutelar de Timburi",
+        "titulo": "Prefeitura de Timburi - SP abre processo seletivo para conselheiros tutelares com salário de R$ 2.600,00",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-timburi-sp-abre-processo-seletivo-para-conselheiros-tutelares-com-salario-de-2600",
+        "vagas": 2,
+        "salarioMaximo": 2600,
+        "inscricaoTexto": "22/11/2026",
+        "inscricaoFim": "2026-11-22"
       }
     ],
     "totalConcursos": 1
