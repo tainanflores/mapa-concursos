@@ -1,5 +1,71 @@
 [
   {
+    "id": "ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
+    "fonte": "PCI Concursos",
+    "classePCI": "da",
+    "status": "aberto",
+    "secao": "NACIONAL",
+    "orgao": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
+    "titulo": "IBGE abre processo seletivo com 27.279 vagas para recenseador",
+    "tipoSelecao": "processo_seletivo",
+    "urlPCI": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
+    "uf": null,
+    "vagas": 27279,
+    "salarioMaximo": 4370,
+    "cargoResumo": "Recenseador",
+    "escolaridades": [
+      "Fundamental"
+    ],
+    "inscricaoTexto": "Prorrogado até30/11/2026",
+    "inscricaoFim": "2026-11-30",
+    "localizacao": {
+      "codigoIbge": 3126000,
+      "cidade": "Florestal",
+      "uf": "MG",
+      "latitude": -19.888,
+      "longitude": -44.4318,
+      "tipo": "mencao",
+      "confianca": "baixa"
+    },
+    "localidades": [
+      {
+        "codigoIbge": 3126000,
+        "cidade": "Florestal",
+        "uf": "MG",
+        "latitude": -19.888,
+        "longitude": -44.4318,
+        "tipo": "mencao",
+        "confianca": "baixa",
+        "exibirNoMapa": true,
+        "contexto": "A Fundação Instituto Brasileiro de Geografia e Estatística (IBGE) abriu Processo Seletivo Simplificado para preencher 27.279 vagas temporárias de recenseador no 12º Censo Agropecuário, Florestal e Aquícola.",
+        "origemElemento": "p",
+        "contextos": [
+          "A Fundação Instituto Brasileiro de Geografia e Estatística (IBGE) abriu Processo Seletivo Simplificado para preencher 27.279 vagas temporárias de recenseador no 12º Censo Agropecuário, Florestal e Aquícola."
+        ]
+      },
+      {
+        "codigoIbge": 5300108,
+        "cidade": "Brasília",
+        "uf": "DF",
+        "latitude": -15.7795,
+        "longitude": -47.9297,
+        "tipo": "mencao",
+        "confianca": "baixa",
+        "exibirNoMapa": true,
+        "contexto": "O sistema ficará disponível a partir das 10h do primeiro dia até às 23h59 do último dia, no horário de Brasília.",
+        "origemElemento": "p",
+        "contextos": [
+          "O sistema ficará disponível a partir das 10h do primeiro dia até às 23h59 do último dia, no horário de Brasília."
+        ]
+      }
+    ],
+    "localizacaoPendente": false,
+    "coletadoEm": "2026-11-29T18:43:06.603Z",
+    "publicadoEm": "2026-11-26T02:57:41-03:00",
+    "enriquecidoPelaNoticia": true,
+    "enriquecidoEm": "2026-11-29T18:43:07.968Z"
+  },
+  {
     "id": "saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
     "fonte": "PCI Concursos",
     "classePCI": "da",
@@ -135,10 +201,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.074Z",
+    "coletadoEm": "2026-11-29T18:43:06.725Z",
     "publicadoEm": "2026-11-12T12:06:22-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:04.742Z"
+    "enriquecidoEm": "2026-11-29T18:43:09.041Z"
   },
   {
     "id": "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
@@ -251,10 +317,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.231Z",
+    "coletadoEm": "2026-11-29T18:43:06.738Z",
     "publicadoEm": "2026-11-13T15:21:25-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:05.803Z"
+    "enriquecidoEm": "2026-11-29T18:43:10.127Z"
   },
   {
     "id": "camara-dos-deputados-retifica-concurso-publico-para-analistas-legislativos",
@@ -317,10 +383,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.253Z",
+    "coletadoEm": "2026-11-29T18:43:06.750Z",
     "publicadoEm": "2026-10-23T14:00:29-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:06.952Z"
+    "enriquecidoEm": "2026-11-29T18:43:11.292Z"
   },
   {
     "id": "trf3-sp-ms-retifica-concurso-publico-para-analistas-e-tecnicos-judiciarios",
@@ -347,10 +413,10 @@
     "localizacaoPendente": true,
     "abrangencia": "nacional",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:03.269Z",
+    "coletadoEm": "2026-11-29T18:43:06.761Z",
     "publicadoEm": "2026-11-04T17:36:49-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:08.052Z"
+    "enriquecidoEm": "2026-11-29T18:43:12.423Z"
   },
   {
     "id": "cetesb-sp-abre-concursos-publicos-para-diversos-cargos",
@@ -535,10 +601,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.274Z",
+    "coletadoEm": "2026-11-29T18:43:06.764Z",
     "publicadoEm": "2026-11-10T17:42:44-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:08.987Z"
+    "enriquecidoEm": "2026-11-29T18:43:13.367Z"
   },
   {
     "id": "policia-militar-sp-abre-2000-vagas-para-aluno-soldado",
@@ -564,10 +630,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:03.277Z",
+    "coletadoEm": "2026-11-29T18:43:06.767Z",
     "publicadoEm": "2026-11-05T17:40:05-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:09.854Z"
+    "enriquecidoEm": "2026-11-29T18:43:14.265Z"
   },
   {
     "id": "prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-18540",
@@ -614,7 +680,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.280Z"
+    "coletadoEm": "2026-11-29T18:43:06.770Z"
   },
   {
     "id": "prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881",
@@ -661,7 +727,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.282Z"
+    "coletadoEm": "2026-11-29T18:43:06.772Z"
   },
   {
     "id": "prefeitura-de-campinas-sp-abre-100-vagas-para-guarda-municipal-de-3-classe",
@@ -705,7 +771,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.297Z"
+    "coletadoEm": "2026-11-29T18:43:06.784Z"
   },
   {
     "id": "prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil",
@@ -752,7 +818,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.300Z"
+    "coletadoEm": "2026-11-29T18:43:06.786Z"
   },
   {
     "id": "prefeitura-de-leme-sp-abre-concurso-publico-com-salarios-de-ate-13359",
@@ -799,7 +865,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.302Z"
+    "coletadoEm": "2026-11-29T18:43:06.788Z"
   },
   {
     "id": "setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428",
@@ -846,7 +912,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.306Z"
+    "coletadoEm": "2026-11-29T18:43:06.790Z"
   },
   {
     "id": "sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070",
@@ -890,7 +956,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.309Z"
+    "coletadoEm": "2026-11-29T18:43:06.792Z"
   },
   {
     "id": "tjsp-sp-abre-concursos-com-salarios-de-ate-10276-para-oficial-e-escrevente",
@@ -917,10 +983,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:03.311Z",
+    "coletadoEm": "2026-11-29T18:43:06.793Z",
     "publicadoEm": "2026-11-27T16:05:32-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:10.710Z"
+    "enriquecidoEm": "2026-11-29T18:43:15.166Z"
   },
   {
     "id": "camara-de-candido-mota-sp-abre-concurso-publico-para-motorista",
@@ -964,7 +1030,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.316Z"
+    "coletadoEm": "2026-11-29T18:43:06.795Z"
   },
   {
     "id": "camara-de-carapicuiba-sp-abre-concurso-publico-para-oficial-de-manutencao-e-tecnico-em-tecnologia-da-informacao",
@@ -1009,7 +1075,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.318Z"
+    "coletadoEm": "2026-11-29T18:43:06.797Z"
   },
   {
     "id": "camara-de-guaruja-sp-abre-concurso-com-salario-de-17868-para-procurador-legislativo",
@@ -1053,7 +1119,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.321Z"
+    "coletadoEm": "2026-11-29T18:43:06.799Z"
   },
   {
     "id": "camara-de-sete-barras-sp-abre-concurso-publico-com-salarios-de-ate-7434",
@@ -1098,7 +1164,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.324Z"
+    "coletadoEm": "2026-11-29T18:43:06.801Z"
   },
   {
     "id": "camara-de-tambau-sp-abre-concurso-publico-com-salarios-de-ate-6423",
@@ -1143,7 +1209,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.326Z"
+    "coletadoEm": "2026-11-29T18:43:06.803Z"
   },
   {
     "id": "ciop-sp-abre-concurso-publico-para-motoristas-e-tecnicos-em-enfermagem",
@@ -1239,10 +1305,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.328Z",
+    "coletadoEm": "2026-11-29T18:43:06.804Z",
     "publicadoEm": "2026-11-19T17:44:11-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:11.599Z"
+    "enriquecidoEm": "2026-11-29T18:43:16.088Z"
   },
   {
     "id": "cis-itu-sp-abre-concurso-publico-com-salarios-de-ate-7553",
@@ -1289,7 +1355,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.330Z"
+    "coletadoEm": "2026-11-29T18:43:06.806Z"
   },
   {
     "id": "coreca-sp-abre-concurso-publico-com-vagas-na-casa-abrigo-de-jales",
@@ -1334,7 +1400,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.334Z"
+    "coletadoEm": "2026-11-29T18:43:06.809Z"
   },
   {
     "id": "coren-sp-abre-concurso-com-76-vagas-e-salarios-de-ate-10692",
@@ -1379,7 +1445,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.336Z"
+    "coletadoEm": "2026-11-29T18:43:06.810Z"
   },
   {
     "id": "fundacao-adib-jatene-sp-abre-selecao-com-salarios-de-ate-7000-na-enfermagem",
@@ -1428,10 +1494,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.337Z",
+    "coletadoEm": "2026-11-29T18:43:06.812Z",
     "publicadoEm": "2026-11-23T14:19:28-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:12.461Z"
+    "enriquecidoEm": "2026-11-29T18:43:17.003Z"
   },
   {
     "id": "famesp-sp-abre-processos-seletivos-para-cargos-de-nivel-superior-com-ganhos-de-12-1-mil",
@@ -1450,7 +1516,7 @@
     "escolaridades": [
       "Superior"
     ],
-    "inscricaoTexto": "29/11 a08/12/2026",
+    "inscricaoTexto": "08/12/2026",
     "inscricaoFim": "2026-12-08",
     "localizacao": {
       "codigoIbge": 3507506,
@@ -1480,10 +1546,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.339Z",
+    "coletadoEm": "2026-11-29T18:43:06.813Z",
     "publicadoEm": "2026-11-26T16:23:54-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:13.339Z"
+    "enriquecidoEm": "2026-11-29T18:43:17.926Z"
   },
   {
     "id": "fundacao-santo-andre-sp-abre-concurso-para-analista-administrativo-academico",
@@ -1527,7 +1593,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.342Z"
+    "coletadoEm": "2026-11-29T18:43:06.815Z"
   },
   {
     "id": "funcamp-sp-abre-processo-seletivo-para-cargo-de-analista-em-gestao-de-concursos-junior",
@@ -1575,10 +1641,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.343Z",
+    "coletadoEm": "2026-11-29T18:43:06.816Z",
     "publicadoEm": "2026-11-24T17:53:49-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:14.208Z"
+    "enriquecidoEm": "2026-11-29T18:43:18.825Z"
   },
   {
     "id": "fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-em-diversas-areas",
@@ -1629,10 +1695,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.345Z",
+    "coletadoEm": "2026-11-29T18:43:06.818Z",
     "publicadoEm": "2026-11-27T09:54:36-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:15.120Z"
+    "enriquecidoEm": "2026-11-29T18:43:19.770Z"
   },
   {
     "id": "hfasp-sp-abre-selecao-para-residencia-multiprofissional",
@@ -1676,7 +1742,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.347Z"
+    "coletadoEm": "2026-11-29T18:43:06.819Z"
   },
   {
     "id": "ibfc-sp-abre-selecao-para-curso-gratuito-de-capacitacao-profissional-em-taboao-da-serra",
@@ -1720,7 +1786,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.351Z"
+    "coletadoEm": "2026-11-29T18:43:06.822Z"
   },
   {
     "id": "ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
@@ -1765,7 +1831,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.352Z"
+    "coletadoEm": "2026-11-29T18:43:06.824Z"
   },
   {
     "id": "ipa-sp-abre-concurso-publico-para-pesquisadores-cientificos",
@@ -1791,10 +1857,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:03.354Z",
+    "coletadoEm": "2026-11-29T18:43:06.825Z",
     "publicadoEm": "2026-10-20T10:48:14-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:16.037Z"
+    "enriquecidoEm": "2026-11-29T18:43:20.716Z"
   },
   {
     "id": "iprejun-de-jundiai-sp-abre-concurso-publico-com-salarios-de-ate-15123",
@@ -1839,7 +1905,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.356Z"
+    "coletadoEm": "2026-11-29T18:43:06.827Z"
   },
   {
     "id": "santa-casa-de-dracena-sp-abre-processo-seletivo-com-salarios-de-ate-5231",
@@ -1885,7 +1951,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.359Z"
+    "coletadoEm": "2026-11-29T18:43:06.829Z"
   },
   {
     "id": "prefeitura-de-praia-grande-sp-abre-concurso-publico-para-diversos-cargos",
@@ -1932,52 +1998,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.361Z"
-  },
-  {
-    "id": "prefeitura-de-itanhaem-sp-abre-processos-seletivos-para-niveis-fundamental-e-medio",
-    "fonte": "PCI Concursos",
-    "classePCI": "na",
-    "status": "aberto",
-    "secao": "SÃO PAULO",
-    "orgao": "Prefeitura da Estância Balneária de Itanhaém",
-    "titulo": "Prefeitura de Itanhaém - SP abre processos seletivos para níveis fundamental e médio",
-    "tipoSelecao": "processo_seletivo",
-    "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itanhaem-sp-abre-processos-seletivos-para-niveis-fundamental-e-medio",
-    "uf": "SP",
-    "vagas": 33,
-    "salarioMaximo": 2662,
-    "cargoResumo": "Vários Cargos",
-    "escolaridades": [
-      "Fundamental",
-      "Médio"
-    ],
-    "inscricaoTexto": "28/11/2026",
-    "inscricaoFim": "2026-11-28",
-    "localizacao": {
-      "codigoIbge": 3522109,
-      "cidade": "Itanhaém",
-      "uf": "SP",
-      "latitude": -24.1736,
-      "longitude": -46.788,
-      "tipo": "nome_orgao_ou_titulo",
-      "confianca": "alta"
-    },
-    "localidades": [
-      {
-        "codigoIbge": 3522109,
-        "cidade": "Itanhaém",
-        "uf": "SP",
-        "latitude": -24.1736,
-        "longitude": -46.788,
-        "tipo": "nome_orgao_ou_titulo",
-        "confianca": "alta",
-        "exibirNoMapa": true,
-        "contexto": "Prefeitura da Estância Balneária de Itanhaém — Prefeitura de Itanhaém - SP abre processos seletivos para níveis fundamental e médio"
-      }
-    ],
-    "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.363Z"
+    "coletadoEm": "2026-11-29T18:43:06.831Z"
   },
   {
     "id": "prefeitura-de-brotas-sp-abre-concurso-publico-para-guarda-civil-municipal",
@@ -2021,7 +2042,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.366Z"
+    "coletadoEm": "2026-11-29T18:43:06.832Z"
   },
   {
     "id": "prefeitura-de-itu-sp-abre-concurso-publico-com-vagas-para-cuidador-e-educador-social",
@@ -2065,7 +2086,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.368Z"
+    "coletadoEm": "2026-11-29T18:43:06.834Z"
   },
   {
     "id": "prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847",
@@ -2112,7 +2133,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.370Z"
+    "coletadoEm": "2026-11-29T18:43:06.836Z"
   },
   {
     "id": "prefeitura-de-sertaozinho-sp-abre-selecao-com-salarios-de-ate-8732-na-educacao",
@@ -2157,7 +2178,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.372Z"
+    "coletadoEm": "2026-11-29T18:43:06.839Z"
   },
   {
     "id": "prefeitura-de-adolfo-sp-abre-concurso-publico-para-o-cargo-de-contador",
@@ -2201,7 +2222,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.375Z"
+    "coletadoEm": "2026-11-29T18:43:06.842Z"
   },
   {
     "id": "prefeitura-de-alambari-sp-abre-processo-seletivo-para-cadastro-de-reserva-na-educacao",
@@ -2246,7 +2267,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.377Z"
+    "coletadoEm": "2026-11-29T18:43:06.844Z"
   },
   {
     "id": "prefeitura-de-altair-sp-abre-tres-editais-com-41-vagas-e-cadastro-reserva",
@@ -2293,7 +2314,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.379Z"
+    "coletadoEm": "2026-11-29T18:43:06.847Z"
   },
   {
     "id": "prefeitura-de-altair-sp-abre-concurso-publico-com-vagas-para-agentes-de-saude-e-endemias",
@@ -2337,7 +2358,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.381Z"
+    "coletadoEm": "2026-11-29T18:43:06.849Z"
   },
   {
     "id": "prefeitura-de-alvinlandia-sp-abre-processo-seletivo-com-salarios-de-ate-9742",
@@ -2382,7 +2403,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.383Z"
+    "coletadoEm": "2026-11-29T18:43:06.854Z"
   },
   {
     "id": "prefeitura-de-ariranha-sp-abre-120-vagas-para-auxiliar-de-servicos-gerais",
@@ -2426,7 +2447,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.386Z"
+    "coletadoEm": "2026-11-29T18:43:06.856Z"
   },
   {
     "id": "prefeitura-de-barrinha-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
@@ -2473,7 +2494,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.388Z"
+    "coletadoEm": "2026-11-29T18:43:06.858Z"
   },
   {
     "id": "prefeitura-de-bernardino-de-campos-sp-abre-processo-seletivo-para-a-educacao",
@@ -2518,7 +2539,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.390Z"
+    "coletadoEm": "2026-11-29T18:43:06.860Z"
   },
   {
     "id": "prefeitura-de-bofete-sp-abre-concurso-publico-com-vagas-em-diversas-areas-de-atuacao",
@@ -2565,7 +2586,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.393Z"
+    "coletadoEm": "2026-11-29T18:43:06.862Z"
   },
   {
     "id": "prefeitura-de-campos-do-jordao-sp-abre-selecao-na-educacao-com-salarios-de-ate-8172",
@@ -2612,7 +2633,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.395Z"
+    "coletadoEm": "2026-11-29T18:43:06.864Z"
   },
   {
     "id": "prefeitura-de-candido-rodrigues-sp-abre-concurso-publico-com-salarios-de-ate-8862",
@@ -2659,7 +2680,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.398Z"
+    "coletadoEm": "2026-11-29T18:43:06.866Z"
   },
   {
     "id": "prefeitura-de-canitar-sp-abre-concurso-publico-para-diversos-cargos",
@@ -2706,7 +2727,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.400Z"
+    "coletadoEm": "2026-11-29T18:43:06.867Z"
   },
   {
     "id": "prefeitura-de-catigua-sp-abre-concurso-publico-com-salarios-de-ate-14750",
@@ -2753,7 +2774,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.402Z"
+    "coletadoEm": "2026-11-29T18:43:06.869Z"
   },
   {
     "id": "prefeitura-de-cedral-sp-abre-processo-seletivo-para-5-vagas-e-cadastro-de-reserva-na-area-da-saude",
@@ -2797,7 +2818,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.404Z"
+    "coletadoEm": "2026-11-29T18:43:06.871Z"
   },
   {
     "id": "prefeitura-de-cerquilho-sp-abre-concurso-publico-com-salarios-de-ate-5078",
@@ -2844,7 +2865,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.406Z"
+    "coletadoEm": "2026-11-29T18:43:06.872Z"
   },
   {
     "id": "prefeitura-de-cosmopolis-sp-abre-concurso-publico-para-profissionais-da-educacao",
@@ -2888,7 +2909,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.409Z"
+    "coletadoEm": "2026-11-29T18:43:06.874Z"
   },
   {
     "id": "prefeitura-de-cristais-paulista-sp-abre-concurso-publico-para-cadastro-de-reserva",
@@ -2934,7 +2955,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.411Z"
+    "coletadoEm": "2026-11-29T18:43:06.876Z"
   },
   {
     "id": "prefeitura-de-cruzeiro-sp-abre-selecao-para-professores-e-tecnicos-escolares",
@@ -2980,7 +3001,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.413Z"
+    "coletadoEm": "2026-11-29T18:43:06.878Z"
   },
   {
     "id": "prefeitura-de-cubatao-sp-abre-concurso-publico-com-salarios-de-ate-5565",
@@ -3026,7 +3047,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.416Z"
+    "coletadoEm": "2026-11-29T18:43:06.879Z"
   },
   {
     "id": "prefeitura-de-cubatao-sp-abre-concurso-publico-para-procurador-juridico-administrativo-i",
@@ -3070,7 +3091,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.418Z"
+    "coletadoEm": "2026-11-29T18:43:06.881Z"
   },
   {
     "id": "prefeitura-de-cubatao-sp-abre-concurso-publico-para-assistente-social",
@@ -3114,7 +3135,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.419Z"
+    "coletadoEm": "2026-11-29T18:43:06.882Z"
   },
   {
     "id": "prefeitura-de-engenheiro-coelho-sp-abre-concurso-com-82-vagas-e-salarios-de-ate-7069",
@@ -3160,7 +3181,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.423Z"
+    "coletadoEm": "2026-11-29T18:43:06.884Z"
   },
   {
     "id": "prefeitura-de-estiva-gerbi-sp-abre-processo-seletivo-para-area-da-educacao",
@@ -3205,7 +3226,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.427Z"
+    "coletadoEm": "2026-11-29T18:43:06.886Z"
   },
   {
     "id": "prefeitura-de-francisco-morato-sp-abre-selecoes-para-cadastro-reserva-na-area-da-educacao",
@@ -3251,7 +3272,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.431Z"
+    "coletadoEm": "2026-11-29T18:43:06.888Z"
   },
   {
     "id": "prefeitura-de-guaraci-sp-abre-processo-seletivo-para-cadastro-de-reserva",
@@ -3296,7 +3317,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.434Z"
+    "coletadoEm": "2026-11-29T18:43:06.890Z"
   },
   {
     "id": "prefeitura-de-guariba-sp-abre-processo-seletivo-para-profissionais-de-nivel-superior-na-educacao",
@@ -3340,7 +3361,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.437Z"
+    "coletadoEm": "2026-11-29T18:43:06.892Z"
   },
   {
     "id": "prefeitura-de-iepe-sp-abre-concurso-com-salarios-de-ate-6520",
@@ -3387,7 +3408,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.441Z"
+    "coletadoEm": "2026-11-29T18:43:06.893Z"
   },
   {
     "id": "prefeitura-de-inubia-paulista-sp-abre-concurso-publico-e-processo-seletivo-para-diversos-cargos",
@@ -3434,7 +3455,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.446Z"
+    "coletadoEm": "2026-11-29T18:43:06.896Z"
   },
   {
     "id": "prefeitura-de-itarare-sp-abre-processo-seletivo-para-profissionais-da-educacao-com-salarios-de-ate-5905",
@@ -3479,7 +3500,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.449Z"
+    "coletadoEm": "2026-11-29T18:43:06.898Z"
   },
   {
     "id": "prefeitura-de-itupeva-sp-abre-concurso-com-salarios-de-ate-13289",
@@ -3525,7 +3546,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.452Z"
+    "coletadoEm": "2026-11-29T18:43:06.900Z"
   },
   {
     "id": "prefeitura-de-itupeva-sp-abre-concurso-com-7-vagas-e-salarios-de-ate-5009",
@@ -3570,7 +3591,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.454Z"
+    "coletadoEm": "2026-11-29T18:43:06.901Z"
   },
   {
     "id": "prefeitura-de-jumirim-sp-abre-concurso-publico-para-motorista-plantonista",
@@ -3614,7 +3635,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.456Z"
+    "coletadoEm": "2026-11-29T18:43:06.903Z"
   },
   {
     "id": "prefeitura-de-louveira-sp-abre-concursos-com-vagas-imediatas-e-cadastro-de-reserva",
@@ -3660,7 +3681,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.458Z"
+    "coletadoEm": "2026-11-29T18:43:06.905Z"
   },
   {
     "id": "prefeitura-de-lutecia-sp-abre-concurso-e-processo-seletivo-para-cadastro-reserva",
@@ -3705,7 +3726,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.461Z"
+    "coletadoEm": "2026-11-29T18:43:06.907Z"
   },
   {
     "id": "prefeitura-de-mirante-do-paranapanema-sp-abre-selecao-para-profissionais-da-educacao",
@@ -3750,7 +3771,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.464Z"
+    "coletadoEm": "2026-11-29T18:43:06.909Z"
   },
   {
     "id": "prefeitura-de-monte-mor-sp-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva",
@@ -3795,7 +3816,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.466Z"
+    "coletadoEm": "2026-11-29T18:43:06.911Z"
   },
   {
     "id": "prefeitura-de-nova-odessa-sp-abre-concurso-publico-para-o-cargo-de-guarda-municipal",
@@ -3839,7 +3860,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.468Z"
+    "coletadoEm": "2026-11-29T18:43:06.913Z"
   },
   {
     "id": "prefeitura-de-onda-verde-sp-abre-processo-seletivo-com-salarios-de-ate-4104",
@@ -3885,7 +3906,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.471Z"
+    "coletadoEm": "2026-11-29T18:43:06.915Z"
   },
   {
     "id": "prefeitura-de-ouroeste-sp-abre-selecao-para-agentes-coletores-de-lixo-e-professores",
@@ -3930,7 +3951,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.473Z"
+    "coletadoEm": "2026-11-29T18:43:06.916Z"
   },
   {
     "id": "prefeitura-de-patrocinio-paulista-sp-divulga-editais-de-concurso-publico-e-processo-seletivo",
@@ -3977,7 +3998,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.475Z"
+    "coletadoEm": "2026-11-29T18:43:06.918Z"
   },
   {
     "id": "prefeitura-de-pilar-do-sul-sp-abre-concurso-publico-com-salarios-de-ate-6593",
@@ -4022,7 +4043,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.478Z"
+    "coletadoEm": "2026-11-29T18:43:06.920Z"
   },
   {
     "id": "prefeitura-de-pilar-do-sul-sp-abre-vaga-para-guarda-civil-municipal-feminina",
@@ -4066,7 +4087,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.480Z"
+    "coletadoEm": "2026-11-29T18:43:06.922Z"
   },
   {
     "id": "prefeitura-de-pinhalzinho-sp-abre-concurso-publico-com-salarios-de-ate-7723",
@@ -4112,7 +4133,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.483Z"
+    "coletadoEm": "2026-11-29T18:43:06.924Z"
   },
   {
     "id": "prefeitura-de-pontal-sp-abre-processo-seletivo-para-professores-e-psicopedagogos",
@@ -4156,7 +4177,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.485Z"
+    "coletadoEm": "2026-11-29T18:43:06.926Z"
   },
   {
     "id": "prefeitura-de-presidente-venceslau-sp-abre-selecao-para-profissionais-da-educacao",
@@ -4201,7 +4222,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.488Z"
+    "coletadoEm": "2026-11-29T18:43:06.928Z"
   },
   {
     "id": "prefeitura-de-ribeirao-corrente-sp-abre-processo-seletivo-para-diversos-cargos",
@@ -4248,7 +4269,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.490Z"
+    "coletadoEm": "2026-11-29T18:43:06.929Z"
   },
   {
     "id": "prefeitura-de-rio-grande-da-serra-sp-abre-concursos-com-61-vagas-e-salarios-de-ate-11-mil",
@@ -4295,7 +4316,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.493Z"
+    "coletadoEm": "2026-11-29T18:43:06.931Z"
   },
   {
     "id": "prefeitura-de-rosana-sp-abre-processo-seletivo-para-profissionais-da-educacao",
@@ -4340,7 +4361,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.495Z"
+    "coletadoEm": "2026-11-29T18:43:06.933Z"
   },
   {
     "id": "prefeitura-de-sales-sp-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva",
@@ -4386,7 +4407,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.497Z"
+    "coletadoEm": "2026-11-29T18:43:06.935Z"
   },
   {
     "id": "prefeitura-de-sandovalina-sp-abre-concurso-publico-para-tecnicos-de-enfermagem",
@@ -4431,7 +4452,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.499Z"
+    "coletadoEm": "2026-11-29T18:43:06.937Z"
   },
   {
     "id": "prefeitura-de-santa-branca-sp-abre-concurso-publico-com-salarios-de-ate-6892",
@@ -4478,7 +4499,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.502Z"
+    "coletadoEm": "2026-11-29T18:43:06.938Z"
   },
   {
     "id": "prefeitura-de-sao-carlos-sp-abre-concurso-publico-com-salarios-de-ate-9701",
@@ -4523,7 +4544,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.505Z"
+    "coletadoEm": "2026-11-29T18:43:06.941Z"
   },
   {
     "id": "prefeitura-de-sao-jose-da-bela-vista-sp-prorroga-inscricoes-de-concurso-publico",
@@ -4568,7 +4589,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.507Z"
+    "coletadoEm": "2026-11-29T18:43:06.943Z"
   },
   {
     "id": "prefeitura-de-sete-barras-sp-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6449",
@@ -4613,7 +4634,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.510Z"
+    "coletadoEm": "2026-11-29T18:43:06.945Z"
   },
   {
     "id": "prefeitura-de-suzano-sp-abre-concurso-publico-com-salarios-de-ate-12062",
@@ -4659,7 +4680,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.512Z"
+    "coletadoEm": "2026-11-29T18:43:06.947Z"
   },
   {
     "id": "prefeitura-de-taciba-sp-abre-processo-seletivo-para-cadastro-reserva-em-cargos-de-todos-os-niveis",
@@ -4704,7 +4725,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.514Z"
+    "coletadoEm": "2026-11-29T18:43:06.948Z"
   },
   {
     "id": "prefeitura-de-taiacu-sp-abre-processo-seletivo-para-professores-e-psicopedagogo",
@@ -4748,7 +4769,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.516Z"
+    "coletadoEm": "2026-11-29T18:43:06.950Z"
   },
   {
     "id": "prefeitura-de-taiacu-sp-abre-concurso-publico-com-salarios-de-5130-na-area-da-educacao",
@@ -4792,7 +4813,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.518Z"
+    "coletadoEm": "2026-11-29T18:43:06.952Z"
   },
   {
     "id": "prefeitura-de-tapirai-sp-abre-concurso-publico-com-salarios-de-ate-7991",
@@ -4839,7 +4860,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.521Z"
+    "coletadoEm": "2026-11-29T18:43:06.953Z"
   },
   {
     "id": "prefeitura-de-tarabai-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva-em-diversas-areas",
@@ -4885,7 +4906,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.523Z"
+    "coletadoEm": "2026-11-29T18:43:06.955Z"
   },
   {
     "id": "prefeitura-de-teodoro-sampaio-sp-abre-processos-seletivos-para-cadastro-reserva",
@@ -4930,7 +4951,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.525Z"
+    "coletadoEm": "2026-11-29T18:43:06.957Z"
   },
   {
     "id": "prefeitura-de-urania-sp-abre-concurso-publico-com-salarios-de-ate-4252",
@@ -4976,7 +4997,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.528Z"
+    "coletadoEm": "2026-11-29T18:43:06.959Z"
   },
   {
     "id": "prefeitura-de-vargem-grande-do-sul-sp-abre-concurso-publico-com-salarios-de-ate-10788",
@@ -5021,7 +5042,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.531Z"
+    "coletadoEm": "2026-11-29T18:43:06.961Z"
   },
   {
     "id": "prefeitura-de-cajobi-sp-abre-concurso-publico-e-processo-seletivo-para-diversos-niveis",
@@ -5067,7 +5088,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.533Z"
+    "coletadoEm": "2026-11-29T18:43:06.963Z"
   },
   {
     "id": "prefeitura-de-itapecerica-da-serra-sp-abre-concurso-publico-para-pedreiro",
@@ -5111,7 +5132,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.535Z"
+    "coletadoEm": "2026-11-29T18:43:06.964Z"
   },
   {
     "id": "prefeitura-de-osasco-sp-abre-selecao-com-salarios-de-ate-6781",
@@ -5156,7 +5177,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.537Z"
+    "coletadoEm": "2026-11-29T18:43:06.966Z"
   },
   {
     "id": "prefeitura-de-osasco-sp-abre-concurso-com-107-vagas-e-salarios-de-ate-8856",
@@ -5203,7 +5224,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.539Z"
+    "coletadoEm": "2026-11-29T18:43:06.967Z"
   },
   {
     "id": "prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de-ate-7497",
@@ -5250,7 +5271,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.541Z"
+    "coletadoEm": "2026-11-29T18:43:06.969Z"
   },
   {
     "id": "prefeitura-de-santana-de-parnaiba-sp-abre-concurso-para-vice-diretor-de-escola",
@@ -5294,7 +5315,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.543Z"
+    "coletadoEm": "2026-11-29T18:43:06.971Z"
   },
   {
     "id": "prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de-3587",
@@ -5338,7 +5359,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.545Z"
+    "coletadoEm": "2026-11-29T18:43:06.972Z"
   },
   {
     "id": "saae-de-aguas-de-lindoia-sp-abre-concurso-com-salarios-de-ate-6112",
@@ -5384,7 +5405,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.548Z"
+    "coletadoEm": "2026-11-29T18:43:06.975Z"
   },
   {
     "id": "setec-campinas-sp-abre-concurso-publico-para-o-cargo-de-procurador",
@@ -5428,7 +5449,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.550Z"
+    "coletadoEm": "2026-11-29T18:43:06.976Z"
   },
   {
     "id": "unesp-abre-concurso-para-assistente-administrativo-ii-na-area-de-materiais-em-aracatuba-sp",
@@ -5472,7 +5493,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.553Z"
+    "coletadoEm": "2026-11-29T18:43:06.978Z"
   },
   {
     "id": "unitau-sp-abre-concursos-publicos-com-vagas-em-taubate-e-caraguatatuba",
@@ -5519,7 +5540,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.558Z"
+    "coletadoEm": "2026-11-29T18:43:06.982Z"
   },
   {
     "id": "fauscs-sp-abre-selecao-para-residencia-medica-em-diversas-areas",
@@ -5563,7 +5584,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.564Z"
+    "coletadoEm": "2026-11-29T18:43:06.987Z"
   },
   {
     "id": "usp-sp-abre-10-novos-concursos-publicos-para-diversos-cargos",
@@ -5608,7 +5629,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.566Z"
+    "coletadoEm": "2026-11-29T18:43:06.988Z"
   },
   {
     "id": "prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes-de-concursos-para-guarda-municipal",
@@ -5653,7 +5674,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.567Z"
+    "coletadoEm": "2026-11-29T18:43:06.989Z"
   },
   {
     "id": "cefet-rj-rj-abre-processo-seletivo-com-310-vagas-para-cursos-tecnicos-subsequentes",
@@ -5701,61 +5722,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.568Z",
+    "coletadoEm": "2026-11-29T18:43:06.989Z",
     "publicadoEm": "2026-11-22T12:45:24-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:16.877Z"
-  },
-  {
-    "id": "mobi-rio-rj-abre-processo-seletivo-com-45-vagas-para-motorista-de-articulado",
-    "fonte": "PCI Concursos",
-    "classePCI": "na",
-    "status": "aberto",
-    "secao": "RIO DE JANEIRO",
-    "orgao": "CMTC - Companhia Municipal de Transportes Coletivos",
-    "titulo": "Mobi-Rio - RJ abre processo seletivo com 45 vagas para motorista de articulado",
-    "tipoSelecao": "processo_seletivo",
-    "urlPCI": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-45-vagas-para-motorista-de-articulado",
-    "uf": "RJ",
-    "vagas": 45,
-    "salarioMaximo": 4310.48,
-    "cargoResumo": "Motorista de articulado",
-    "escolaridades": [
-      "Fundamental"
-    ],
-    "inscricaoTexto": "28/11/2026",
-    "inscricaoFim": "2026-11-28",
-    "localizacao": {
-      "codigoIbge": 3304557,
-      "cidade": "Rio de Janeiro",
-      "uf": "RJ",
-      "latitude": -22.9129,
-      "longitude": -43.2003,
-      "tipo": "mencao",
-      "confianca": "baixa"
-    },
-    "localidades": [
-      {
-        "codigoIbge": 3304557,
-        "cidade": "Rio de Janeiro",
-        "uf": "RJ",
-        "latitude": -22.9129,
-        "longitude": -43.2003,
-        "tipo": "mencao",
-        "confianca": "baixa",
-        "exibirNoMapa": true,
-        "contexto": "No Rio de Janeiro (RJ), a Companhia Municipal de Transportes Coletivos (CMTC), Mobi-Rio, abriu Processo Seletivo Simplificado para preencher 45 vagas de motorista de articulado.",
-        "origemElemento": "p",
-        "contextos": [
-          "No Rio de Janeiro (RJ), a Companhia Municipal de Transportes Coletivos (CMTC), Mobi-Rio, abriu Processo Seletivo Simplificado para preencher 45 vagas de motorista de articulado."
-        ]
-      }
-    ],
-    "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.570Z",
-    "publicadoEm": "2026-11-23T17:58:17-03:00",
-    "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:17.726Z"
+    "enriquecidoEm": "2026-11-29T18:43:21.599Z"
   },
   {
     "id": "mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
@@ -5803,10 +5773,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.571Z",
+    "coletadoEm": "2026-11-29T18:43:06.991Z",
     "publicadoEm": "2026-11-27T17:23:25-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:18.575Z"
+    "enriquecidoEm": "2026-11-29T18:43:22.490Z"
   },
   {
     "id": "crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313",
@@ -5900,10 +5870,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.571Z",
+    "coletadoEm": "2026-11-29T18:43:06.992Z",
     "publicadoEm": "2026-11-12T14:33:55-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:19.431Z"
+    "enriquecidoEm": "2026-11-29T18:43:23.385Z"
   },
   {
     "id": "prefeitura-de-angra-dos-reis-rj-abre-concurso-publico-com-200-vagas-para-guarda-civil-municipal",
@@ -5947,7 +5917,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.573Z"
+    "coletadoEm": "2026-11-29T18:43:06.993Z"
   },
   {
     "id": "prefeitura-de-italva-rj-abre-concurso-publico-com-salarios-de-ate-12132",
@@ -5993,7 +5963,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.574Z"
+    "coletadoEm": "2026-11-29T18:43:06.994Z"
   },
   {
     "id": "prefeitura-de-rio-claro-rj-abre-processo-seletivo-para-diversos-niveis-com-salarios-de-ate-3170",
@@ -6039,7 +6009,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.575Z"
+    "coletadoEm": "2026-11-29T18:43:06.995Z"
   },
   {
     "id": "prefeitura-de-saquarema-rj-abre-selecao-para-agentes-de-saude-e-endemias",
@@ -6083,7 +6053,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.576Z"
+    "coletadoEm": "2026-11-29T18:43:06.995Z"
   },
   {
     "id": "hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-7950",
@@ -6134,10 +6104,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.579Z",
+    "coletadoEm": "2026-11-29T18:43:06.998Z",
     "publicadoEm": "2026-09-18T23:59:08-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:20.351Z"
+    "enriquecidoEm": "2026-11-29T18:43:24.327Z"
   },
   {
     "id": "pmmg-abre-concurso-com-90-vagas-para-o-curso-de-formacao-de-oficiais",
@@ -6163,10 +6133,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:03.582Z",
+    "coletadoEm": "2026-11-29T18:43:07.000Z",
     "publicadoEm": "2026-09-03T18:54:51-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:21.221Z"
+    "enriquecidoEm": "2026-11-29T18:43:25.231Z"
   },
   {
     "id": "prefeitura-de-contagem-mg-retifica-edital-de-concurso-publico",
@@ -6212,7 +6182,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.585Z"
+    "coletadoEm": "2026-11-29T18:43:07.002Z"
   },
   {
     "id": "prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-20128",
@@ -6259,7 +6229,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.587Z"
+    "coletadoEm": "2026-11-29T18:43:07.004Z"
   },
   {
     "id": "prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-8628",
@@ -6306,7 +6276,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.590Z"
+    "coletadoEm": "2026-11-29T18:43:07.007Z"
   },
   {
     "id": "camara-de-cachoeira-de-minas-mg-abre-processo-seletivo-para-assistente-tecnico",
@@ -6352,7 +6322,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.593Z"
+    "coletadoEm": "2026-11-29T18:43:07.009Z"
   },
   {
     "id": "camara-de-cachoeira-de-minas-mg-abre-concurso-publico-para-diversos-niveis-de-escolaridade",
@@ -6398,7 +6368,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.596Z"
+    "coletadoEm": "2026-11-29T18:43:07.011Z"
   },
   {
     "id": "camara-de-capela-nova-mg-abre-concurso-publico-para-diferentes-niveis-de-escolaridade",
@@ -6444,7 +6414,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.599Z"
+    "coletadoEm": "2026-11-29T18:43:07.013Z"
   },
   {
     "id": "camara-de-caratinga-mg-abre-concurso-publico-para-o-cargo-de-contador",
@@ -6488,7 +6458,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.602Z"
+    "coletadoEm": "2026-11-29T18:43:07.016Z"
   },
   {
     "id": "camara-de-carmo-da-cachoeira-mg-abre-vaga-para-agente-de-apoio-operacional",
@@ -6532,7 +6502,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.605Z"
+    "coletadoEm": "2026-11-29T18:43:07.018Z"
   },
   {
     "id": "camara-de-caxambu-mg-abre-concurso-publico-para-cinco-vagas-imediatas",
@@ -6577,7 +6547,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.607Z"
+    "coletadoEm": "2026-11-29T18:43:07.020Z"
   },
   {
     "id": "camara-de-coronel-xavier-chaves-mg-abre-concurso-publico-para-analista-administrativo-e-contador",
@@ -6622,7 +6592,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.610Z"
+    "coletadoEm": "2026-11-29T18:43:07.022Z"
   },
   {
     "id": "camara-de-curral-de-dentro-mg-abre-concurso-publico-com-cinco-vagas",
@@ -6667,7 +6637,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.613Z"
+    "coletadoEm": "2026-11-29T18:43:07.025Z"
   },
   {
     "id": "camara-de-estrela-do-sul-mg-abre-concurso-publico-com-sete-vagas",
@@ -6712,7 +6682,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.616Z"
+    "coletadoEm": "2026-11-29T18:43:07.027Z"
   },
   {
     "id": "camara-de-jacutinga-mg-abre-concurso-publico-com-salarios-de-ate-8054",
@@ -6759,7 +6729,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.620Z"
+    "coletadoEm": "2026-11-29T18:43:07.030Z"
   },
   {
     "id": "camara-de-lajinha-mg-abre-concurso-publico-para-o-cargo-de-controlador-interno",
@@ -6803,7 +6773,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.622Z"
+    "coletadoEm": "2026-11-29T18:43:07.033Z"
   },
   {
     "id": "camara-de-laranjal-mg-abre-concurso-com-salarios-de-ate-5296",
@@ -6848,7 +6818,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.625Z"
+    "coletadoEm": "2026-11-29T18:43:07.036Z"
   },
   {
     "id": "camara-de-natercia-mg-abre-concurso-publico-para-auxiliar-de-servicos-gerais-e-oficial-legislativo",
@@ -6893,7 +6863,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.628Z"
+    "coletadoEm": "2026-11-29T18:43:07.039Z"
   },
   {
     "id": "camara-de-nova-modica-mg-abre-concurso-publico-para-ouvidor",
@@ -6937,7 +6907,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.631Z"
+    "coletadoEm": "2026-11-29T18:43:07.042Z"
   },
   {
     "id": "camara-de-resende-costa-mg-abre-concurso-publico-para-continuo-e-motorista",
@@ -6982,7 +6952,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.634Z"
+    "coletadoEm": "2026-11-29T18:43:07.044Z"
   },
   {
     "id": "camara-de-santa-rita-do-sapucai-mg-abre-concurso-publico-para-diversos-niveis",
@@ -7028,7 +6998,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.637Z"
+    "coletadoEm": "2026-11-29T18:43:07.046Z"
   },
   {
     "id": "camara-de-sao-jose-do-alegre-mg-abre-concurso-para-controlador-interno",
@@ -7072,7 +7042,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.641Z"
+    "coletadoEm": "2026-11-29T18:43:07.049Z"
   },
   {
     "id": "camara-de-serranos-mg-abre-vagas-para-agente-administrativo-auxiliar-tecnico-legislativo-e-contador",
@@ -7117,7 +7087,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.643Z"
+    "coletadoEm": "2026-11-29T18:43:07.051Z"
   },
   {
     "id": "camara-de-tupaciguara-mg-abre-concurso-publico-com-10-vagas",
@@ -7163,7 +7133,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.646Z"
+    "coletadoEm": "2026-11-29T18:43:07.053Z"
   },
   {
     "id": "camara-de-unai-mg-abre-concurso-publico-com-remuneracao-de-9193",
@@ -7207,7 +7177,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.649Z"
+    "coletadoEm": "2026-11-29T18:43:07.055Z"
   },
   {
     "id": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
@@ -7360,10 +7330,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.651Z",
+    "coletadoEm": "2026-11-29T18:43:07.057Z",
     "publicadoEm": "2026-11-16T16:11:17-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:22.127Z"
+    "enriquecidoEm": "2026-11-29T18:43:26.166Z"
   },
   {
     "id": "crf-mg-abre-concurso-para-profissionais-de-diversas-areas",
@@ -7413,10 +7383,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.653Z",
+    "coletadoEm": "2026-11-29T18:43:07.058Z",
     "publicadoEm": "2026-11-26T10:54:04-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:23.000Z"
+    "enriquecidoEm": "2026-11-29T18:43:27.079Z"
   },
   {
     "id": "faepu-mg-abre-processo-seletivo-em-araguari-para-diversos-niveis-de-escolaridade",
@@ -7463,7 +7433,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.659Z"
+    "coletadoEm": "2026-11-29T18:43:07.062Z"
   },
   {
     "id": "fhemig-mg-abre-processo-seletivo-para-biomedicos-farmaceuticos-e-fonoaudiologos",
@@ -7511,10 +7481,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.661Z",
+    "coletadoEm": "2026-11-29T18:43:07.064Z",
     "publicadoEm": "2026-11-17T17:15:46-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:23.911Z"
+    "enriquecidoEm": "2026-11-29T18:43:28.002Z"
   },
   {
     "id": "fhemig-mg-abre-processos-seletivos-para-14-vagas-e-cadastro-reserva-em-belo-horizonte",
@@ -7558,7 +7528,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.665Z"
+    "coletadoEm": "2026-11-29T18:43:07.067Z"
   },
   {
     "id": "hospital-metropolitano-odilon-behrens-mg-abre-selecoes-para-tecnico-em-nutricao-e-agente-executivo-governamental",
@@ -7607,10 +7577,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.667Z",
+    "coletadoEm": "2026-11-29T18:43:07.069Z",
     "publicadoEm": "2026-11-19T19:03:00-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:24.785Z"
+    "enriquecidoEm": "2026-11-29T18:43:28.914Z"
   },
   {
     "id": "prefeitura-de-agua-boa-mg-abre-concurso-publico-com-salarios-de-ate-13945",
@@ -7657,7 +7627,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.670Z"
+    "coletadoEm": "2026-11-29T18:43:07.071Z"
   },
   {
     "id": "prefeitura-de-alfenas-mg-abre-processo-seletivo-para-a-area-da-educacao",
@@ -7702,7 +7672,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.674Z"
+    "coletadoEm": "2026-11-29T18:43:07.074Z"
   },
   {
     "id": "prefeitura-de-alvinopolis-mg-publica-retificacoes-de-concurso-publico-com-salarios-de-ate-17954",
@@ -7749,7 +7719,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.677Z"
+    "coletadoEm": "2026-11-29T18:43:07.076Z"
   },
   {
     "id": "prefeitura-de-antonio-prado-de-minas-mg-abre-concurso-publico-para-diversos-cargos",
@@ -7796,7 +7766,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.680Z"
+    "coletadoEm": "2026-11-29T18:43:07.079Z"
   },
   {
     "id": "prefeitura-de-araujos-mg-abre-processos-seletivos-com-salarios-de-ate-13865",
@@ -7843,7 +7813,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.683Z"
+    "coletadoEm": "2026-11-29T18:43:07.081Z"
   },
   {
     "id": "prefeitura-de-carmo-da-cachoeira-mg-abre-selecao-para-agentes-de-saude-e-de-endemias",
@@ -7887,7 +7857,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.686Z"
+    "coletadoEm": "2026-11-29T18:43:07.083Z"
   },
   {
     "id": "prefeitura-de-claudio-mg-divulga-processo-seletivo-para-fisioterapeuta",
@@ -7931,7 +7901,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.688Z"
+    "coletadoEm": "2026-11-29T18:43:07.086Z"
   },
   {
     "id": "prefeitura-de-claudio-mg-abre-concurso-publico-para-cargos-de-nivel-superior-na-educacao",
@@ -7975,7 +7945,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.691Z"
+    "coletadoEm": "2026-11-29T18:43:07.088Z"
   },
   {
     "id": "prefeitura-de-confins-mg-abre-processo-seletivo-para-a-secretaria-de-educacao",
@@ -8021,7 +7991,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.694Z"
+    "coletadoEm": "2026-11-29T18:43:07.090Z"
   },
   {
     "id": "prefeitura-de-coroaci-mg-abre-processo-seletivo-com-19-vagas-na-saude",
@@ -8065,7 +8035,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.696Z"
+    "coletadoEm": "2026-11-29T18:43:07.092Z"
   },
   {
     "id": "prefeitura-de-curvelo-mg-abre-processo-seletivo-para-o-cargo-de-lacador-manejador-de-animais",
@@ -8109,7 +8079,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.699Z"
+    "coletadoEm": "2026-11-29T18:43:07.094Z"
   },
   {
     "id": "prefeitura-de-inhapim-mg-abre-concurso-publico-com-salarios-de-ate-11232",
@@ -8156,7 +8126,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.702Z"
+    "coletadoEm": "2026-11-29T18:43:07.097Z"
   },
   {
     "id": "prefeitura-de-itauna-mg-abre-concurso-publico-para-agente-de-transito",
@@ -8200,7 +8170,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.704Z"
+    "coletadoEm": "2026-11-29T18:43:07.099Z"
   },
   {
     "id": "prefeitura-de-itueta-mg-abre-concurso-publico-para-diversos-cargos",
@@ -8245,7 +8215,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.707Z"
+    "coletadoEm": "2026-11-29T18:43:07.101Z"
   },
   {
     "id": "prefeitura-de-japaraiba-mg-abre-selecoes-com-nove-vagas-e-salarios-de-ate-3227",
@@ -8290,7 +8260,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.710Z"
+    "coletadoEm": "2026-11-29T18:43:07.103Z"
   },
   {
     "id": "prefeitura-de-joao-monlevade-mg-abre-vagas-para-medicos-plantonistas-com-especializacao",
@@ -8334,7 +8304,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.712Z"
+    "coletadoEm": "2026-11-29T18:43:07.105Z"
   },
   {
     "id": "prefeitura-de-lagoa-santa-mg-abre-concurso-publico-com-salarios-de-ate-8860",
@@ -8381,7 +8351,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.715Z"
+    "coletadoEm": "2026-11-29T18:43:07.107Z"
   },
   {
     "id": "prefeitura-de-leopoldina-mg-abre-processo-seletivo-para-medico-veterinario",
@@ -8425,7 +8395,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.718Z"
+    "coletadoEm": "2026-11-29T18:43:07.110Z"
   },
   {
     "id": "prefeitura-de-leopoldina-mg-abre-concurso-com-vagas-para-guarda-civil-municipal",
@@ -8469,7 +8439,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.738Z"
+    "coletadoEm": "2026-11-29T18:43:07.127Z"
   },
   {
     "id": "prefeitura-de-luislandia-mg-abre-concurso-publico-com-vagas-em-diversas-areas",
@@ -8516,7 +8486,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.741Z"
+    "coletadoEm": "2026-11-29T18:43:07.129Z"
   },
   {
     "id": "prefeitura-de-montes-claros-mg-abre-processo-seletivo-com-123-vagas-na-saude",
@@ -8562,7 +8532,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.744Z"
+    "coletadoEm": "2026-11-29T18:43:07.132Z"
   },
   {
     "id": "prefeitura-de-munhoz-mg-abre-concurso-publico-para-cargos-de-nivel-superior",
@@ -8606,7 +8576,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.747Z"
+    "coletadoEm": "2026-11-29T18:43:07.134Z"
   },
   {
     "id": "prefeitura-de-nova-resende-mg-abre-selecao-com-41-vagas-e-salarios-de-ate-4425",
@@ -8652,7 +8622,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.750Z"
+    "coletadoEm": "2026-11-29T18:43:07.136Z"
   },
   {
     "id": "prefeitura-de-olimpio-noronha-mg-abre-selecao-para-agente-comunitario-de-saude",
@@ -8696,7 +8666,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.753Z"
+    "coletadoEm": "2026-11-29T18:43:07.139Z"
   },
   {
     "id": "prefeitura-de-pains-mg-divulga-editais-de-concurso-publico-e-processo-seletivo",
@@ -8741,7 +8711,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.755Z"
+    "coletadoEm": "2026-11-29T18:43:07.141Z"
   },
   {
     "id": "prefeitura-de-patis-mg-abre-concurso-com-salarios-de-ate-13500",
@@ -8788,7 +8758,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.758Z"
+    "coletadoEm": "2026-11-29T18:43:07.143Z"
   },
   {
     "id": "prefeitura-de-piedade-do-rio-grande-mg-abre-selecao-para-agentes-de-saude-e-endemias",
@@ -8832,7 +8802,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.761Z"
+    "coletadoEm": "2026-11-29T18:43:07.145Z"
   },
   {
     "id": "prefeitura-de-pirapora-mg-abre-selecao-para-tripulacao-de-embarcacao-historica",
@@ -8876,7 +8846,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.764Z"
+    "coletadoEm": "2026-11-29T18:43:07.148Z"
   },
   {
     "id": "prefeitura-de-ponte-nova-mg-abre-processo-seletivo-para-profissionais-da-educacao-basica",
@@ -8921,7 +8891,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.767Z"
+    "coletadoEm": "2026-11-29T18:43:07.150Z"
   },
   {
     "id": "prefeitura-de-porto-firme-mg-abre-novo-concurso-publico-com-salarios-de-ate-3873",
@@ -8966,7 +8936,53 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.770Z"
+    "coletadoEm": "2026-11-29T18:43:07.152Z"
+  },
+  {
+    "id": "prefeitura-de-recreio-mg-abre-processo-seletivo-para-monitor-escolar-e-motorista",
+    "fonte": "PCI Concursos",
+    "classePCI": "na",
+    "status": "aberto",
+    "secao": "MINAS GERAIS",
+    "orgao": "Prefeitura de Recreio",
+    "titulo": "Prefeitura de Recreio - MG abre processo seletivo para Monitor Escolar e Motorista",
+    "tipoSelecao": "processo_seletivo",
+    "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-recreio-mg-abre-processo-seletivo-para-monitor-escolar-e-motorista",
+    "uf": "MG",
+    "vagas": 2,
+    "salarioMaximo": 1735.35,
+    "cargoResumo": "Monitor Escolar, Motorista",
+    "escolaridades": [
+      "Fundamental",
+      "Médio",
+      "Superior"
+    ],
+    "inscricaoTexto": "10 a16/12/2026",
+    "inscricaoFim": "2026-12-16",
+    "localizacao": {
+      "codigoIbge": 3154101,
+      "cidade": "Recreio",
+      "uf": "MG",
+      "latitude": -21.5289,
+      "longitude": -42.4676,
+      "tipo": "nome_orgao_ou_titulo",
+      "confianca": "alta"
+    },
+    "localidades": [
+      {
+        "codigoIbge": 3154101,
+        "cidade": "Recreio",
+        "uf": "MG",
+        "latitude": -21.5289,
+        "longitude": -42.4676,
+        "tipo": "nome_orgao_ou_titulo",
+        "confianca": "alta",
+        "exibirNoMapa": true,
+        "contexto": "Prefeitura de Recreio — Prefeitura de Recreio - MG abre processo seletivo para Monitor Escolar e Motorista"
+      }
+    ],
+    "localizacaoPendente": false,
+    "coletadoEm": "2026-11-29T18:43:07.155Z"
   },
   {
     "id": "prefeitura-de-salto-da-divisa-mg-abre-selecao-para-agentes-de-saude-e-de-endemias",
@@ -9010,7 +9026,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.773Z"
+    "coletadoEm": "2026-11-29T18:43:07.157Z"
   },
   {
     "id": "prefeitura-de-santa-rita-de-jacutinga-mg-abre-concurso-publico-com-salarios-de-ate-10207",
@@ -9057,7 +9073,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.776Z"
+    "coletadoEm": "2026-11-29T18:43:07.161Z"
   },
   {
     "id": "prefeitura-de-santana-dos-montes-mg-abre-concurso-publico-com-salarios-de-ate-20418",
@@ -9104,7 +9120,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.780Z"
+    "coletadoEm": "2026-11-29T18:43:07.163Z"
   },
   {
     "id": "prefeitura-de-santo-antonio-do-itambe-mg-abre-processo-seletivo-para-diversos-niveis",
@@ -9151,7 +9167,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.783Z"
+    "coletadoEm": "2026-11-29T18:43:07.166Z"
   },
   {
     "id": "prefeitura-de-sao-jose-do-divino-mg-abre-concurso-publico-para-diversos-cargos",
@@ -9198,7 +9214,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.787Z"
+    "coletadoEm": "2026-11-29T18:43:07.169Z"
   },
   {
     "id": "prefeitura-de-sao-jose-do-divino-mg-abre-processo-seletivo-com-18-vagas-imediatas",
@@ -9244,7 +9260,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.791Z"
+    "coletadoEm": "2026-11-29T18:43:07.172Z"
   },
   {
     "id": "prefeitura-de-sao-pedro-da-uniao-mg-abre-concurso-com-salarios-de-ate-17612",
@@ -9291,7 +9307,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.794Z"
+    "coletadoEm": "2026-11-29T18:43:07.174Z"
   },
   {
     "id": "prefeitura-de-sao-romao-mg-abre-selecao-para-agentes-de-saude-e-agentes-de-combate-as-endemias",
@@ -9335,7 +9351,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.797Z"
+    "coletadoEm": "2026-11-29T18:43:07.177Z"
   },
   {
     "id": "prefeitura-de-sao-tomas-de-aquino-mg-abre-processo-seletivo-com-salarios-de-ate-4978",
@@ -9381,7 +9397,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.800Z"
+    "coletadoEm": "2026-11-29T18:43:07.179Z"
   },
   {
     "id": "prefeitura-de-sao-tomas-de-aquino-mg-abre-processo-seletivo-para-diversos-niveis-de-escolaridade",
@@ -9426,7 +9442,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.803Z"
+    "coletadoEm": "2026-11-29T18:43:07.182Z"
   },
   {
     "id": "prefeitura-de-sao-tomas-de-aquino-mg-abre-vagas-para-secretaria-de-desenvolvimento-social",
@@ -9471,7 +9487,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.806Z"
+    "coletadoEm": "2026-11-29T18:43:07.183Z"
   },
   {
     "id": "prefeitura-de-tocos-do-moji-mg-retifica-edital-de-processo-seletivo-para-agente-comunitario-de-saude",
@@ -9515,7 +9531,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.809Z"
+    "coletadoEm": "2026-11-29T18:43:07.186Z"
   },
   {
     "id": "semec-de-nova-serrana-mg-abre-processo-seletivo-para-diversos-cargos-na-educacao",
@@ -9562,7 +9578,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.812Z"
+    "coletadoEm": "2026-11-29T18:43:07.188Z"
   },
   {
     "id": "prefeitura-de-nova-lima-mg-abre-processo-seletivo-com-salarios-de-ate-8106",
@@ -9608,7 +9624,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.815Z"
+    "coletadoEm": "2026-11-29T18:43:07.191Z"
   },
   {
     "id": "banestes-corretora-es-abre-concurso-para-assistente-securitario",
@@ -9686,10 +9702,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.815Z",
+    "coletadoEm": "2026-11-29T18:43:07.191Z",
     "publicadoEm": "2026-11-11T16:50:15-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:25.641Z"
+    "enriquecidoEm": "2026-11-29T18:43:29.811Z"
   },
   {
     "id": "banestes-es-abre-concurso-publico-para-cargos-de-nivel-superior",
@@ -9752,10 +9768,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.816Z",
+    "coletadoEm": "2026-11-29T18:43:07.191Z",
     "publicadoEm": "2026-11-11T16:58:05-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:26.483Z"
+    "enriquecidoEm": "2026-11-29T18:43:30.710Z"
   },
   {
     "id": "banestes-e-banestes-seguros-es-retificam-concursos-para-cadastro-de-reserva",
@@ -9819,10 +9835,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.816Z",
+    "coletadoEm": "2026-11-29T18:43:07.192Z",
     "publicadoEm": "2026-10-26T14:14:56-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:27.336Z"
+    "enriquecidoEm": "2026-11-29T18:43:31.608Z"
   },
   {
     "id": "camara-de-aracruz-es-abre-concurso-publico-com-salarios-de-ate-6614",
@@ -9867,7 +9883,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.817Z"
+    "coletadoEm": "2026-11-29T18:43:07.192Z"
   },
   {
     "id": "camara-de-cachoeiro-de-itapemirim-es-abre-concurso-publico-com-salarios-de-ate-7046",
@@ -9911,7 +9927,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.819Z"
+    "coletadoEm": "2026-11-29T18:43:07.194Z"
   },
   {
     "id": "camara-de-piuma-es-abre-concurso-publico-com-salarios-de-ate-9018",
@@ -9956,7 +9972,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.820Z"
+    "coletadoEm": "2026-11-29T18:43:07.195Z"
   },
   {
     "id": "cim-expandida-sul-es-abre-processo-seletivo-com-vagas-imediatas-e-cadastro-de-reserva",
@@ -10006,10 +10022,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.820Z",
+    "coletadoEm": "2026-11-29T18:43:07.195Z",
     "publicadoEm": "2026-11-16T13:37:28-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:28.185Z"
+    "enriquecidoEm": "2026-11-29T18:43:32.500Z"
   },
   {
     "id": "idaf-es-abre-concurso-publico-com-salarios-de-ate-8477",
@@ -10036,10 +10052,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:03.821Z",
+    "coletadoEm": "2026-11-29T18:43:07.195Z",
     "publicadoEm": "2026-10-28T09:55:33-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:29.025Z"
+    "enriquecidoEm": "2026-11-29T18:43:33.383Z"
   },
   {
     "id": "santa-casa-de-misericordia-de-vitoria-es-abre-vaga-para-radio-operador-no-samu-192",
@@ -10083,7 +10099,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.822Z"
+    "coletadoEm": "2026-11-29T18:43:07.197Z"
   },
   {
     "id": "prefeitura-de-anchieta-es-abre-concurso-publico-com-salarios-de-ate-14000",
@@ -10129,7 +10145,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.823Z"
+    "coletadoEm": "2026-11-29T18:43:07.197Z"
   },
   {
     "id": "prefeitura-de-anchieta-es-abre-concurso-publico-com-salarios-de-ate-7362",
@@ -10175,7 +10191,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.824Z"
+    "coletadoEm": "2026-11-29T18:43:07.198Z"
   },
   {
     "id": "prefeitura-de-anchieta-es-abre-processo-seletivo-com-34-vagas-para-guarda-vidas",
@@ -10219,7 +10235,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.827Z"
+    "coletadoEm": "2026-11-29T18:43:07.201Z"
   },
   {
     "id": "prefeitura-de-muqui-es-abre-concurso-publico-com-diversas-vagas",
@@ -10266,7 +10282,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.828Z"
+    "coletadoEm": "2026-11-29T18:43:07.202Z"
   },
   {
     "id": "prefeitura-de-sao-roque-do-canaa-es-abre-concurso-publico-com-salarios-de-ate-6723",
@@ -10313,7 +10329,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.829Z"
+    "coletadoEm": "2026-11-29T18:43:07.203Z"
   },
   {
     "id": "sedu-es-abre-processo-seletivo-para-agente-de-integracao-escolar-com-bolsa-de-2300",
@@ -10339,10 +10355,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:03.830Z",
+    "coletadoEm": "2026-11-29T18:43:07.203Z",
     "publicadoEm": "2026-11-26T17:53:29-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:29.872Z"
+    "enriquecidoEm": "2026-11-29T18:43:34.271Z"
   },
   {
     "id": "tce-es-abre-processo-seletivo-com-vagas-na-area-de-tecnologia",
@@ -10368,10 +10384,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:03.830Z",
+    "coletadoEm": "2026-11-29T18:43:07.204Z",
     "publicadoEm": "2026-11-16T14:39:04-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:30.709Z"
+    "enriquecidoEm": "2026-11-29T18:43:35.162Z"
   },
   {
     "id": "camara-de-pinhao-pr-abre-concurso-publico-com-salarios-de-ate-7785",
@@ -10417,7 +10433,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.833Z"
+    "coletadoEm": "2026-11-29T18:43:07.206Z"
   },
   {
     "id": "cro-pr-abre-concurso-publico-com-12-vagas-e-salarios-de-ate-14318",
@@ -10512,10 +10528,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.834Z",
+    "coletadoEm": "2026-11-29T18:43:07.207Z",
     "publicadoEm": "2026-11-24T17:52:44-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:31.581Z"
+    "enriquecidoEm": "2026-11-29T18:43:36.071Z"
   },
   {
     "id": "fasmo-de-morretes-pr-abre-processo-seletivo-para-cadastro-reserva-em-cargos-de-saude",
@@ -10560,7 +10576,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.838Z"
+    "coletadoEm": "2026-11-29T18:43:07.210Z"
   },
   {
     "id": "prefeitura-de-bandeirantes-pr-abre-selecao-com-29-vagas-para-motorista-e-vigia",
@@ -10605,7 +10621,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.840Z"
+    "coletadoEm": "2026-11-29T18:43:07.211Z"
   },
   {
     "id": "prefeitura-de-cerro-azul-pr-abre-selecao-para-assistente-social-com-salario-de-5210",
@@ -10649,7 +10665,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.842Z"
+    "coletadoEm": "2026-11-29T18:43:07.213Z"
   },
   {
     "id": "prefeitura-de-foz-do-iguacu-pr-abre-processo-seletivo-para-profissionais-da-educacao",
@@ -10695,7 +10711,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.844Z"
+    "coletadoEm": "2026-11-29T18:43:07.215Z"
   },
   {
     "id": "prefeitura-de-itambaraca-pr-abre-selecao-com-salarios-de-ate-6800",
@@ -10741,7 +10757,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.845Z"
+    "coletadoEm": "2026-11-29T18:43:07.216Z"
   },
   {
     "id": "prefeitura-de-mandaguari-pr-abre-selecao-para-enfermeiro-com-salario-de-4919",
@@ -10785,7 +10801,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.847Z"
+    "coletadoEm": "2026-11-29T18:43:07.218Z"
   },
   {
     "id": "prefeitura-de-palmital-pr-abre-concurso-publico-com-salarios-de-ate-22836",
@@ -10832,7 +10848,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.849Z"
+    "coletadoEm": "2026-11-29T18:43:07.219Z"
   },
   {
     "id": "prefeitura-de-quedas-do-iguacu-pr-retifica-edital-de-concurso-publico",
@@ -10878,7 +10894,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.851Z"
+    "coletadoEm": "2026-11-29T18:43:07.221Z"
   },
   {
     "id": "prefeitura-de-realeza-pr-abre-concurso-publico-para-controlador-interno-e-procurador-juridico",
@@ -10922,7 +10938,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.853Z"
+    "coletadoEm": "2026-11-29T18:43:07.223Z"
   },
   {
     "id": "prefeitura-de-rio-negro-pr-abre-selecao-para-auxiliar-de-saude-bucal",
@@ -10966,7 +10982,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.855Z"
+    "coletadoEm": "2026-11-29T18:43:07.224Z"
   },
   {
     "id": "municipio-de-salto-do-lontra-pr-abre-concurso-com-salarios-de-ate-20-8-mil-para-medicos",
@@ -11010,7 +11026,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.858Z"
+    "coletadoEm": "2026-11-29T18:43:07.226Z"
   },
   {
     "id": "prefeitura-de-sao-pedro-do-iguacu-pr-abre-selecao-para-a-casa-lar-nossa-senhora-de-fatima",
@@ -11055,7 +11071,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.860Z"
+    "coletadoEm": "2026-11-29T18:43:07.227Z"
   },
   {
     "id": "prefeitura-de-senges-pr-abre-concurso-publico-para-guarda-civil-municipal",
@@ -11099,7 +11115,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.862Z"
+    "coletadoEm": "2026-11-29T18:43:07.229Z"
   },
   {
     "id": "prefeitura-de-siqueira-campos-pr-abre-processo-seletivo-para-a-area-da-educacao",
@@ -11145,7 +11161,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.864Z"
+    "coletadoEm": "2026-11-29T18:43:07.230Z"
   },
   {
     "id": "prefeitura-de-umuarama-pr-abre-concurso-publico-para-medicos-generalistas",
@@ -11189,7 +11205,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.865Z"
+    "coletadoEm": "2026-11-29T18:43:07.232Z"
   },
   {
     "id": "prefeitura-de-nova-alianca-do-ivai-pr-abre-concurso-para-agente-de-combate-as-endemias",
@@ -11233,7 +11249,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.868Z"
+    "coletadoEm": "2026-11-29T18:43:07.233Z"
   },
   {
     "id": "terminais-aereos-de-maringa-pr-abrem-concurso-publico-com-salarios-de-ate-9921",
@@ -11279,7 +11295,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.870Z"
+    "coletadoEm": "2026-11-29T18:43:07.235Z"
   },
   {
     "id": "seed-pr-abre-processo-seletivo-para-profissionais-da-educacao",
@@ -11306,10 +11322,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:03.871Z",
+    "coletadoEm": "2026-11-29T18:43:07.236Z",
     "publicadoEm": "2026-11-17T16:43:26-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:32.433Z"
+    "enriquecidoEm": "2026-11-29T18:43:36.965Z"
   },
   {
     "id": "unespar-pr-abre-processo-seletivo-para-agente-universitario-profissional",
@@ -11406,10 +11422,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.872Z",
+    "coletadoEm": "2026-11-29T18:43:07.237Z",
     "publicadoEm": "2026-11-10T15:44:14-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:33.308Z"
+    "enriquecidoEm": "2026-11-29T18:43:37.889Z"
   },
   {
     "id": "unioeste-pr-abre-processo-seletivo-para-agentes-universitarios-no-huop",
@@ -11459,10 +11475,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.873Z",
+    "coletadoEm": "2026-11-29T18:43:07.238Z",
     "publicadoEm": "2026-10-02T17:55:43-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:34.176Z"
+    "enriquecidoEm": "2026-11-29T18:43:38.856Z"
   },
   {
     "id": "camara-de-boa-vista-do-incra-rs-abre-concurso-publico-para-agente-administrativo-e-agente-de-apoio",
@@ -11507,7 +11523,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.876Z"
+    "coletadoEm": "2026-11-29T18:43:07.240Z"
   },
   {
     "id": "camara-de-soledade-rs-abre-concurso-publico-com-salarios-de-ate-4381",
@@ -11553,7 +11569,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.878Z"
+    "coletadoEm": "2026-11-29T18:43:07.242Z"
   },
   {
     "id": "camara-de-pinheiro-machado-rs-abre-concurso-publico-para-motorista-e-servente",
@@ -11597,7 +11613,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.880Z"
+    "coletadoEm": "2026-11-29T18:43:07.244Z"
   },
   {
     "id": "fundacao-hospitalar-getulio-vargas-rs-abre-processo-seletivo-para-medicos",
@@ -11641,7 +11657,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.883Z"
+    "coletadoEm": "2026-11-29T18:43:07.246Z"
   },
   {
     "id": "fms-de-sao-leopoldo-rs-abre-selecao-com-23-vagas-e-salarios-de-ate-19574",
@@ -11687,7 +11703,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.886Z"
+    "coletadoEm": "2026-11-29T18:43:07.248Z"
   },
   {
     "id": "fundacao-escola-tecnica-liberato-salzano-vieira-da-cunha-rs-abre-concurso-publico-para-diversos-cargos",
@@ -11732,7 +11748,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.889Z"
+    "coletadoEm": "2026-11-29T18:43:07.250Z"
   },
   {
     "id": "grupo-hospitalar-conceicao-rs-abre-concurso-para-cadastro-de-reserva-em-diversas-areas",
@@ -11782,10 +11798,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.890Z",
+    "coletadoEm": "2026-11-29T18:43:07.251Z",
     "publicadoEm": "2026-11-05T10:22:26-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:35.085Z"
+    "enriquecidoEm": "2026-11-29T18:43:39.844Z"
   },
   {
     "id": "iffar-rs-abre-concurso-publico-para-cargos-de-niveis-medio-e-superior",
@@ -11831,7 +11847,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.894Z"
+    "coletadoEm": "2026-11-29T18:43:07.254Z"
   },
   {
     "id": "iprec-de-cachoeirinha-rs-abre-concurso-para-agente-previdenciario",
@@ -11875,7 +11891,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.897Z"
+    "coletadoEm": "2026-11-29T18:43:07.256Z"
   },
   {
     "id": "prefeitura-de-ajuricaba-rs-abre-processo-seletivo-para-servente",
@@ -11919,7 +11935,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.909Z"
+    "coletadoEm": "2026-11-29T18:43:07.265Z"
   },
   {
     "id": "prefeitura-de-antonio-prado-rs-abre-concurso-publico-com-salarios-de-ate-10352",
@@ -11965,7 +11981,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.912Z"
+    "coletadoEm": "2026-11-29T18:43:07.267Z"
   },
   {
     "id": "prefeitura-de-boa-vista-do-sul-rs-abre-vaga-para-secretario-de-escola",
@@ -12009,7 +12025,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.914Z"
+    "coletadoEm": "2026-11-29T18:43:07.269Z"
   },
   {
     "id": "prefeitura-de-carazinho-rs-abre-selecao-para-cadastro-reserva-com-salarios-de-ate-5417",
@@ -12055,7 +12071,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.916Z"
+    "coletadoEm": "2026-11-29T18:43:07.271Z"
   },
   {
     "id": "prefeitura-de-casca-rs-abre-processos-seletivos-para-motorista-e-operador-de-maquinas-com-salarios-de-ate-3380",
@@ -12099,7 +12115,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.918Z"
+    "coletadoEm": "2026-11-29T18:43:07.272Z"
   },
   {
     "id": "prefeitura-de-caxias-do-sul-rs-divulga-editais-de-concurso-publico",
@@ -12145,7 +12161,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.921Z"
+    "coletadoEm": "2026-11-29T18:43:07.274Z"
   },
   {
     "id": "prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
@@ -12190,7 +12206,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.923Z"
+    "coletadoEm": "2026-11-29T18:43:07.276Z"
   },
   {
     "id": "prefeitura-de-erechim-rs-abre-selecao-para-analistas-projetistas-com-nivel-superior",
@@ -12234,7 +12250,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.925Z"
+    "coletadoEm": "2026-11-29T18:43:07.278Z"
   },
   {
     "id": "prefeitura-de-fagundes-varela-rs-abre-selecao-para-tecnico-em-enfermagem",
@@ -12278,7 +12294,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.927Z"
+    "coletadoEm": "2026-11-29T18:43:07.280Z"
   },
   {
     "id": "prefeitura-de-feliz-rs-abre-processo-seletivo-para-diversos-cargos",
@@ -12324,7 +12340,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.930Z"
+    "coletadoEm": "2026-11-29T18:43:07.283Z"
   },
   {
     "id": "prefeitura-de-flores-da-cunha-rs-abre-selecao-para-medico-ginecologista-com-salario-de-10063",
@@ -12368,7 +12384,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.934Z"
+    "coletadoEm": "2026-11-29T18:43:07.285Z"
   },
   {
     "id": "prefeitura-de-fontoura-xavier-rs-anuncia-editais-de-concurso-publico-e-processo-seletivo",
@@ -12413,7 +12429,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.936Z"
+    "coletadoEm": "2026-11-29T18:43:07.287Z"
   },
   {
     "id": "prefeitura-de-guabiju-rs-abre-concurso-publico-com-salarios-de-ate-6483",
@@ -12460,7 +12476,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.938Z"
+    "coletadoEm": "2026-11-29T18:43:07.288Z"
   },
   {
     "id": "prefeitura-de-maquine-rs-abre-selecao-para-monitor-escolar",
@@ -12504,7 +12520,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.940Z"
+    "coletadoEm": "2026-11-29T18:43:07.290Z"
   },
   {
     "id": "prefeitura-de-nova-prata-rs-abre-selecao-com-30-vagas-para-servente",
@@ -12548,7 +12564,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.942Z"
+    "coletadoEm": "2026-11-29T18:43:07.291Z"
   },
   {
     "id": "prefeitura-de-novo-xingu-rs-abre-concurso-publico-com-salarios-de-ate-8797",
@@ -12595,7 +12611,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.944Z"
+    "coletadoEm": "2026-11-29T18:43:07.293Z"
   },
   {
     "id": "prefeitura-de-pareci-novo-rs-abre-concurso-com-45-vagas-e-salarios-de-ate-12066",
@@ -12641,7 +12657,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.947Z"
+    "coletadoEm": "2026-11-29T18:43:07.295Z"
   },
   {
     "id": "prefeitura-de-pareci-novo-rs-abre-processo-seletivo-para-agentes-de-saude-e-endemias",
@@ -12685,7 +12701,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.948Z"
+    "coletadoEm": "2026-11-29T18:43:07.296Z"
   },
   {
     "id": "prefeitura-de-porto-alegre-rs-abre-selecao-para-programa-de-residencia-tecnico-superior",
@@ -12729,7 +12745,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.951Z"
+    "coletadoEm": "2026-11-29T18:43:07.298Z"
   },
   {
     "id": "prefeitura-de-santo-antonio-da-patrulha-rs-abre-selecao-para-o-cargo-de-cuidador-social",
@@ -12774,7 +12790,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.953Z"
+    "coletadoEm": "2026-11-29T18:43:07.301Z"
   },
   {
     "id": "prefeitura-de-santo-antonio-da-patrulha-rs-abre-selecao-para-cadastro-reserva-na-educacao",
@@ -12818,7 +12834,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.955Z"
+    "coletadoEm": "2026-11-29T18:43:07.303Z"
   },
   {
     "id": "prefeitura-de-sao-jose-do-hortencio-rs-abre-selecao-para-cadastro-reserva-em-servicos-gerais",
@@ -12862,7 +12878,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.958Z"
+    "coletadoEm": "2026-11-29T18:43:07.305Z"
   },
   {
     "id": "prefeitura-de-sao-jose-do-inhacora-rs-abre-concurso-para-diversos-niveis-de-escolaridade",
@@ -12908,7 +12924,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.961Z"
+    "coletadoEm": "2026-11-29T18:43:07.307Z"
   },
   {
     "id": "prefeitura-de-sao-jose-do-inhacora-rs-abre-selecao-para-agente-de-saude-e-de-endemias",
@@ -12952,7 +12968,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.963Z"
+    "coletadoEm": "2026-11-29T18:43:07.309Z"
   },
   {
     "id": "prefeitura-de-sao-jose-do-inhacora-rs-abre-selecao-para-cadastro-de-reserva-na-educacao",
@@ -12997,7 +13013,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.965Z"
+    "coletadoEm": "2026-11-29T18:43:07.310Z"
   },
   {
     "id": "prefeitura-de-sede-nova-rs-abre-concurso-publico-e-processo-seletivo-com-diversas-vagas",
@@ -13044,7 +13060,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.967Z"
+    "coletadoEm": "2026-11-29T18:43:07.312Z"
   },
   {
     "id": "prefeitura-de-tio-hugo-rs-abre-concurso-publico-para-o-cargo-de-tesoureiro",
@@ -13088,7 +13104,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.970Z"
+    "coletadoEm": "2026-11-29T18:43:07.314Z"
   },
   {
     "id": "prefeitura-de-torres-rs-abre-processo-seletivo-para-diretores-e-vice-diretores-escolares",
@@ -13132,7 +13148,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.972Z"
+    "coletadoEm": "2026-11-29T18:43:07.316Z"
   },
   {
     "id": "prefeitura-de-trindade-do-sul-rs-abre-processo-seletivo-para-medicos-com-salarios-de-ate-16500",
@@ -13176,7 +13192,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.975Z"
+    "coletadoEm": "2026-11-29T18:43:07.317Z"
   },
   {
     "id": "trt4-rs-abre-concurso-publico-para-analistas-e-tecnicos-judiciarios",
@@ -13239,10 +13255,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.976Z",
+    "coletadoEm": "2026-11-29T18:43:07.319Z",
     "publicadoEm": "2026-10-22T13:22:30-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:35.979Z"
+    "enriquecidoEm": "2026-11-29T18:43:40.782Z"
   },
   {
     "id": "camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico",
@@ -13288,7 +13304,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.978Z"
+    "coletadoEm": "2026-11-29T18:43:07.321Z"
   },
   {
     "id": "camara-de-aguas-frias-sc-abre-concurso-para-tesoureiro-contador-e-controle-interno",
@@ -13333,7 +13349,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.980Z"
+    "coletadoEm": "2026-11-29T18:43:07.322Z"
   },
   {
     "id": "camara-de-arvoredo-sc-abre-concurso-para-o-cargo-de-contabilista",
@@ -13377,7 +13393,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.982Z"
+    "coletadoEm": "2026-11-29T18:43:07.324Z"
   },
   {
     "id": "camara-de-santa-terezinha-do-progresso-sc-suspende-concurso-publico",
@@ -13422,7 +13438,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.984Z"
+    "coletadoEm": "2026-11-29T18:43:07.325Z"
   },
   {
     "id": "cau-sc-abre-concurso-publico-para-cadastro-de-reserva-em-florianopolis",
@@ -13467,7 +13483,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.986Z"
+    "coletadoEm": "2026-11-29T18:43:07.328Z"
   },
   {
     "id": "cim-amfri-sc-abre-processo-seletivo-para-profissionais-de-nivel-superior",
@@ -13493,10 +13509,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:03.987Z",
+    "coletadoEm": "2026-11-29T18:43:07.329Z",
     "publicadoEm": "2026-11-16T13:25:48-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:36.839Z"
+    "enriquecidoEm": "2026-11-29T18:43:41.707Z"
   },
   {
     "id": "fahece-sc-abre-selecao-para-nivel-superior-no-cepon-em-florianopolis",
@@ -13540,7 +13556,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.989Z"
+    "coletadoEm": "2026-11-29T18:43:07.332Z"
   },
   {
     "id": "furb-sc-abre-processo-seletivo-com-salarios-de-ate-5906",
@@ -13586,7 +13602,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.992Z"
+    "coletadoEm": "2026-11-29T18:43:07.334Z"
   },
   {
     "id": "furb-sc-abre-processo-seletivo-para-formacao-de-cadastro-reserva-com-ganhos-de-ate-5906",
@@ -13631,7 +13647,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.994Z"
+    "coletadoEm": "2026-11-29T18:43:07.336Z"
   },
   {
     "id": "fahece-sc-abre-processo-seletivo-com-salario-de-5441-para-nivel-superior",
@@ -13679,10 +13695,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.995Z",
+    "coletadoEm": "2026-11-29T18:43:07.338Z",
     "publicadoEm": "2026-11-24T18:13:50-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:37.694Z"
+    "enriquecidoEm": "2026-11-29T18:43:42.614Z"
   },
   {
     "id": "hospital-e-maternidade-santo-antonio-sc-abre-processo-seletivo-com-21-vagas-e-cadastro-de-reserva",
@@ -13734,10 +13750,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.996Z",
+    "coletadoEm": "2026-11-29T18:43:07.339Z",
     "publicadoEm": "2026-11-23T14:17:51-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:38.556Z"
+    "enriquecidoEm": "2026-11-29T18:43:43.520Z"
   },
   {
     "id": "ima-sc-abre-concurso-publico-com-salarios-de-ate-12300",
@@ -13764,10 +13780,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:03.998Z",
+    "coletadoEm": "2026-11-29T18:43:07.339Z",
     "publicadoEm": "2026-11-04T18:14:58-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:39.422Z"
+    "enriquecidoEm": "2026-11-29T18:43:44.419Z"
   },
   {
     "id": "municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva",
@@ -13814,7 +13830,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:03.999Z"
+    "coletadoEm": "2026-11-29T18:43:07.340Z"
   },
   {
     "id": "prefeitura-de-abelardo-luz-sc-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva",
@@ -13861,7 +13877,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.007Z"
+    "coletadoEm": "2026-11-29T18:43:07.346Z"
   },
   {
     "id": "prefeitura-de-agronomica-sc-abre-concurso-publico-com-salarios-de-ate-19660",
@@ -13908,7 +13924,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.008Z"
+    "coletadoEm": "2026-11-29T18:43:07.347Z"
   },
   {
     "id": "prefeitura-de-aguas-de-chapeco-sc-abre-concurso-com-salarios-de-ate-5147",
@@ -13953,7 +13969,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.011Z"
+    "coletadoEm": "2026-11-29T18:43:07.349Z"
   },
   {
     "id": "prefeitura-de-anita-garibaldi-sc-abre-processo-seletivo-com-8-vagas-e-cadastro-de-reserva",
@@ -13998,7 +14014,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.012Z"
+    "coletadoEm": "2026-11-29T18:43:07.350Z"
   },
   {
     "id": "prefeitura-de-ararangua-sc-abre-processos-seletivos-para-diferentes-areas",
@@ -14045,52 +14061,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.014Z"
-  },
-  {
-    "id": "prefeitura-de-armazem-sc-abre-processo-seletivo-para-cadastro-de-reserva",
-    "fonte": "PCI Concursos",
-    "classePCI": "na",
-    "status": "aberto",
-    "secao": "SANTA CATARINA",
-    "orgao": "Prefeitura de Armazém",
-    "titulo": "Prefeitura de Armazém - SC abre processo seletivo para cadastro de reserva",
-    "tipoSelecao": "processo_seletivo",
-    "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-armazem-sc-abre-processo-seletivo-para-cadastro-de-reserva",
-    "uf": "SC",
-    "vagas": null,
-    "salarioMaximo": 4674.45,
-    "cargoResumo": "Auxiliar de Serviços Gerais, Professor",
-    "escolaridades": [
-      "Fundamental",
-      "Superior"
-    ],
-    "inscricaoTexto": "28/11/2026",
-    "inscricaoFim": "2026-11-28",
-    "localizacao": {
-      "codigoIbge": 4201505,
-      "cidade": "Armazém",
-      "uf": "SC",
-      "latitude": -28.2448,
-      "longitude": -49.0215,
-      "tipo": "nome_orgao_ou_titulo",
-      "confianca": "alta"
-    },
-    "localidades": [
-      {
-        "codigoIbge": 4201505,
-        "cidade": "Armazém",
-        "uf": "SC",
-        "latitude": -28.2448,
-        "longitude": -49.0215,
-        "tipo": "nome_orgao_ou_titulo",
-        "confianca": "alta",
-        "exibirNoMapa": true,
-        "contexto": "Prefeitura de Armazém — Prefeitura de Armazém - SC abre processo seletivo para cadastro de reserva"
-      }
-    ],
-    "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.015Z"
+    "coletadoEm": "2026-11-29T18:43:07.352Z"
   },
   {
     "id": "prefeitura-de-arroio-trinta-sc-abre-processos-seletivos-com-salarios-de-ate-7221",
@@ -14136,7 +14107,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.018Z"
+    "coletadoEm": "2026-11-29T18:43:07.353Z"
   },
   {
     "id": "prefeitura-de-biguacu-sc-abre-selecoes-para-a-secretaria-de-educacao",
@@ -14182,7 +14153,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.019Z"
+    "coletadoEm": "2026-11-29T18:43:07.354Z"
   },
   {
     "id": "prefeitura-de-blumenau-sc-abre-concurso-publico-para-a-area-da-educacao",
@@ -14226,7 +14197,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.020Z"
+    "coletadoEm": "2026-11-29T18:43:07.355Z"
   },
   {
     "id": "prefeitura-de-blumenau-sc-abre-concurso-com-19-vagas-e-cadastro-de-reserva-no-magisterio",
@@ -14270,7 +14241,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.021Z"
+    "coletadoEm": "2026-11-29T18:43:07.355Z"
   },
   {
     "id": "prefeitura-de-braco-do-trombudo-sc-abre-processo-seletivo-para-cadastro-de-reserva",
@@ -14316,7 +14287,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.024Z"
+    "coletadoEm": "2026-11-29T18:43:07.357Z"
   },
   {
     "id": "prefeitura-de-braco-do-trombudo-sc-abre-concurso-com-salarios-de-ate-8981",
@@ -14362,7 +14333,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.026Z"
+    "coletadoEm": "2026-11-29T18:43:07.359Z"
   },
   {
     "id": "prefeitura-de-brusque-sc-abre-selecao-com-20-vagas-e-cadastro-reserva-na-educacao",
@@ -14408,7 +14379,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.028Z"
+    "coletadoEm": "2026-11-29T18:43:07.360Z"
   },
   {
     "id": "prefeitura-de-canelinha-sc-abre-novo-concurso-publico-para-diversos-cargos",
@@ -14453,7 +14424,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.030Z"
+    "coletadoEm": "2026-11-29T18:43:07.362Z"
   },
   {
     "id": "prefeitura-de-chapadao-do-lageado-sc-abre-processo-seletivo-com-salarios-de-ate-21291",
@@ -14500,7 +14471,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.033Z"
+    "coletadoEm": "2026-11-29T18:43:07.365Z"
   },
   {
     "id": "municipio-de-chapeco-sc-abre-concurso-com-91-vagas-e-salarios-de-ate-25599",
@@ -14547,7 +14518,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.035Z"
+    "coletadoEm": "2026-11-29T18:43:07.366Z"
   },
   {
     "id": "prefeitura-de-cocal-do-sul-sc-abre-processo-seletivo-para-a-secretaria-de-educacao",
@@ -14592,7 +14563,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.036Z"
+    "coletadoEm": "2026-11-29T18:43:07.368Z"
   },
   {
     "id": "prefeitura-de-concordia-sc-abre-concurso-publico-com-salarios-de-ate-6057",
@@ -14638,7 +14609,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.038Z"
+    "coletadoEm": "2026-11-29T18:43:07.370Z"
   },
   {
     "id": "prefeitura-de-correia-pinto-sc-abre-concurso-publico-na-area-da-educacao",
@@ -14683,7 +14654,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.040Z"
+    "coletadoEm": "2026-11-29T18:43:07.371Z"
   },
   {
     "id": "prefeitura-de-faxinal-dos-guedes-sc-suspende-concurso-e-processo-seletivo",
@@ -14729,7 +14700,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.041Z"
+    "coletadoEm": "2026-11-29T18:43:07.373Z"
   },
   {
     "id": "prefeitura-de-faxinal-dos-guedes-sc-abre-concurso-e-processo-seletivo-com-12-vagas-imediatas",
@@ -14775,7 +14746,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.043Z"
+    "coletadoEm": "2026-11-29T18:43:07.374Z"
   },
   {
     "id": "prefeitura-de-fraiburgo-sc-abre-processo-seletivo-para-cadastro-de-reserva",
@@ -14822,7 +14793,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.045Z"
+    "coletadoEm": "2026-11-29T18:43:07.375Z"
   },
   {
     "id": "prefeitura-de-garopaba-sc-abre-selecao-com-118-vagas-e-salarios-de-ate-5130",
@@ -14868,7 +14839,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.046Z"
+    "coletadoEm": "2026-11-29T18:43:07.376Z"
   },
   {
     "id": "prefeitura-de-grao-para-sc-abre-selecao-para-agente-de-servicos-gerais",
@@ -14912,7 +14883,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.048Z"
+    "coletadoEm": "2026-11-29T18:43:07.378Z"
   },
   {
     "id": "prefeitura-de-guaruja-do-sul-sc-abre-concurso-e-selecoes-com-salarios-de-ate-30-7-mil",
@@ -14959,7 +14930,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.050Z"
+    "coletadoEm": "2026-11-29T18:43:07.379Z"
   },
   {
     "id": "prefeitura-de-herval-doeste-sc-abre-vagas-para-diversos-cargos-na-area-da-educacao",
@@ -15004,7 +14975,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.051Z"
+    "coletadoEm": "2026-11-29T18:43:07.380Z"
   },
   {
     "id": "prefeitura-de-ibicare-sc-abre-processo-seletivo-para-tecnico-em-enfermagem-do-samu",
@@ -15048,7 +15019,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.053Z"
+    "coletadoEm": "2026-11-29T18:43:07.381Z"
   },
   {
     "id": "prefeitura-de-ibirama-sc-abre-concurso-publico-com-salarios-de-ate-20364",
@@ -15095,7 +15066,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.054Z"
+    "coletadoEm": "2026-11-29T18:43:07.382Z"
   },
   {
     "id": "municipio-de-ibirama-sc-abre-concurso-publico-para-cadastro-de-reserva",
@@ -15140,7 +15111,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.056Z"
+    "coletadoEm": "2026-11-29T18:43:07.383Z"
   },
   {
     "id": "prefeitura-de-iraceminha-sc-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas",
@@ -15186,7 +15157,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.057Z"
+    "coletadoEm": "2026-11-29T18:43:07.385Z"
   },
   {
     "id": "prefeitura-de-itaiopolis-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
@@ -15233,7 +15204,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.059Z"
+    "coletadoEm": "2026-11-29T18:43:07.386Z"
   },
   {
     "id": "prefeitura-de-jaguaruna-sc-abre-concurso-publico-com-salarios-de-ate-6675",
@@ -15278,7 +15249,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.060Z"
+    "coletadoEm": "2026-11-29T18:43:07.387Z"
   },
   {
     "id": "prefeitura-de-jaragua-do-sul-sc-abre-processo-seletivo-para-diversos-cargos-na-educacao",
@@ -15324,7 +15295,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.062Z"
+    "coletadoEm": "2026-11-29T18:43:07.388Z"
   },
   {
     "id": "prefeitura-de-jupia-sc-abre-concurso-e-processo-seletivo-com-salarios-de-ate-6812",
@@ -15371,7 +15342,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.064Z"
+    "coletadoEm": "2026-11-29T18:43:07.389Z"
   },
   {
     "id": "prefeitura-de-lages-sc-abre-selecao-para-diversos-cargos-na-secretaria-da-saude",
@@ -15418,7 +15389,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.065Z"
+    "coletadoEm": "2026-11-29T18:43:07.390Z"
   },
   {
     "id": "prefeitura-de-lebon-regis-sc-abre-selecoes-com-85-vagas-e-salarios-de-ate-24-4-mil",
@@ -15465,7 +15436,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.067Z"
+    "coletadoEm": "2026-11-29T18:43:07.392Z"
   },
   {
     "id": "prefeitura-de-luiz-alves-sc-abre-concurso-com-salarios-de-ate-8889",
@@ -15512,7 +15483,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.069Z"
+    "coletadoEm": "2026-11-29T18:43:07.393Z"
   },
   {
     "id": "prefeitura-de-luzerna-sc-abre-concurso-publico-com-salarios-de-ate-14004",
@@ -15559,7 +15530,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.070Z"
+    "coletadoEm": "2026-11-29T18:43:07.394Z"
   },
   {
     "id": "prefeitura-de-macieira-sc-abre-processo-seletivo-com-salarios-de-ate-24960",
@@ -15605,7 +15576,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.072Z"
+    "coletadoEm": "2026-11-29T18:43:07.395Z"
   },
   {
     "id": "prefeitura-de-major-gercino-sc-abre-processo-seletivo-com-salarios-de-ate-13301",
@@ -15652,7 +15623,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.075Z"
+    "coletadoEm": "2026-11-29T18:43:07.397Z"
   },
   {
     "id": "prefeitura-de-matos-costa-sc-abre-selecao-com-salarios-de-ate-5529",
@@ -15699,7 +15670,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.077Z"
+    "coletadoEm": "2026-11-29T18:43:07.399Z"
   },
   {
     "id": "prefeitura-de-mirim-doce-sc-abre-processo-seletivo-com-vagas-imediatas-e-cadastro-de-reserva",
@@ -15746,7 +15717,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.079Z"
+    "coletadoEm": "2026-11-29T18:43:07.400Z"
   },
   {
     "id": "prefeitura-de-nova-itaberaba-sc-abre-processo-seletivo-com-4-vagas-e-cadastro-de-reserva",
@@ -15793,54 +15764,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.081Z"
-  },
-  {
-    "id": "prefeitura-de-nova-trento-sc-abre-tres-processos-seletivos-para-diversas-areas",
-    "fonte": "PCI Concursos",
-    "classePCI": "na",
-    "status": "aberto",
-    "secao": "SANTA CATARINA",
-    "orgao": "Prefeitura de Nova Trento",
-    "titulo": "Prefeitura de Nova Trento - SC abre três processos seletivos para diversas áreas",
-    "tipoSelecao": "processo_seletivo",
-    "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-trento-sc-abre-tres-processos-seletivos-para-diversas-areas",
-    "uf": "SC",
-    "vagas": null,
-    "salarioMaximo": 14189.97,
-    "cargoResumo": "Vários Cargos",
-    "escolaridades": [
-      "Fundamental",
-      "Médio",
-      "Técnico",
-      "Superior"
-    ],
-    "inscricaoTexto": "28/11/2026",
-    "inscricaoFim": "2026-11-28",
-    "localizacao": {
-      "codigoIbge": 4211504,
-      "cidade": "Nova Trento",
-      "uf": "SC",
-      "latitude": -27.278,
-      "longitude": -48.9298,
-      "tipo": "nome_orgao_ou_titulo",
-      "confianca": "alta"
-    },
-    "localidades": [
-      {
-        "codigoIbge": 4211504,
-        "cidade": "Nova Trento",
-        "uf": "SC",
-        "latitude": -27.278,
-        "longitude": -48.9298,
-        "tipo": "nome_orgao_ou_titulo",
-        "confianca": "alta",
-        "exibirNoMapa": true,
-        "contexto": "Prefeitura de Nova Trento — Prefeitura de Nova Trento - SC abre três processos seletivos para diversas áreas"
-      }
-    ],
-    "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.083Z"
+    "coletadoEm": "2026-11-29T18:43:07.402Z"
   },
   {
     "id": "municipio-de-nova-veneza-sc-abre-processo-seletivo-para-a-secretaria-de-educacao",
@@ -15886,7 +15810,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.084Z"
+    "coletadoEm": "2026-11-29T18:43:07.403Z"
   },
   {
     "id": "prefeitura-de-palmitos-sc-abre-processo-seletivo-com-salarios-de-ate-26258",
@@ -15933,7 +15857,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.086Z"
+    "coletadoEm": "2026-11-29T18:43:07.404Z"
   },
   {
     "id": "prefeitura-de-pouso-redondo-sc-abre-processo-seletivo-com-salarios-de-ate-21-mil",
@@ -15979,7 +15903,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.087Z"
+    "coletadoEm": "2026-11-29T18:43:07.405Z"
   },
   {
     "id": "prefeitura-de-rancho-queimado-sc-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva",
@@ -16025,7 +15949,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.089Z"
+    "coletadoEm": "2026-11-29T18:43:07.406Z"
   },
   {
     "id": "prefeitura-de-rancho-queimado-sc-abre-selecao-para-cargos-de-niveis-medio-tecnico-e-superior",
@@ -16070,7 +15994,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.090Z"
+    "coletadoEm": "2026-11-29T18:43:07.407Z"
   },
   {
     "id": "prefeitura-de-salete-sc-abre-processo-seletivo-com-salarios-de-ate-6347",
@@ -16116,7 +16040,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.092Z"
+    "coletadoEm": "2026-11-29T18:43:07.409Z"
   },
   {
     "id": "prefeitura-de-santa-rosa-de-lima-sc-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas",
@@ -16163,7 +16087,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.094Z"
+    "coletadoEm": "2026-11-29T18:43:07.410Z"
   },
   {
     "id": "prefeitura-de-santa-terezinha-do-progresso-sc-suspende-processo-seletivo",
@@ -16208,7 +16132,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.096Z"
+    "coletadoEm": "2026-11-29T18:43:07.411Z"
   },
   {
     "id": "prefeitura-de-santo-amaro-da-imperatriz-sc-abre-processos-seletivos-com-salarios-de-ate-10800",
@@ -16255,7 +16179,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.098Z"
+    "coletadoEm": "2026-11-29T18:43:07.413Z"
   },
   {
     "id": "prefeitura-e-fundacao-cultural-de-sao-bento-do-sul-sc-abrem-processo-seletivo-com-salarios-de-ate-20795",
@@ -16301,7 +16225,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.100Z"
+    "coletadoEm": "2026-11-29T18:43:07.414Z"
   },
   {
     "id": "prefeitura-de-sao-carlos-sc-abre-processos-seletivos-para-cadastro-de-reserva",
@@ -16348,7 +16272,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.101Z"
+    "coletadoEm": "2026-11-29T18:43:07.416Z"
   },
   {
     "id": "prefeitura-de-sao-francisco-do-sul-sc-abre-selecao-para-professores-e-tecnicos-pedagogicos",
@@ -16393,7 +16317,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.103Z"
+    "coletadoEm": "2026-11-29T18:43:07.417Z"
   },
   {
     "id": "prefeitura-de-sao-joaquim-sc-abre-selecao-para-cadastro-reserva-em-diversas-areas",
@@ -16439,7 +16363,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.104Z"
+    "coletadoEm": "2026-11-29T18:43:07.418Z"
   },
   {
     "id": "prefeitura-de-sao-miguel-do-oeste-sc-abre-selecao-para-cadastro-de-reserva-em-diversas-areas",
@@ -16484,7 +16408,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.106Z"
+    "coletadoEm": "2026-11-29T18:43:07.419Z"
   },
   {
     "id": "prefeitura-de-saudades-sc-abre-processo-seletivo-para-cargos-de-todos-os-niveis-de-instrucao",
@@ -16531,7 +16455,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.108Z"
+    "coletadoEm": "2026-11-29T18:43:07.421Z"
   },
   {
     "id": "prefeitura-de-schroeder-sc-abre-processo-seletivo-para-a-secretaria-de-saneamento-e-gestao-ambiental",
@@ -16576,7 +16500,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.109Z"
+    "coletadoEm": "2026-11-29T18:43:07.422Z"
   },
   {
     "id": "prefeitura-de-schroeder-sc-abre-selecao-para-a-secretaria-municipal-de-educacao",
@@ -16622,7 +16546,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.111Z"
+    "coletadoEm": "2026-11-29T18:43:07.423Z"
   },
   {
     "id": "prefeitura-de-sideropolis-sc-abre-processo-seletivo-com-58-vagas-para-a-educacao",
@@ -16667,52 +16591,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.112Z"
-  },
-  {
-    "id": "prefeitura-de-tijucas-sc-abre-concurso-publico-com-vagas-para-a-educacao",
-    "fonte": "PCI Concursos",
-    "classePCI": "ea",
-    "status": "encerrado",
-    "secao": "SANTA CATARINA",
-    "orgao": "Prefeitura de Tijucas",
-    "titulo": "Prefeitura de Tijucas - SC abre concurso público com vagas para a educação",
-    "tipoSelecao": "concurso_publico",
-    "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concurso-publico-com-vagas-para-a-educacao",
-    "uf": "SC",
-    "vagas": 250,
-    "salarioMaximo": 3847.97,
-    "cargoResumo": "Professor Nível II, Auxiliar de Sala, Auxiliar de Vida Escolar",
-    "escolaridades": [
-      "Médio",
-      "Superior"
-    ],
-    "inscricaoTexto": "13/11/2026",
-    "inscricaoFim": "2026-11-13",
-    "localizacao": {
-      "codigoIbge": 4218004,
-      "cidade": "Tijucas",
-      "uf": "SC",
-      "latitude": -27.2354,
-      "longitude": -48.6322,
-      "tipo": "nome_orgao_ou_titulo",
-      "confianca": "alta"
-    },
-    "localidades": [
-      {
-        "codigoIbge": 4218004,
-        "cidade": "Tijucas",
-        "uf": "SC",
-        "latitude": -27.2354,
-        "longitude": -48.6322,
-        "tipo": "nome_orgao_ou_titulo",
-        "confianca": "alta",
-        "exibirNoMapa": true,
-        "contexto": "Prefeitura de Tijucas — Prefeitura de Tijucas - SC abre concurso público com vagas para a educação"
-      }
-    ],
-    "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.114Z"
+    "coletadoEm": "2026-11-29T18:43:07.424Z"
   },
   {
     "id": "prefeitura-de-tijucas-sc-abre-concursos-publicos-com-salarios-de-ate-9941",
@@ -16758,7 +16637,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.115Z"
+    "coletadoEm": "2026-11-29T18:43:07.425Z"
   },
   {
     "id": "prefeitura-de-urussanga-sc-abre-selecao-para-cadastro-de-reserva-na-educacao",
@@ -16803,7 +16682,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.117Z"
+    "coletadoEm": "2026-11-29T18:43:07.426Z"
   },
   {
     "id": "prefeitura-de-vargem-sc-abre-concurso-com-70-vagas-e-salarios-de-ate-24-mil",
@@ -16850,7 +16729,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.118Z"
+    "coletadoEm": "2026-11-29T18:43:07.427Z"
   },
   {
     "id": "prefeitura-de-vidal-ramos-sc-abre-processo-seletivo-para-cadastro-de-reserva",
@@ -16896,7 +16775,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.120Z"
+    "coletadoEm": "2026-11-29T18:43:07.429Z"
   },
   {
     "id": "prefeitura-de-curitibanos-sc-abre-concurso-publico-com-salarios-de-ate-13096",
@@ -16942,7 +16821,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.121Z"
+    "coletadoEm": "2026-11-29T18:43:07.430Z"
   },
   {
     "id": "prefeitura-de-rio-rufino-sc-abre-selecoes-para-cadastro-de-reserva-em-diversas-areas",
@@ -16989,7 +16868,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.122Z"
+    "coletadoEm": "2026-11-29T18:43:07.431Z"
   },
   {
     "id": "fahece-sc-anuncia-processos-seletivos-para-o-samu-em-florianopolis-e-blumenau",
@@ -17033,7 +16912,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.123Z"
+    "coletadoEm": "2026-11-29T18:43:07.432Z"
   },
   {
     "id": "fahece-sc-abre-vaga-para-assistente-de-departamento-pessoal-pcd-no-samu-em-florianopolis",
@@ -17077,7 +16956,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.124Z"
+    "coletadoEm": "2026-11-29T18:43:07.432Z"
   },
   {
     "id": "sanefrai-sc-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva",
@@ -17123,7 +17002,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.127Z"
+    "coletadoEm": "2026-11-29T18:43:07.434Z"
   },
   {
     "id": "prefeitura-de-aguas-de-chapeco-sc-abre-processo-seletivo-para-a-area-da-educacao",
@@ -17168,7 +17047,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.128Z"
+    "coletadoEm": "2026-11-29T18:43:07.435Z"
   },
   {
     "id": "secretaria-de-educacao-de-governador-celso-ramos-sc-abre-82-vagas-temporarias",
@@ -17214,7 +17093,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.131Z"
+    "coletadoEm": "2026-11-29T18:43:07.438Z"
   },
   {
     "id": "secretaria-de-estado-da-saude-sc-abre-selecao-para-medicos-e-tecnicos-em-lages",
@@ -17259,7 +17138,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.134Z"
+    "coletadoEm": "2026-11-29T18:43:07.439Z"
   },
   {
     "id": "unesc-sc-abre-processo-seletivo-para-mestrado-em-ciencia-e-engenharia-de-materiais-com-oferta-de-bolsas",
@@ -17307,10 +17186,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.135Z",
+    "coletadoEm": "2026-11-29T18:43:07.440Z",
     "publicadoEm": "2026-11-23T14:27:20-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:40.282Z"
+    "enriquecidoEm": "2026-11-29T18:43:45.319Z"
   },
   {
     "id": "unesc-sc-abre-processo-seletivo-para-doutorado-em-ciencia-e-engenharia-de-materiais",
@@ -17358,10 +17237,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.136Z",
+    "coletadoEm": "2026-11-29T18:43:07.441Z",
     "publicadoEm": "2026-11-23T14:29:05-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:41.144Z"
+    "enriquecidoEm": "2026-11-29T18:43:46.222Z"
   },
   {
     "id": "unesc-sc-abre-processo-seletivo-para-doutorado-em-ciencia-e-engenharia-de-materiais-com-21-vagas",
@@ -17409,10 +17288,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.136Z",
+    "coletadoEm": "2026-11-29T18:43:07.442Z",
     "publicadoEm": "2026-11-23T18:50:01-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:42.006Z"
+    "enriquecidoEm": "2026-11-29T18:43:47.126Z"
   },
   {
     "id": "associacao-das-pioneiras-sociais-aps-abre-processo-seletivo-para-estatistico",
@@ -17461,10 +17340,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.137Z",
+    "coletadoEm": "2026-11-29T18:43:07.442Z",
     "publicadoEm": "2026-11-13T17:39:57-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:42.841Z"
+    "enriquecidoEm": "2026-11-29T18:43:48.019Z"
   },
   {
     "id": "cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior",
@@ -17512,10 +17391,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.137Z",
+    "coletadoEm": "2026-11-29T18:43:07.442Z",
     "publicadoEm": "2026-11-25T13:13:10-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:43.677Z"
+    "enriquecidoEm": "2026-11-29T18:43:48.911Z"
   },
   {
     "id": "dpdf-abre-concurso-publico-para-analista-de-apoio-a-assistencia-judiciaria",
@@ -17541,10 +17420,10 @@
     "localizacaoPendente": true,
     "abrangencia": "distrito_federal",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:04.137Z",
+    "coletadoEm": "2026-11-29T18:43:07.442Z",
     "publicadoEm": "2026-10-26T11:00:24-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:44.523Z"
+    "enriquecidoEm": "2026-11-29T18:43:49.792Z"
   },
   {
     "id": "igesdf-df-abre-processos-seletivos-para-medico-e-analista-de-ti-com-salarios-de-ate-16-mil",
@@ -17593,10 +17472,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.137Z",
+    "coletadoEm": "2026-11-29T18:43:07.442Z",
     "publicadoEm": "2026-11-24T18:03:09-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:45.358Z"
+    "enriquecidoEm": "2026-11-29T18:43:50.671Z"
   },
   {
     "id": "prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-area-da-educacao",
@@ -17642,7 +17521,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.140Z"
+    "coletadoEm": "2026-11-29T18:43:07.444Z"
   },
   {
     "id": "camara-de-santa-helena-de-goias-go-abre-concurso-publico-com-salarios-de-ate-3386",
@@ -17688,7 +17567,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.142Z"
+    "coletadoEm": "2026-11-29T18:43:07.446Z"
   },
   {
     "id": "fms-de-vila-boa-go-abre-selecao-para-cargos-na-saude-e-area-administrativa",
@@ -17733,7 +17612,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.144Z"
+    "coletadoEm": "2026-11-29T18:43:07.447Z"
   },
   {
     "id": "ifg-go-abre-concurso-publico-para-tecnicos-administrativos-em-educacao",
@@ -17779,7 +17658,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.146Z"
+    "coletadoEm": "2026-11-29T18:43:07.449Z"
   },
   {
     "id": "ifg-go-abre-selecao-para-tradutor-interprete-de-libras-em-aparecida-de-goiania",
@@ -17823,7 +17702,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.151Z"
+    "coletadoEm": "2026-11-29T18:43:07.452Z"
   },
   {
     "id": "prefeitura-de-acreuna-go-abre-selecao-com-19-vagas-e-salarios-de-ate-4-5-mil",
@@ -17867,7 +17746,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.153Z"
+    "coletadoEm": "2026-11-29T18:43:07.454Z"
   },
   {
     "id": "prefeitura-de-alto-paraiso-de-goias-go-abre-selecao-para-agentes-de-saude-e-de-endemias",
@@ -17911,7 +17790,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.155Z"
+    "coletadoEm": "2026-11-29T18:43:07.456Z"
   },
   {
     "id": "prefeitura-e-camara-de-campo-limpo-de-goias-go-anunciam-concurso-publico-com-diversas-vagas",
@@ -17957,7 +17836,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.157Z"
+    "coletadoEm": "2026-11-29T18:43:07.457Z"
   },
   {
     "id": "prefeitura-de-cavalcante-go-abre-concurso-para-cargos-de-nivel-superior-com-salarios-de-ate-5058",
@@ -18001,7 +17880,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.159Z"
+    "coletadoEm": "2026-11-29T18:43:07.458Z"
   },
   {
     "id": "prefeitura-de-corumbaiba-go-abre-concurso-publico-com-838-vagas-no-total",
@@ -18048,7 +17927,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.160Z"
+    "coletadoEm": "2026-11-29T18:43:07.459Z"
   },
   {
     "id": "prefeitura-de-professor-jamil-go-abre-concurso-para-agente-de-fiscalizacao-publica",
@@ -18092,7 +17971,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.162Z"
+    "coletadoEm": "2026-11-29T18:43:07.461Z"
   },
   {
     "id": "prefeitura-de-sao-francisco-de-goias-go-abre-concurso-publico-com-salarios-de-ate-10500",
@@ -18139,7 +18018,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.164Z"
+    "coletadoEm": "2026-11-29T18:43:07.462Z"
   },
   {
     "id": "prefeitura-de-sao-luis-de-montes-belos-go-retifica-concurso-com-138-vagas-e-reabre-inscricoes",
@@ -18185,7 +18064,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.165Z"
+    "coletadoEm": "2026-11-29T18:43:07.464Z"
   },
   {
     "id": "prefeitura-de-uirapuru-go-abre-concurso-publico-com-salarios-de-ate-4428",
@@ -18232,7 +18111,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.167Z"
+    "coletadoEm": "2026-11-29T18:43:07.465Z"
   },
   {
     "id": "prefeitura-e-camara-de-faina-go-reabrem-concurso-publico-com-diversas-vagas",
@@ -18279,7 +18158,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.168Z"
+    "coletadoEm": "2026-11-29T18:43:07.466Z"
   },
   {
     "id": "ufms-abre-concurso-publico-para-cargos-tecnico-administrativos-em-educacao",
@@ -18562,10 +18441,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.169Z",
+    "coletadoEm": "2026-11-29T18:43:07.466Z",
     "publicadoEm": "2026-10-30T17:37:53-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:46.257Z"
+    "enriquecidoEm": "2026-11-29T18:43:51.611Z"
   },
   {
     "id": "prefeitura-de-chapadao-do-sul-ms-abre-selecao-para-profissionais-da-educacao",
@@ -18611,7 +18490,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.170Z"
+    "coletadoEm": "2026-11-29T18:43:07.467Z"
   },
   {
     "id": "secretaria-de-educacao-de-alcinopolis-ms-abre-42-vagas-em-novos-processos-seletivos",
@@ -18656,7 +18535,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.171Z"
+    "coletadoEm": "2026-11-29T18:43:07.468Z"
   },
   {
     "id": "camara-de-cuiaba-mt-abre-concurso-publico-com-salarios-de-ate-11629",
@@ -18701,7 +18580,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.172Z"
+    "coletadoEm": "2026-11-29T18:43:07.469Z"
   },
   {
     "id": "camara-de-colider-mt-abre-concurso-publico-com-salarios-de-ate-4778",
@@ -18747,7 +18626,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.174Z"
+    "coletadoEm": "2026-11-29T18:43:07.470Z"
   },
   {
     "id": "prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educacao",
@@ -18792,7 +18671,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.175Z"
+    "coletadoEm": "2026-11-29T18:43:07.471Z"
   },
   {
     "id": "prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-para-medicos",
@@ -18836,7 +18715,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.176Z"
+    "coletadoEm": "2026-11-29T18:43:07.472Z"
   },
   {
     "id": "prefeitura-de-caceres-mt-abre-processo-seletivo-com-salarios-de-ate-7226",
@@ -18882,7 +18761,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.177Z"
+    "coletadoEm": "2026-11-29T18:43:07.473Z"
   },
   {
     "id": "prefeitura-de-campo-novo-do-parecis-mt-abre-processo-seletivo-para-a-educacao",
@@ -18927,7 +18806,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.179Z"
+    "coletadoEm": "2026-11-29T18:43:07.474Z"
   },
   {
     "id": "prefeitura-de-carlinda-mt-abre-processo-seletivo-para-professores",
@@ -18971,7 +18850,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.183Z"
+    "coletadoEm": "2026-11-29T18:43:07.477Z"
   },
   {
     "id": "prefeitura-de-comodoro-mt-abre-selecao-para-formacao-de-cadastro-de-reserva-na-saude",
@@ -19018,7 +18897,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.185Z"
+    "coletadoEm": "2026-11-29T18:43:07.478Z"
   },
   {
     "id": "prefeitura-de-cotriguacu-mt-abre-processo-seletivo-para-cadastro-de-reserva",
@@ -19064,7 +18943,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.186Z"
+    "coletadoEm": "2026-11-29T18:43:07.479Z"
   },
   {
     "id": "prefeitura-de-itauba-mt-abre-processo-seletivo-com-51-vagas-e-iniciais-de-ate-5798",
@@ -19111,7 +18990,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.188Z"
+    "coletadoEm": "2026-11-29T18:43:07.480Z"
   },
   {
     "id": "prefeitura-de-nova-bandeirantes-mt-abre-selecao-com-salarios-de-ate-4928",
@@ -19158,7 +19037,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.189Z"
+    "coletadoEm": "2026-11-29T18:43:07.481Z"
   },
   {
     "id": "prefeitura-de-nova-brasilandia-mt-abre-selecao-para-agentes-de-saude-e-endemias",
@@ -19202,7 +19081,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.191Z"
+    "coletadoEm": "2026-11-29T18:43:07.482Z"
   },
   {
     "id": "prefeitura-de-nova-guarita-mt-abre-selecoes-para-20-cargos-de-todos-os-niveis-de-escolaridade",
@@ -19249,7 +19128,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.192Z"
+    "coletadoEm": "2026-11-29T18:43:07.483Z"
   },
   {
     "id": "prefeitura-de-nova-ubirata-mt-abre-selecao-com-vagas-e-cadastro-de-reserva-em-diversos-cargos",
@@ -19296,7 +19175,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.193Z"
+    "coletadoEm": "2026-11-29T18:43:07.484Z"
   },
   {
     "id": "prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979",
@@ -19343,7 +19222,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.195Z"
+    "coletadoEm": "2026-11-29T18:43:07.485Z"
   },
   {
     "id": "prefeitura-e-camara-de-rio-branco-mt-abrem-concurso-com-58-vagas-e-cadastro-reserva",
@@ -19390,7 +19269,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.196Z"
+    "coletadoEm": "2026-11-29T18:43:07.486Z"
   },
   {
     "id": "prefeitura-de-sorriso-mt-abre-processo-seletivo-com-64-vagas-na-educacao",
@@ -19435,7 +19314,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.197Z"
+    "coletadoEm": "2026-11-29T18:43:07.486Z"
   },
   {
     "id": "prefeitura-de-tabapora-mt-abre-selecao-com-salarios-de-ate-9677",
@@ -19482,7 +19361,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.198Z"
+    "coletadoEm": "2026-11-29T18:43:07.487Z"
   },
   {
     "id": "prefeitura-de-vila-bela-da-santissima-trindade-mt-abre-selecao-com-vagas-imediatas-e-cadastro-de-reserva",
@@ -19528,7 +19407,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.200Z"
+    "coletadoEm": "2026-11-29T18:43:07.489Z"
   },
   {
     "id": "prefeitura-de-vila-bela-da-santissima-trindade-mt-abre-processo-seletivo-com-salarios-de-ate-7701",
@@ -19574,7 +19453,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.201Z"
+    "coletadoEm": "2026-11-29T18:43:07.490Z"
   },
   {
     "id": "dpe-am-abre-concurso-publico-com-salarios-de-ate-8006",
@@ -19689,10 +19568,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.202Z",
+    "coletadoEm": "2026-11-29T18:43:07.490Z",
     "publicadoEm": "2026-11-03T14:06:03-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:47.123Z"
+    "enriquecidoEm": "2026-11-29T18:43:52.513Z"
   },
   {
     "id": "prefeitura-de-parintins-am-abre-selecao-com-vagas-para-diversos-niveis-e-salarios-de-ate-5130",
@@ -19738,7 +19617,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.203Z"
+    "coletadoEm": "2026-11-29T18:43:07.491Z"
   },
   {
     "id": "semed-de-humaita-am-abre-processo-seletivo-com-116-vagas-e-cadastro-de-reserva",
@@ -19785,7 +19664,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.204Z"
+    "coletadoEm": "2026-11-29T18:43:07.492Z"
   },
   {
     "id": "policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505",
@@ -20128,10 +20007,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.204Z",
+    "coletadoEm": "2026-11-29T18:43:07.492Z",
     "publicadoEm": "2026-11-06T17:42:09-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:48.025Z"
+    "enriquecidoEm": "2026-11-29T18:43:53.441Z"
   },
   {
     "id": "prefeitura-de-pedra-branca-do-amapari-ap-abre-concurso-publico-com-salarios-de-ate-6000",
@@ -20177,7 +20056,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.206Z"
+    "coletadoEm": "2026-11-29T18:43:07.493Z"
   },
   {
     "id": "prefeitura-de-santana-ap-abre-concurso-com-50-vagas-para-guarda-civil-municipal",
@@ -20221,7 +20100,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.207Z"
+    "coletadoEm": "2026-11-29T18:43:07.494Z"
   },
   {
     "id": "prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal",
@@ -20265,7 +20144,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.208Z"
+    "coletadoEm": "2026-11-29T18:43:07.495Z"
   },
   {
     "id": "prefeitura-de-marituba-pa-reabre-inscricoes-de-concurso-publico-para-guarda-civil",
@@ -20309,7 +20188,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.209Z"
+    "coletadoEm": "2026-11-29T18:43:07.496Z"
   },
   {
     "id": "camara-de-portel-pa-retifica-edital-de-concurso-publico",
@@ -20356,7 +20235,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.210Z"
+    "coletadoEm": "2026-11-29T18:43:07.496Z"
   },
   {
     "id": "prefeitura-de-novo-repartimento-pa-anuncia-processo-seletivo-para-tecnico-em-enfermagem",
@@ -20400,7 +20279,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.212Z"
+    "coletadoEm": "2026-11-29T18:43:07.497Z"
   },
   {
     "id": "prefeitura-de-pacaja-pa-abre-processo-seletivo-com-427-vagas-na-area-da-educacao",
@@ -20446,7 +20325,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.213Z"
+    "coletadoEm": "2026-11-29T18:43:07.498Z"
   },
   {
     "id": "sms-de-sao-miguel-do-guama-pa-abre-selecao-com-85-vagas-para-agente-de-saude",
@@ -20490,7 +20369,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.215Z"
+    "coletadoEm": "2026-11-29T18:43:07.500Z"
   },
   {
     "id": "ipam-de-porto-velho-ro-abre-concurso-publico-com-salarios-de-ate-5000",
@@ -20536,7 +20415,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.216Z"
+    "coletadoEm": "2026-11-29T18:43:07.501Z"
   },
   {
     "id": "prefeitura-de-porto-velho-ro-prorroga-inscricoes-para-concurso-publico",
@@ -20583,7 +20462,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.216Z"
+    "coletadoEm": "2026-11-29T18:43:07.501Z"
   },
   {
     "id": "camara-de-oliveira-de-fatima-to-abre-concurso-publico-com-cinco-vagas-imediatas",
@@ -20628,7 +20507,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.219Z"
+    "coletadoEm": "2026-11-29T18:43:07.503Z"
   },
   {
     "id": "camara-de-paraiso-do-tocantins-to-retifica-concurso-publico-com-salarios-de-ate-6244",
@@ -20675,7 +20554,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.220Z"
+    "coletadoEm": "2026-11-29T18:43:07.504Z"
   },
   {
     "id": "prefeitura-de-santa-fe-do-araguaia-to-abre-concurso-para-o-saae",
@@ -20720,7 +20599,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.222Z"
+    "coletadoEm": "2026-11-29T18:43:07.505Z"
   },
   {
     "id": "prefeitura-de-sao-miguel-dos-milagres-al-abre-concurso-com-232-vagas-e-salarios-de-ate-10-mil",
@@ -20767,58 +20646,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.223Z"
-  },
-  {
-    "id": "ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-    "fonte": "PCI Concursos",
-    "classePCI": "da",
-    "status": "aberto",
-    "secao": "BAHIA",
-    "orgao": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
-    "titulo": "IBGE abre processo seletivo com 27.279 vagas para recenseador",
-    "tipoSelecao": "processo_seletivo",
-    "urlPCI": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-    "uf": "BA",
-    "vagas": 27279,
-    "salarioMaximo": 4370,
-    "cargoResumo": "Recenseador",
-    "escolaridades": [
-      "Fundamental"
-    ],
-    "inscricaoTexto": "Prorrogado até30/11/2026",
-    "inscricaoFim": "2026-11-30",
-    "localizacao": {
-      "codigoIbge": 2903201,
-      "cidade": "Barreiras",
-      "uf": "BA",
-      "latitude": -12.1439,
-      "longitude": -44.9968,
-      "tipo": "mencao",
-      "confianca": "baixa"
-    },
-    "localidades": [
-      {
-        "codigoIbge": 2903201,
-        "cidade": "Barreiras",
-        "uf": "BA",
-        "latitude": -12.1439,
-        "longitude": -44.9968,
-        "tipo": "mencao",
-        "confianca": "baixa",
-        "exibirNoMapa": true,
-        "contexto": "A retificação também corrige a grafia de municípios do Rio Grande do Norte nos Anexos I e II e inclui Barreiras (BA) entre os locais de prova do Anexo II.",
-        "origemElemento": "p",
-        "contextos": [
-          "A retificação também corrige a grafia de municípios do Rio Grande do Norte nos Anexos I e II e inclui Barreiras (BA) entre os locais de prova do Anexo II."
-        ]
-      }
-    ],
-    "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.225Z",
-    "publicadoEm": "2026-11-26T15:14:14-03:00",
-    "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:48.886Z"
+    "coletadoEm": "2026-11-29T18:43:07.507Z"
   },
   {
     "id": "prefeitura-de-formosa-do-rio-preto-ba-abre-processo-seletivo-para-profissionais-da-saude",
@@ -20862,7 +20690,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.227Z"
+    "coletadoEm": "2026-11-29T18:43:07.510Z"
   },
   {
     "id": "prefeitura-de-ourolandia-ba-abre-concursos-com-13-vagas-e-salarios-de-ate-3500",
@@ -20907,7 +20735,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.229Z"
+    "coletadoEm": "2026-11-29T18:43:07.513Z"
   },
   {
     "id": "prefeitura-de-boa-viagem-ce-abre-concurso-publico-com-vagas-para-diversas-areas-de-atuacao",
@@ -20954,7 +20782,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.231Z"
+    "coletadoEm": "2026-11-29T18:43:07.515Z"
   },
   {
     "id": "camara-de-banabuiu-ce-abre-concurso-publico-para-diversos-niveis-de-escolaridade",
@@ -21000,7 +20828,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.232Z"
+    "coletadoEm": "2026-11-29T18:43:07.516Z"
   },
   {
     "id": "camara-de-ibiapina-ce-abre-concurso-publico-para-cargos-de-nivel-medio",
@@ -21044,7 +20872,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.233Z"
+    "coletadoEm": "2026-11-29T18:43:07.517Z"
   },
   {
     "id": "conscensul-ce-abre-concurso-publico-com-vagas-de-nivel-superior-em-lavras-da-mangabeira",
@@ -21088,7 +20916,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.236Z"
+    "coletadoEm": "2026-11-29T18:43:07.519Z"
   },
   {
     "id": "prefeitura-de-aracati-ce-abre-concursos-para-agente-comunitario-de-saude-e-interprete-de-libras",
@@ -21133,7 +20961,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.237Z"
+    "coletadoEm": "2026-11-29T18:43:07.520Z"
   },
   {
     "id": "prefeitura-de-juazeiro-do-norte-ce-abre-processo-seletivo-para-a-secretaria-de-saude",
@@ -21180,7 +21008,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.239Z"
+    "coletadoEm": "2026-11-29T18:43:07.521Z"
   },
   {
     "id": "sead-ma-abre-concurso-publico-com-salarios-de-ate-14950",
@@ -21320,10 +21148,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.239Z",
+    "coletadoEm": "2026-11-29T18:43:07.522Z",
     "publicadoEm": "2026-11-18T18:26:59-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:49.764Z"
+    "enriquecidoEm": "2026-11-29T18:43:54.376Z"
   },
   {
     "id": "prefeitura-de-ribeiraozinho-do-maranhao-ma-publica-editais-de-concurso-e-processo-seletivo",
@@ -21352,10 +21180,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:04.240Z",
+    "coletadoEm": "2026-11-29T18:43:07.522Z",
     "publicadoEm": "2026-10-15T14:03:16-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:50.635Z"
+    "enriquecidoEm": "2026-11-29T18:43:55.294Z"
   },
   {
     "id": "prefeitura-de-sao-mateus-do-maranhao-ma-abre-tres-concursos-publicos-com-diversas-vagas",
@@ -21402,7 +21230,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.243Z"
+    "coletadoEm": "2026-11-29T18:43:07.524Z"
   },
   {
     "id": "seap-ma-abre-selecoes-para-cadastro-reserva-com-salarios-de-ate-3952",
@@ -21485,10 +21313,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.244Z",
+    "coletadoEm": "2026-11-29T18:43:07.524Z",
     "publicadoEm": "2026-11-25T16:09:13-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:51.502Z"
+    "enriquecidoEm": "2026-11-29T18:43:56.188Z"
   },
   {
     "id": "seap-ma-abre-seletivos-para-diversas-areas-em-unidades-prisionais",
@@ -21586,10 +21414,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.245Z",
+    "coletadoEm": "2026-11-29T18:43:07.525Z",
     "publicadoEm": "2026-11-25T17:09:07-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:52.359Z"
+    "enriquecidoEm": "2026-11-29T18:43:57.088Z"
   },
   {
     "id": "camara-de-areia-pb-abre-concurso-para-auxiliar-de-servicos-gerais-e-auxiliar-administrativo",
@@ -21634,7 +21462,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.246Z"
+    "coletadoEm": "2026-11-29T18:43:07.527Z"
   },
   {
     "id": "camara-de-picui-pb-abre-concurso-publico-com-salarios-de-ate-3900",
@@ -21679,7 +21507,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.248Z"
+    "coletadoEm": "2026-11-29T18:43:07.528Z"
   },
   {
     "id": "corpo-de-bombeiros-militar-pb-concurso-abre-vagas-para-curso-de-formacao-de-oficiais",
@@ -21705,10 +21533,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:04.249Z",
+    "coletadoEm": "2026-11-29T18:43:07.529Z",
     "publicadoEm": "2026-11-18T14:02:59-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:53.221Z"
+    "enriquecidoEm": "2026-11-29T18:43:57.993Z"
   },
   {
     "id": "dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197",
@@ -21757,10 +21585,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.249Z",
+    "coletadoEm": "2026-11-29T18:43:07.529Z",
     "publicadoEm": "2026-11-27T17:05:37-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:54.070Z"
+    "enriquecidoEm": "2026-11-29T18:43:58.882Z"
   },
   {
     "id": "pmpb-pb-abre-concurso-publico-para-o-quadro-de-oficiais-com-30-vagas",
@@ -21808,10 +21636,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.250Z",
+    "coletadoEm": "2026-11-29T18:43:07.530Z",
     "publicadoEm": "2026-11-27T10:38:39-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:54.930Z"
+    "enriquecidoEm": "2026-11-29T18:43:59.778Z"
   },
   {
     "id": "prefeitura-de-baia-da-traicao-pb-abre-concurso-publico-com-vagas-em-diversos-cargos",
@@ -21858,7 +21686,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.252Z"
+    "coletadoEm": "2026-11-29T18:43:07.531Z"
   },
   {
     "id": "prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000",
@@ -21905,7 +21733,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.253Z"
+    "coletadoEm": "2026-11-29T18:43:07.532Z"
   },
   {
     "id": "prefeitura-de-natuba-pb-abre-concurso-publico-para-diversos-cargos",
@@ -21951,7 +21779,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.254Z"
+    "coletadoEm": "2026-11-29T18:43:07.533Z"
   },
   {
     "id": "prefeitura-de-parari-pb-abre-concurso-publico-com-salarios-de-ate-10000",
@@ -21998,7 +21826,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.256Z"
+    "coletadoEm": "2026-11-29T18:43:07.534Z"
   },
   {
     "id": "prefeitura-de-sao-jose-da-lagoa-tapada-pb-abre-processo-seletivo-para-a-secretaria-de-educacao",
@@ -22043,7 +21871,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.259Z"
+    "coletadoEm": "2026-11-29T18:43:07.536Z"
   },
   {
     "id": "prefeitura-de-serra-grande-pb-retifica-concurso-publico-com-vagas-para-diversos-cargos",
@@ -22090,7 +21918,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.260Z"
+    "coletadoEm": "2026-11-29T18:43:07.537Z"
   },
   {
     "id": "secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a-policia-civil",
@@ -22116,10 +21944,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:04.261Z",
+    "coletadoEm": "2026-11-29T18:43:07.538Z",
     "publicadoEm": "2026-11-10T10:14:30-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:55.780Z"
+    "enriquecidoEm": "2026-11-29T18:44:00.678Z"
   },
   {
     "id": "camara-de-ipubi-pe-abre-concurso-publico-com-7-vagas-imediatas",
@@ -22165,7 +21993,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.262Z"
+    "coletadoEm": "2026-11-29T18:43:07.539Z"
   },
   {
     "id": "camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561",
@@ -22210,7 +22038,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.263Z"
+    "coletadoEm": "2026-11-29T18:43:07.540Z"
   },
   {
     "id": "secretaria-de-defesa-social-pe-retifica-concurso-com-570-vagas-para-bombeiros",
@@ -22237,10 +22065,10 @@
     "localizacaoPendente": true,
     "abrangencia": "estadual",
     "motivoSemCidade": "noticia_sem_municipio_confiavel",
-    "coletadoEm": "2026-11-28T18:15:04.268Z",
+    "coletadoEm": "2026-11-29T18:43:07.543Z",
     "publicadoEm": "2026-10-15T00:01:43-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:56.638Z"
+    "enriquecidoEm": "2026-11-29T18:44:01.578Z"
   },
   {
     "id": "pmpe-altera-periodo-de-inscricao-para-concurso-publico-de-soldados-e-oficiais",
@@ -22334,10 +22162,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.268Z",
+    "coletadoEm": "2026-11-29T18:43:07.544Z",
     "publicadoEm": "2026-10-15T23:58:22-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:57.492Z"
+    "enriquecidoEm": "2026-11-29T18:44:02.478Z"
   },
   {
     "id": "prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos",
@@ -22384,7 +22212,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.270Z"
+    "coletadoEm": "2026-11-29T18:43:07.545Z"
   },
   {
     "id": "prefeitura-de-custodia-pe-abre-concurso-publico-com-diversas-vagas",
@@ -22431,7 +22259,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.271Z"
+    "coletadoEm": "2026-11-29T18:43:07.546Z"
   },
   {
     "id": "prefeitura-de-moreilandia-pe-retifica-dois-concursos-publicos",
@@ -22477,7 +22305,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.272Z"
+    "coletadoEm": "2026-11-29T18:43:07.547Z"
   },
   {
     "id": "prefeitura-de-sao-caetano-pe-abre-concurso-publico-com-salarios-de-ate-3242",
@@ -22522,7 +22350,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.273Z"
+    "coletadoEm": "2026-11-29T18:43:07.548Z"
   },
   {
     "id": "prefeitura-de-toritama-pe-abre-selecao-com-vagas-para-diversos-cargos",
@@ -22568,7 +22396,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.275Z"
+    "coletadoEm": "2026-11-29T18:43:07.548Z"
   },
   {
     "id": "seap-pe-abre-concurso-publico-com-700-vagas-para-policial-penal",
@@ -22661,10 +22489,10 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.275Z",
+    "coletadoEm": "2026-11-29T18:43:07.549Z",
     "publicadoEm": "2026-11-04T11:19:51-03:00",
     "enriquecidoPelaNoticia": true,
-    "enriquecidoEm": "2026-11-28T18:15:58.337Z"
+    "enriquecidoEm": "2026-11-29T18:44:03.368Z"
   },
   {
     "id": "secretaria-municipal-de-saude-de-goiana-pe-abre-selecao-com-454-vagas-e-salarios-de-ate-4750",
@@ -22710,7 +22538,51 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.277Z"
+    "coletadoEm": "2026-11-29T18:43:07.550Z"
+  },
+  {
+    "id": "secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
+    "fonte": "PCI Concursos",
+    "classePCI": "na",
+    "status": "aberto",
+    "secao": "PERNAMBUCO",
+    "orgao": "Secretaria Municipal de Saúde de Jataúba",
+    "titulo": "Secretaria Municipal de Saúde de Jataúba - PE abre 13 vagas para agentes de saúde e endemias",
+    "tipoSelecao": "concurso_publico",
+    "urlPCI": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
+    "uf": "PE",
+    "vagas": 13,
+    "salarioMaximo": 1621,
+    "cargoResumo": "Agente Comunitário de Saúde, Agente Comunitário de Endemias",
+    "escolaridades": [
+      "Ensino Médio"
+    ],
+    "inscricaoTexto": "01 a15/12/2026",
+    "inscricaoFim": "2026-12-15",
+    "localizacao": {
+      "codigoIbge": 2608008,
+      "cidade": "Jataúba",
+      "uf": "PE",
+      "latitude": -7.97668,
+      "longitude": -36.4943,
+      "tipo": "nome_orgao_ou_titulo",
+      "confianca": "alta"
+    },
+    "localidades": [
+      {
+        "codigoIbge": 2608008,
+        "cidade": "Jataúba",
+        "uf": "PE",
+        "latitude": -7.97668,
+        "longitude": -36.4943,
+        "tipo": "nome_orgao_ou_titulo",
+        "confianca": "alta",
+        "exibirNoMapa": true,
+        "contexto": "Secretaria Municipal de Saúde de Jataúba — Secretaria Municipal de Saúde de Jataúba - PE abre 13 vagas para agentes de saúde e endemias"
+      }
+    ],
+    "localizacaoPendente": false,
+    "coletadoEm": "2026-11-29T18:43:07.551Z"
   },
   {
     "id": "camara-de-sao-joao-do-piaui-pi-abre-concurso-publico-para-controlador-interno",
@@ -22754,7 +22626,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.279Z"
+    "coletadoEm": "2026-11-29T18:43:07.553Z"
   },
   {
     "id": "prefeitura-de-canto-do-buriti-pi-retifica-edital-de-concurso-publico",
@@ -22801,7 +22673,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.281Z"
+    "coletadoEm": "2026-11-29T18:43:07.554Z"
   },
   {
     "id": "prefeitura-de-cristino-castro-pi-abre-processo-seletivo-para-diversas-areas",
@@ -22846,7 +22718,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.282Z"
+    "coletadoEm": "2026-11-29T18:43:07.555Z"
   },
   {
     "id": "prefeitura-de-lagoa-do-barro-do-piaui-pi-abre-selecao-com-salarios-de-5198",
@@ -22890,7 +22762,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.284Z"
+    "coletadoEm": "2026-11-29T18:43:07.557Z"
   },
   {
     "id": "prefeitura-de-monsenhor-gil-pi-abre-concurso-com-vagas-para-todos-os-niveis-de-escolaridade",
@@ -22937,7 +22809,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.286Z"
+    "coletadoEm": "2026-11-29T18:43:07.558Z"
   },
   {
     "id": "prefeitura-de-sao-joao-do-piaui-pi-revoga-suspensao-de-processo-seletivo-para-agente-de-endemias-e-de-saude",
@@ -22981,7 +22853,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.287Z"
+    "coletadoEm": "2026-11-29T18:43:07.559Z"
   },
   {
     "id": "prefeitura-de-sao-juliao-pi-suspende-concurso-publico",
@@ -23028,7 +22900,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.289Z"
+    "coletadoEm": "2026-11-29T18:43:07.560Z"
   },
   {
     "id": "camara-de-alto-do-rodrigues-rn-abre-concurso-publico-com-12-vagas",
@@ -23073,7 +22945,7 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.290Z"
+    "coletadoEm": "2026-11-29T18:43:07.561Z"
   },
   {
     "id": "camara-de-maxaranguape-rn-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior",
@@ -23118,6 +22990,6 @@
       }
     ],
     "localizacaoPendente": false,
-    "coletadoEm": "2026-11-28T18:15:04.292Z"
+    "coletadoEm": "2026-11-29T18:43:07.562Z"
   }
 ]

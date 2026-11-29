@@ -434,37 +434,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 2903201,
-    "cidade": "Barreiras",
-    "uf": "BA",
-    "latitude": -12.1439,
-    "longitude": -44.9968,
-    "concursos": [
-      {
-        "id": "ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador:2903201",
-        "concursoId": "ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-        "codigoIbge": 2903201,
-        "cidade": "Barreiras",
-        "uf": "BA",
-        "latitude": -12.1439,
-        "longitude": -44.9968,
-        "tipoLocalidade": "mencao",
-        "confiancaLocalidade": "baixa",
-        "contextoLocalidade": "A retificação também corrige a grafia de municípios do Rio Grande do Norte nos Anexos I e II e inclui Barreiras (BA) entre os locais de prova do Anexo II.",
-        "orgao": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
-        "titulo": "IBGE abre processo seletivo com 27.279 vagas para recenseador",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-        "vagas": 27279,
-        "salarioMaximo": 4370,
-        "inscricaoTexto": "Prorrogado até30/11/2026",
-        "inscricaoFim": "2026-11-30"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 2911105,
     "cidade": "Formosa do Rio Preto",
     "uf": "BA",
@@ -751,6 +720,27 @@
     "longitude": -47.9297,
     "concursos": [
       {
+        "id": "ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador:5300108",
+        "concursoId": "ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
+        "codigoIbge": 5300108,
+        "cidade": "Brasília",
+        "uf": "DF",
+        "latitude": -15.7795,
+        "longitude": -47.9297,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "O sistema ficará disponível a partir das 10h do primeiro dia até às 23h59 do último dia, no horário de Brasília.",
+        "orgao": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
+        "titulo": "IBGE abre processo seletivo com 27.279 vagas para recenseador",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
+        "vagas": 27279,
+        "salarioMaximo": 4370,
+        "inscricaoTexto": "Prorrogado até30/11/2026",
+        "inscricaoFim": "2026-11-30"
+      },
+      {
         "id": "saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354:5300108",
         "concursoId": "saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
         "codigoIbge": 5300108,
@@ -856,7 +846,7 @@
         "inscricaoFim": "2026-12-02"
       }
     ],
-    "totalConcursos": 5
+    "totalConcursos": 6
   },
   {
     "codigoIbge": 3200409,
@@ -3004,6 +2994,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 3126000,
+    "cidade": "Florestal",
+    "uf": "MG",
+    "latitude": -19.888,
+    "longitude": -44.4318,
+    "concursos": [
+      {
+        "id": "ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador:3126000",
+        "concursoId": "ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
+        "codigoIbge": 3126000,
+        "cidade": "Florestal",
+        "uf": "MG",
+        "latitude": -19.888,
+        "longitude": -44.4318,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "A Fundação Instituto Brasileiro de Geografia e Estatística (IBGE) abriu Processo Seletivo Simplificado para preencher 27.279 vagas temporárias de recenseador no 12º Censo Agropecuário, Florestal e Aquícola.",
+        "orgao": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
+        "titulo": "IBGE abre processo seletivo com 27.279 vagas para recenseador",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
+        "vagas": 27279,
+        "salarioMaximo": 4370,
+        "inscricaoTexto": "Prorrogado até30/11/2026",
+        "inscricaoFim": "2026-11-30"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 3130903,
     "cidade": "Inhapim",
     "uf": "MG",
@@ -3971,6 +3992,37 @@
         "salarioMaximo": 3873.3,
         "inscricaoTexto": "17/12/2026",
         "inscricaoFim": "2026-12-17"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 3154101,
+    "cidade": "Recreio",
+    "uf": "MG",
+    "latitude": -21.5289,
+    "longitude": -42.4676,
+    "concursos": [
+      {
+        "id": "prefeitura-de-recreio-mg-abre-processo-seletivo-para-monitor-escolar-e-motorista:3154101",
+        "concursoId": "prefeitura-de-recreio-mg-abre-processo-seletivo-para-monitor-escolar-e-motorista",
+        "codigoIbge": 3154101,
+        "cidade": "Recreio",
+        "uf": "MG",
+        "latitude": -21.5289,
+        "longitude": -42.4676,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Recreio — Prefeitura de Recreio - MG abre processo seletivo para Monitor Escolar e Motorista",
+        "orgao": "Prefeitura de Recreio",
+        "titulo": "Prefeitura de Recreio - MG abre processo seletivo para Monitor Escolar e Motorista",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-recreio-mg-abre-processo-seletivo-para-monitor-escolar-e-motorista",
+        "vagas": 2,
+        "salarioMaximo": 1735.35,
+        "inscricaoTexto": "10 a16/12/2026",
+        "inscricaoFim": "2026-12-16"
       }
     ],
     "totalConcursos": 1
@@ -6314,6 +6366,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 2608008,
+    "cidade": "Jataúba",
+    "uf": "PE",
+    "latitude": -7.97668,
+    "longitude": -36.4943,
+    "concursos": [
+      {
+        "id": "secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias:2608008",
+        "concursoId": "secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
+        "codigoIbge": 2608008,
+        "cidade": "Jataúba",
+        "uf": "PE",
+        "latitude": -7.97668,
+        "longitude": -36.4943,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Secretaria Municipal de Saúde de Jataúba — Secretaria Municipal de Saúde de Jataúba - PE abre 13 vagas para agentes de saúde e endemias",
+        "orgao": "Secretaria Municipal de Saúde de Jataúba",
+        "titulo": "Secretaria Municipal de Saúde de Jataúba - PE abre 13 vagas para agentes de saúde e endemias",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
+        "vagas": 13,
+        "salarioMaximo": 1621,
+        "inscricaoTexto": "01 a15/12/2026",
+        "inscricaoFim": "2026-12-15"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 2614303,
     "cidade": "Moreilândia",
     "uf": "PE",
@@ -7646,27 +7729,6 @@
         "inscricaoFim": "2026-11-30"
       },
       {
-        "id": "mobi-rio-rj-abre-processo-seletivo-com-45-vagas-para-motorista-de-articulado:3304557",
-        "concursoId": "mobi-rio-rj-abre-processo-seletivo-com-45-vagas-para-motorista-de-articulado",
-        "codigoIbge": 3304557,
-        "cidade": "Rio de Janeiro",
-        "uf": "RJ",
-        "latitude": -22.9129,
-        "longitude": -43.2003,
-        "tipoLocalidade": "mencao",
-        "confiancaLocalidade": "baixa",
-        "contextoLocalidade": "No Rio de Janeiro (RJ), a Companhia Municipal de Transportes Coletivos (CMTC), Mobi-Rio, abriu Processo Seletivo Simplificado para preencher 45 vagas de motorista de articulado.",
-        "orgao": "CMTC - Companhia Municipal de Transportes Coletivos",
-        "titulo": "Mobi-Rio - RJ abre processo seletivo com 45 vagas para motorista de articulado",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-45-vagas-para-motorista-de-articulado",
-        "vagas": 45,
-        "salarioMaximo": 4310.48,
-        "inscricaoTexto": "28/11/2026",
-        "inscricaoFim": "2026-11-28"
-      },
-      {
         "id": "mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron:3304557",
         "concursoId": "mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
         "codigoIbge": 3304557,
@@ -7709,7 +7771,7 @@
         "inscricaoFim": "2026-12-17"
       }
     ],
-    "totalConcursos": 5
+    "totalConcursos": 4
   },
   {
     "codigoIbge": 3304904,
@@ -9244,37 +9306,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 4201505,
-    "cidade": "Armazém",
-    "uf": "SC",
-    "latitude": -28.2448,
-    "longitude": -49.0215,
-    "concursos": [
-      {
-        "id": "prefeitura-de-armazem-sc-abre-processo-seletivo-para-cadastro-de-reserva:4201505",
-        "concursoId": "prefeitura-de-armazem-sc-abre-processo-seletivo-para-cadastro-de-reserva",
-        "codigoIbge": 4201505,
-        "cidade": "Armazém",
-        "uf": "SC",
-        "latitude": -28.2448,
-        "longitude": -49.0215,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Armazém — Prefeitura de Armazém - SC abre processo seletivo para cadastro de reserva",
-        "orgao": "Prefeitura de Armazém",
-        "titulo": "Prefeitura de Armazém - SC abre processo seletivo para cadastro de reserva",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-armazem-sc-abre-processo-seletivo-para-cadastro-de-reserva",
-        "vagas": null,
-        "salarioMaximo": 4674.45,
-        "inscricaoTexto": "28/11/2026",
-        "inscricaoFim": "2026-11-28"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 4201604,
     "cidade": "Arroio Trinta",
     "uf": "SC",
@@ -10768,37 +10799,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 4211504,
-    "cidade": "Nova Trento",
-    "uf": "SC",
-    "latitude": -27.278,
-    "longitude": -48.9298,
-    "concursos": [
-      {
-        "id": "prefeitura-de-nova-trento-sc-abre-tres-processos-seletivos-para-diversas-areas:4211504",
-        "concursoId": "prefeitura-de-nova-trento-sc-abre-tres-processos-seletivos-para-diversas-areas",
-        "codigoIbge": 4211504,
-        "cidade": "Nova Trento",
-        "uf": "SC",
-        "latitude": -27.278,
-        "longitude": -48.9298,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Nova Trento — Prefeitura de Nova Trento - SC abre três processos seletivos para diversas áreas",
-        "orgao": "Prefeitura de Nova Trento",
-        "titulo": "Prefeitura de Nova Trento - SC abre três processos seletivos para diversas áreas",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-trento-sc-abre-tres-processos-seletivos-para-diversas-areas",
-        "vagas": null,
-        "salarioMaximo": 14189.97,
-        "inscricaoTexto": "28/11/2026",
-        "inscricaoFim": "2026-11-28"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 4211603,
     "cidade": "Nova Veneza",
     "uf": "SC",
@@ -11448,27 +11448,6 @@
     "longitude": -48.6322,
     "concursos": [
       {
-        "id": "prefeitura-de-tijucas-sc-abre-concurso-publico-com-vagas-para-a-educacao:4218004",
-        "concursoId": "prefeitura-de-tijucas-sc-abre-concurso-publico-com-vagas-para-a-educacao",
-        "codigoIbge": 4218004,
-        "cidade": "Tijucas",
-        "uf": "SC",
-        "latitude": -27.2354,
-        "longitude": -48.6322,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Tijucas — Prefeitura de Tijucas - SC abre concurso público com vagas para a educação",
-        "orgao": "Prefeitura de Tijucas",
-        "titulo": "Prefeitura de Tijucas - SC abre concurso público com vagas para a educação",
-        "status": "encerrado",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concurso-publico-com-vagas-para-a-educacao",
-        "vagas": 250,
-        "salarioMaximo": 3847.97,
-        "inscricaoTexto": "13/11/2026",
-        "inscricaoFim": "2026-11-13"
-      },
-      {
         "id": "prefeitura-de-tijucas-sc-abre-concursos-publicos-com-salarios-de-ate-9941:4218004",
         "concursoId": "prefeitura-de-tijucas-sc-abre-concursos-publicos-com-salarios-de-ate-9941",
         "codigoIbge": 4218004,
@@ -11490,7 +11469,7 @@
         "inscricaoFim": "2027-01-05"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 4219002,
@@ -12024,7 +12003,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-cargos-de-nivel-superior-com-ganhos-de-12-1-mil",
         "vagas": 5,
         "salarioMaximo": 12154.19,
-        "inscricaoTexto": "29/11 a08/12/2026",
+        "inscricaoTexto": "08/12/2026",
         "inscricaoFim": "2026-12-08"
       }
     ],
@@ -12958,37 +12937,6 @@
         "salarioMaximo": 14980,
         "inscricaoTexto": "16/12/2026",
         "inscricaoFim": "2026-12-16"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 3522109,
-    "cidade": "Itanhaém",
-    "uf": "SP",
-    "latitude": -24.1736,
-    "longitude": -46.788,
-    "concursos": [
-      {
-        "id": "prefeitura-de-itanhaem-sp-abre-processos-seletivos-para-niveis-fundamental-e-medio:3522109",
-        "concursoId": "prefeitura-de-itanhaem-sp-abre-processos-seletivos-para-niveis-fundamental-e-medio",
-        "codigoIbge": 3522109,
-        "cidade": "Itanhaém",
-        "uf": "SP",
-        "latitude": -24.1736,
-        "longitude": -46.788,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura da Estância Balneária de Itanhaém — Prefeitura de Itanhaém - SP abre processos seletivos para níveis fundamental e médio",
-        "orgao": "Prefeitura da Estância Balneária de Itanhaém",
-        "titulo": "Prefeitura de Itanhaém - SP abre processos seletivos para níveis fundamental e médio",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itanhaem-sp-abre-processos-seletivos-para-niveis-fundamental-e-medio",
-        "vagas": 33,
-        "salarioMaximo": 2662,
-        "inscricaoTexto": "28/11/2026",
-        "inscricaoFim": "2026-11-28"
       }
     ],
     "totalConcursos": 1
