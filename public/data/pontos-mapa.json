@@ -7362,7 +7362,7 @@
         "contextoLocalidade": "Câmara de Petrolina — Câmara de Petrolina - PE abre concurso público com salários de até R$ 8.561,42",
         "orgao": "Câmara de Petrolina",
         "titulo": "Câmara de Petrolina - PE abre concurso público com salários de até R$ 8.561,42",
-        "status": "aberto",
+        "status": "encerrado",
         "tipoSelecao": "concurso_publico",
         "urlPCI": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561",
         "vagas": 17,
@@ -8009,7 +8009,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/camara-de-paranagua-pr-abre-concurso-publico-com-20-vagas-efetivas",
         "vagas": 20,
         "salarioMaximo": 10055.18,
-        "inscricaoTexto": "06/12/2026 a06/01/2027",
+        "inscricaoTexto": "06/01/2027",
         "inscricaoFim": "2027-01-06"
       }
     ],
@@ -8571,27 +8571,6 @@
         "inscricaoFim": "2026-12-17"
       },
       {
-        "id": "mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron:3304557",
-        "concursoId": "mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
-        "codigoIbge": 3304557,
-        "cidade": "Rio de Janeiro",
-        "uf": "RJ",
-        "latitude": -22.9129,
-        "longitude": -43.2003,
-        "tipoLocalidade": "mencao",
-        "confiancaLocalidade": "baixa",
-        "contextoLocalidade": "Rio de Janeiro (RJ), a Companhia Municipal de Transportes Coletivos (CMTC), Mobi-Rio, abriu Processo Seletivo Simplificado para preencher 100 vagas de motorista Padron.",
-        "orgao": "CMTC - Companhia Municipal de Transportes Coletivos",
-        "titulo": "Mobi-Rio - RJ abre processo seletivo com 100 vagas para motorista Padron",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
-        "vagas": 100,
-        "salarioMaximo": 3592.09,
-        "inscricaoTexto": "05/12/2026",
-        "inscricaoFim": "2026-12-05"
-      },
-      {
         "id": "crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313:3304557",
         "concursoId": "crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313",
         "codigoIbge": 3304557,
@@ -8613,7 +8592,7 @@
         "inscricaoFim": "2026-12-17"
       }
     ],
-    "totalConcursos": 3
+    "totalConcursos": 2
   },
   {
     "codigoIbge": 3304904,
@@ -10931,27 +10910,6 @@
         "inscricaoFim": "2026-12-09"
       },
       {
-        "id": "fahece-sc-anuncia-processos-seletivos-para-o-cepon-com-ganhos-de-ate-5225:4205407",
-        "concursoId": "fahece-sc-anuncia-processos-seletivos-para-o-cepon-com-ganhos-de-ate-5225",
-        "codigoIbge": 4205407,
-        "cidade": "Florianópolis",
-        "uf": "SC",
-        "latitude": -27.5945,
-        "longitude": -48.5477,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Em Florianópolis (SC), a FAHECE abriu quatro processos seletivos simplificados para preencher quatro vagas no CEPON.",
-        "orgao": "CEPON - Centro de Pesquisas Oncológicas",
-        "titulo": "FAHECE - SC anuncia processos seletivos para o CEPON com ganhos de até R$ 5.225,66",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/fahece-sc-anuncia-processos-seletivos-para-o-cepon-com-ganhos-de-ate-5225",
-        "vagas": 4,
-        "salarioMaximo": 5225.66,
-        "inscricaoTexto": "05/12/2026",
-        "inscricaoFim": "2026-12-05"
-      },
-      {
         "id": "fahece-sc-abre-selecao-para-nivel-superior-no-cepon-em-florianopolis:4205407",
         "concursoId": "fahece-sc-abre-selecao-para-nivel-superior-no-cepon-em-florianopolis",
         "codigoIbge": 4205407,
@@ -11036,7 +10994,7 @@
         "inscricaoFim": "2026-12-15"
       }
     ],
-    "totalConcursos": 6
+    "totalConcursos": 5
   },
   {
     "codigoIbge": 4205704,
@@ -11433,58 +11391,6 @@
     "totalConcursos": 3
   },
   {
-    "codigoIbge": 4209706,
-    "cidade": "Lebon Régis",
-    "uf": "SC",
-    "latitude": -26.928,
-    "longitude": -50.6921,
-    "concursos": [
-      {
-        "id": "hospital-e-maternidade-santo-antonio-sc-abre-processo-seletivo-com-21-vagas-e-cadastro-de-reserva:4209706",
-        "concursoId": "hospital-e-maternidade-santo-antonio-sc-abre-processo-seletivo-com-21-vagas-e-cadastro-de-reserva",
-        "codigoIbge": 4209706,
-        "cidade": "Lebon Régis",
-        "uf": "SC",
-        "latitude": -26.928,
-        "longitude": -50.6921,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Em Lebon Régis (SC), o Hospital e Maternidade Santo Antônio realiza Processo Seletivo para preencher 21 vagas temporárias e formar cadastro de reserva.",
-        "orgao": "Hospital e Maternidade Santo Antônio",
-        "titulo": "Hospital e Maternidade Santo Antônio - SC abre processo seletivo com 21 vagas e cadastro de reserva",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/hospital-e-maternidade-santo-antonio-sc-abre-processo-seletivo-com-21-vagas-e-cadastro-de-reserva",
-        "vagas": 21,
-        "salarioMaximo": 8492.43,
-        "inscricaoTexto": "05/12/2026",
-        "inscricaoFim": "2026-12-05"
-      },
-      {
-        "id": "prefeitura-de-lebon-regis-sc-abre-selecoes-com-85-vagas-e-salarios-de-ate-24-4-mil:4209706",
-        "concursoId": "prefeitura-de-lebon-regis-sc-abre-selecoes-com-85-vagas-e-salarios-de-ate-24-4-mil",
-        "codigoIbge": 4209706,
-        "cidade": "Lebon Régis",
-        "uf": "SC",
-        "latitude": -26.928,
-        "longitude": -50.6921,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Lebon Régis e Secretaria Municipal de Educação — Prefeitura de Lebon Régis - SC abre seleções com 85 vagas e salários de até R$ 24,4 mil",
-        "orgao": "Prefeitura de Lebon Régis e Secretaria Municipal de Educação",
-        "titulo": "Prefeitura de Lebon Régis - SC abre seleções com 85 vagas e salários de até R$ 24,4 mil",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lebon-regis-sc-abre-selecoes-com-85-vagas-e-salarios-de-ate-24-4-mil",
-        "vagas": 85,
-        "salarioMaximo": 24488.28,
-        "inscricaoTexto": "05/12/2026",
-        "inscricaoFim": "2026-12-05"
-      }
-    ],
-    "totalConcursos": 2
-  },
-  {
     "codigoIbge": 4210050,
     "cidade": "Macieira",
     "uf": "SC",
@@ -11790,37 +11696,6 @@
         "salarioMaximo": 21091.49,
         "inscricaoTexto": "18/12/2026",
         "inscricaoFim": "2026-12-18"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 4215059,
-    "cidade": "Rio Rufino",
-    "uf": "SC",
-    "latitude": -27.8592,
-    "longitude": -49.7754,
-    "concursos": [
-      {
-        "id": "prefeitura-de-rio-rufino-sc-abre-selecoes-para-cadastro-de-reserva-em-diversas-areas:4215059",
-        "concursoId": "prefeitura-de-rio-rufino-sc-abre-selecoes-para-cadastro-de-reserva-em-diversas-areas",
-        "codigoIbge": 4215059,
-        "cidade": "Rio Rufino",
-        "uf": "SC",
-        "latitude": -27.8592,
-        "longitude": -49.7754,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura do Município de Rio Rufino — Prefeitura de Rio Rufino - SC abre seleções para cadastro de reserva em diversas áreas",
-        "orgao": "Prefeitura do Município de Rio Rufino",
-        "titulo": "Prefeitura de Rio Rufino - SC abre seleções para cadastro de reserva em diversas áreas",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-rufino-sc-abre-selecoes-para-cadastro-de-reserva-em-diversas-areas",
-        "vagas": null,
-        "salarioMaximo": 5339.5,
-        "inscricaoTexto": "05/12/2026",
-        "inscricaoFim": "2026-12-05"
       }
     ],
     "totalConcursos": 1
@@ -12214,37 +12089,6 @@
         "salarioMaximo": 5370.24,
         "inscricaoTexto": "02/01/2027",
         "inscricaoFim": "2027-01-02"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 4219002,
-    "cidade": "Urussanga",
-    "uf": "SC",
-    "latitude": -28.518,
-    "longitude": -49.3238,
-    "concursos": [
-      {
-        "id": "prefeitura-de-urussanga-sc-abre-selecao-para-cadastro-de-reserva-na-educacao:4219002",
-        "concursoId": "prefeitura-de-urussanga-sc-abre-selecao-para-cadastro-de-reserva-na-educacao",
-        "codigoIbge": 4219002,
-        "cidade": "Urussanga",
-        "uf": "SC",
-        "latitude": -28.518,
-        "longitude": -49.3238,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Urussanga — Prefeitura de Urussanga - SC abre seleção para cadastro de reserva na educação",
-        "orgao": "Prefeitura de Urussanga",
-        "titulo": "Prefeitura de Urussanga - SC abre seleção para cadastro de reserva na educação",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-urussanga-sc-abre-selecao-para-cadastro-de-reserva-na-educacao",
-        "vagas": null,
-        "salarioMaximo": 5685.6,
-        "inscricaoTexto": "05/12/2026",
-        "inscricaoFim": "2026-12-05"
       }
     ],
     "totalConcursos": 1
@@ -14159,7 +14003,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-vaga-para-fonoaudiologo-com-salario-de-2923",
         "vagas": 1,
         "salarioMaximo": 2923.97,
-        "inscricaoTexto": "06 a15/12/2026",
+        "inscricaoTexto": "15/12/2026",
         "inscricaoFim": "2026-12-15"
       }
     ],
