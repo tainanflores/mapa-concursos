@@ -682,6 +682,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 2903904,
+    "cidade": "Bom Jesus da Lapa",
+    "uf": "BA",
+    "latitude": -13.2506,
+    "longitude": -43.4108,
+    "concursos": [
+      {
+        "id": "cds-velho-chico-ba-abre-selecao-para-diversos-cargos-em-bom-jesus-da-lapa:2903904",
+        "concursoId": "cds-velho-chico-ba-abre-selecao-para-diversos-cargos-em-bom-jesus-da-lapa",
+        "codigoIbge": 2903904,
+        "cidade": "Bom Jesus da Lapa",
+        "uf": "BA",
+        "latitude": -13.2506,
+        "longitude": -43.4108,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "CDS Velho Chico - Consórcio de Desenvolvimento Sustentável do Velho Chico — CDS Velho Chico - BA abre seleção para diversos cargos em Bom Jesus da Lapa",
+        "orgao": "CDS Velho Chico - Consórcio de Desenvolvimento Sustentável do Velho Chico",
+        "titulo": "CDS Velho Chico - BA abre seleção para diversos cargos em Bom Jesus da Lapa",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/cds-velho-chico-ba-abre-selecao-para-diversos-cargos-em-bom-jesus-da-lapa",
+        "vagas": 1,
+        "salarioMaximo": 4500,
+        "inscricaoTexto": "21/12/2026",
+        "inscricaoFim": "2026-12-21"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 2926608,
     "cidade": "Ribeira do Pombal",
     "uf": "BA",
@@ -801,6 +832,37 @@
         "salarioMaximo": 3844.79,
         "inscricaoTexto": "14/01/2027",
         "inscricaoFim": "2027-01-14"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 2931301,
+    "cidade": "Tapiramutá",
+    "uf": "BA",
+    "latitude": -11.8475,
+    "longitude": -40.7927,
+    "concursos": [
+      {
+        "id": "prefeitura-de-tapiramuta-ba-abre-selecao-com-534-vagas-e-salarios-de-ate-5443:2931301",
+        "concursoId": "prefeitura-de-tapiramuta-ba-abre-selecao-com-534-vagas-e-salarios-de-ate-5443",
+        "codigoIbge": 2931301,
+        "cidade": "Tapiramutá",
+        "uf": "BA",
+        "latitude": -11.8475,
+        "longitude": -40.7927,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Tapiramutá — Prefeitura de Tapiramutá - BA abre seleção com 534 vagas e salários de até R$ 5.443,08",
+        "orgao": "Prefeitura de Tapiramutá",
+        "titulo": "Prefeitura de Tapiramutá - BA abre seleção com 534 vagas e salários de até R$ 5.443,08",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tapiramuta-ba-abre-selecao-com-534-vagas-e-salarios-de-ate-5443",
+        "vagas": 534,
+        "salarioMaximo": 5443.08,
+        "inscricaoTexto": "14 a16/12/2026",
+        "inscricaoFim": "2026-12-16"
       }
     ],
     "totalConcursos": 1
@@ -2163,6 +2225,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 3205176,
+    "cidade": "Vila Valério",
+    "uf": "ES",
+    "latitude": -18.9958,
+    "longitude": -40.3849,
+    "concursos": [
+      {
+        "id": "prefeitura-de-vila-valerio-es-abre-processo-seletivo-para-a-educacao-com-salarios-de-ate-6353:3205176",
+        "concursoId": "prefeitura-de-vila-valerio-es-abre-processo-seletivo-para-a-educacao-com-salarios-de-ate-6353",
+        "codigoIbge": 3205176,
+        "cidade": "Vila Valério",
+        "uf": "ES",
+        "latitude": -18.9958,
+        "longitude": -40.3849,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Vila Valério — Prefeitura de Vila Valério - ES abre processo seletivo para a Educação com salários de até R$ 6.353,42",
+        "orgao": "Prefeitura de Vila Valério",
+        "titulo": "Prefeitura de Vila Valério - ES abre processo seletivo para a Educação com salários de até R$ 6.353,42",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vila-valerio-es-abre-processo-seletivo-para-a-educacao-com-salarios-de-ate-6353",
+        "vagas": null,
+        "salarioMaximo": 6353.42,
+        "inscricaoTexto": "15 a18/12/2026",
+        "inscricaoFim": "2026-12-18"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 3205200,
     "cidade": "Vila Velha",
     "uf": "ES",
@@ -2592,7 +2685,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/camara-de-santa-helena-de-goias-go-abre-concurso-publico-com-salarios-de-ate-3386",
         "vagas": 25,
         "salarioMaximo": 3386.33,
-        "inscricaoTexto": "13/12/2026 a13/01/2027",
+        "inscricaoTexto": "13/01/2027",
         "inscricaoFim": "2027-01-13"
       }
     ],
@@ -2833,7 +2926,7 @@
         "longitude": -46.0372,
         "tipoLocalidade": "prova",
         "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas estão previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
+        "contextoLocalidade": "Antes da suspensão, as provas estavam previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
         "orgao": "SEAD - Secretaria de Estado da Administração",
         "titulo": "SEAD - MA abre concurso público com salários de até R$ 14.950,78",
         "status": "encerrado",
@@ -2885,7 +2978,7 @@
         "longitude": -45.2485,
         "tipoLocalidade": "prova",
         "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas estão previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
+        "contextoLocalidade": "Antes da suspensão, as provas estavam previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
         "orgao": "SEAD - Secretaria de Estado da Administração",
         "titulo": "SEAD - MA abre concurso público com salários de até R$ 14.950,78",
         "status": "encerrado",
@@ -2968,7 +3061,7 @@
         "longitude": -43.3617,
         "tipoLocalidade": "prova",
         "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas estão previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
+        "contextoLocalidade": "Antes da suspensão, as provas estavam previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
         "orgao": "SEAD - Secretaria de Estado da Administração",
         "titulo": "SEAD - MA abre concurso público com salários de até R$ 14.950,78",
         "status": "encerrado",
@@ -3020,7 +3113,7 @@
         "longitude": -44.2543,
         "tipoLocalidade": "prova",
         "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas estão previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
+        "contextoLocalidade": "Antes da suspensão, as provas estavam previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
         "orgao": "SEAD - Secretaria de Estado da Administração",
         "titulo": "SEAD - MA abre concurso público com salários de até R$ 14.950,78",
         "status": "encerrado",
@@ -3113,7 +3206,7 @@
         "longitude": -47.4777,
         "tipoLocalidade": "prova",
         "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas estão previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
+        "contextoLocalidade": "Antes da suspensão, as provas estavam previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
         "orgao": "SEAD - Secretaria de Estado da Administração",
         "titulo": "SEAD - MA abre concurso público com salários de até R$ 14.950,78",
         "status": "encerrado",
@@ -3269,7 +3362,7 @@
         "longitude": -45.0788,
         "tipoLocalidade": "prova",
         "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas estão previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
+        "contextoLocalidade": "Antes da suspensão, as provas estavam previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
         "orgao": "SEAD - Secretaria de Estado da Administração",
         "titulo": "SEAD - MA abre concurso público com salários de até R$ 14.950,78",
         "status": "encerrado",
@@ -3435,7 +3528,7 @@
         "longitude": -44.2825,
         "tipoLocalidade": "prova",
         "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas estão previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
+        "contextoLocalidade": "Antes da suspensão, as provas estavam previstas para 4 de abril de 2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís, no Maranhão.",
         "orgao": "SEAD - Secretaria de Estado da Administração",
         "titulo": "SEAD - MA abre concurso público com salários de até R$ 14.950,78",
         "status": "encerrado",
@@ -3862,27 +3955,6 @@
         "inscricaoFim": "2026-12-17"
       },
       {
-        "id": "fpmzb-mg-abre-processo-seletivo-para-medicos-veterinarios-com-salario-de-6091:3106200",
-        "concursoId": "fpmzb-mg-abre-processo-seletivo-para-medicos-veterinarios-com-salario-de-6091",
-        "codigoIbge": 3106200,
-        "cidade": "Belo Horizonte",
-        "uf": "MG",
-        "latitude": -19.9102,
-        "longitude": -43.9266,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Em Belo Horizonte (MG), a Fundação de Parques Municipais e Zoobotânica (FPMZB) abriu Processo Seletivo Simplificado para preencher duas vagas temporárias de nível superior.",
-        "orgao": "FPMZB - Fundação de Parques Municipais e Zoobotânica",
-        "titulo": "FPMZB - MG abre processo seletivo para médicos veterinários com salário de R$ 6.091,63",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/fpmzb-mg-abre-processo-seletivo-para-medicos-veterinarios-com-salario-de-6091",
-        "vagas": 2,
-        "salarioMaximo": 6091.63,
-        "inscricaoTexto": "12/12/2026",
-        "inscricaoFim": "2026-12-12"
-      },
-      {
         "id": "hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-medicos-com-salarios-de-ate-18067:3106200",
         "concursoId": "hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-medicos-com-salarios-de-ate-18067",
         "codigoIbge": 3106200,
@@ -3904,7 +3976,7 @@
         "inscricaoFim": "2026-12-17"
       }
     ],
-    "totalConcursos": 6
+    "totalConcursos": 5
   },
   {
     "codigoIbge": 3107307,
@@ -4047,6 +4119,37 @@
         "salarioMaximo": 7884.82,
         "inscricaoTexto": "04/02 a08/03/2027",
         "inscricaoFim": "2027-03-08"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 3111309,
+    "cidade": "Campo do Meio",
+    "uf": "MG",
+    "latitude": -21.1127,
+    "longitude": -45.8273,
+    "concursos": [
+      {
+        "id": "secretaria-de-educacao-de-campo-do-meio-mg-abre-selecao-para-diretores-escolares:3111309",
+        "concursoId": "secretaria-de-educacao-de-campo-do-meio-mg-abre-selecao-para-diretores-escolares",
+        "codigoIbge": 3111309,
+        "cidade": "Campo do Meio",
+        "uf": "MG",
+        "latitude": -21.1127,
+        "longitude": -45.8273,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Secretaria Municipal de Educação e Cultura de Campo do Meio — Secretaria de Educação de Campo do Meio - MG abre seleção para diretores escolares",
+        "orgao": "Secretaria Municipal de Educação e Cultura de Campo do Meio",
+        "titulo": "Secretaria de Educação de Campo do Meio - MG abre seleção para diretores escolares",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-de-campo-do-meio-mg-abre-selecao-para-diretores-escolares",
+        "vagas": null,
+        "salarioMaximo": null,
+        "inscricaoTexto": "17/12/2026",
+        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -6041,6 +6144,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 3149606,
+    "cidade": "Pequi",
+    "uf": "MG",
+    "latitude": -19.6284,
+    "longitude": -44.6604,
+    "concursos": [
+      {
+        "id": "prefeitura-de-pequi-mg-abre-processo-seletivo-com-37-vagas-para-a-educacao:3149606",
+        "concursoId": "prefeitura-de-pequi-mg-abre-processo-seletivo-com-37-vagas-para-a-educacao",
+        "codigoIbge": 3149606,
+        "cidade": "Pequi",
+        "uf": "MG",
+        "latitude": -19.6284,
+        "longitude": -44.6604,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Pequi — Prefeitura de Pequi - MG abre processo seletivo com 37 vagas para a educação",
+        "orgao": "Prefeitura de Pequi",
+        "titulo": "Prefeitura de Pequi - MG abre processo seletivo com 37 vagas para a educação",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pequi-mg-abre-processo-seletivo-com-37-vagas-para-a-educacao",
+        "vagas": 37,
+        "salarioMaximo": 3078.38,
+        "inscricaoTexto": "04 a07/01/2027",
+        "inscricaoFim": "2027-01-07"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 3150307,
     "cidade": "Piedade do Rio Grande",
     "uf": "MG",
@@ -6962,6 +7096,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 3167301,
+    "cidade": "Silveirânia",
+    "uf": "MG",
+    "latitude": -21.1615,
+    "longitude": -43.2128,
+    "concursos": [
+      {
+        "id": "prefeitura-de-silveirania-mg-abre-selecao-para-cargos-de-niveis-medio-e-superior:3167301",
+        "concursoId": "prefeitura-de-silveirania-mg-abre-selecao-para-cargos-de-niveis-medio-e-superior",
+        "codigoIbge": 3167301,
+        "cidade": "Silveirânia",
+        "uf": "MG",
+        "latitude": -21.1615,
+        "longitude": -43.2128,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Silveirânia — Prefeitura de Silveirânia - MG abre seleção para cargos de níveis médio e superior",
+        "orgao": "Prefeitura de Silveirânia",
+        "titulo": "Prefeitura de Silveirânia - MG abre seleção para cargos de níveis médio e superior",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silveirania-mg-abre-selecao-para-cargos-de-niveis-medio-e-superior",
+        "vagas": 3,
+        "salarioMaximo": 2930.81,
+        "inscricaoTexto": "16 a17/12/2026",
+        "inscricaoFim": "2026-12-17"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 3168705,
     "cidade": "Timóteo",
     "uf": "MG",
@@ -7262,6 +7427,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 5003454,
+    "cidade": "Deodápolis",
+    "uf": "MS",
+    "latitude": -22.2763,
+    "longitude": -54.1682,
+    "concursos": [
+      {
+        "id": "prefeitura-de-deodapolis-ms-abre-processo-seletivo-com-salarios-de-ate-4425:5003454",
+        "concursoId": "prefeitura-de-deodapolis-ms-abre-processo-seletivo-com-salarios-de-ate-4425",
+        "codigoIbge": 5003454,
+        "cidade": "Deodápolis",
+        "uf": "MS",
+        "latitude": -22.2763,
+        "longitude": -54.1682,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Deodápolis — Prefeitura de Deodápolis - MS abre processo seletivo com salários de até R$ 4.425,81",
+        "orgao": "Prefeitura de Deodápolis",
+        "titulo": "Prefeitura de Deodápolis - MS abre processo seletivo com salários de até R$ 4.425,81",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-deodapolis-ms-abre-processo-seletivo-com-salarios-de-ate-4425",
+        "vagas": null,
+        "salarioMaximo": 4425.81,
+        "inscricaoTexto": "14/12/2026",
+        "inscricaoFim": "2026-12-14"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 5004502,
     "cidade": "Itaporã",
     "uf": "MS",
@@ -7506,6 +7702,37 @@
         "salarioMaximo": 5215.39,
         "inscricaoTexto": "04/12/2026",
         "inscricaoFim": "2026-12-04"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 5007505,
+    "cidade": "Rochedo",
+    "uf": "MS",
+    "latitude": -19.9565,
+    "longitude": -54.8848,
+    "concursos": [
+      {
+        "id": "prefeitura-de-rochedo-ms-abre-selecao-para-professores-e-atendentes:5007505",
+        "concursoId": "prefeitura-de-rochedo-ms-abre-selecao-para-professores-e-atendentes",
+        "codigoIbge": 5007505,
+        "cidade": "Rochedo",
+        "uf": "MS",
+        "latitude": -19.9565,
+        "longitude": -54.8848,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Rochedo — Prefeitura de Rochedo - MS abre seleção para professores e atendentes",
+        "orgao": "Prefeitura de Rochedo",
+        "titulo": "Prefeitura de Rochedo - MS abre seleção para professores e atendentes",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rochedo-ms-abre-selecao-para-professores-e-atendentes",
+        "vagas": 39,
+        "salarioMaximo": 3167.07,
+        "inscricaoTexto": "18/12/2026",
+        "inscricaoFim": "2026-12-18"
       }
     ],
     "totalConcursos": 1
@@ -9508,37 +9735,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 2211357,
-    "cidade": "Várzea Branca",
-    "uf": "PI",
-    "latitude": -9.238,
-    "longitude": -42.9692,
-    "concursos": [
-      {
-        "id": "prefeitura-de-varzea-branca-pi-abre-selecao-com-37-vagas-e-salarios-de-ate-2600:2211357",
-        "concursoId": "prefeitura-de-varzea-branca-pi-abre-selecao-com-37-vagas-e-salarios-de-ate-2600",
-        "codigoIbge": 2211357,
-        "cidade": "Várzea Branca",
-        "uf": "PI",
-        "latitude": -9.238,
-        "longitude": -42.9692,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Várzea Branca — Prefeitura de Várzea Branca - PI abre seleção com 37 vagas e salários de até R$ 2.600,00",
-        "orgao": "Prefeitura de Várzea Branca",
-        "titulo": "Prefeitura de Várzea Branca - PI abre seleção com 37 vagas e salários de até R$ 2.600,00",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-varzea-branca-pi-abre-selecao-com-37-vagas-e-salarios-de-ate-2600",
-        "vagas": 37,
-        "salarioMaximo": 2600,
-        "inscricaoTexto": "12/12/2026",
-        "inscricaoFim": "2026-12-12"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 4100103,
     "cidade": "Abatiá",
     "uf": "PR",
@@ -10263,37 +10459,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3300704,
-    "cidade": "Cabo Frio",
-    "uf": "RJ",
-    "latitude": -22.8894,
-    "longitude": -42.0286,
-    "concursos": [
-      {
-        "id": "secretaria-municipal-de-educacao-de-cabo-frio-rj-abre-processo-seletivo-para-profissional-de-apoio-escolar:3300704",
-        "concursoId": "secretaria-municipal-de-educacao-de-cabo-frio-rj-abre-processo-seletivo-para-profissional-de-apoio-escolar",
-        "codigoIbge": 3300704,
-        "cidade": "Cabo Frio",
-        "uf": "RJ",
-        "latitude": -22.8894,
-        "longitude": -42.0286,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Secretaria Municipal de Educação de Cabo Frio — Secretaria Municipal de Educação de Cabo Frio - RJ abre processo seletivo para Profissional de Apoio Escolar",
-        "orgao": "Secretaria Municipal de Educação de Cabo Frio",
-        "titulo": "Secretaria Municipal de Educação de Cabo Frio - RJ abre processo seletivo para Profissional de Apoio Escolar",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-cabo-frio-rj-abre-processo-seletivo-para-profissional-de-apoio-escolar",
-        "vagas": null,
-        "salarioMaximo": 1621,
-        "inscricaoTexto": "12/12/2026",
-        "inscricaoFim": "2026-12-12"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3301009,
     "cidade": "Campos dos Goytacazes",
     "uf": "RJ",
@@ -10873,6 +11038,68 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 1100023,
+    "cidade": "Ariquemes",
+    "uf": "RO",
+    "latitude": -9.90571,
+    "longitude": -63.0325,
+    "concursos": [
+      {
+        "id": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades:1100023",
+        "concursoId": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "codigoIbge": 1100023,
+        "cidade": "Ariquemes",
+        "uf": "RO",
+        "latitude": -9.90571,
+        "longitude": -63.0325,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Analista Técnico I, atendimento e desenvolvimento empresarial, Ariquemes (AN13)",
+        "orgao": "SEBRAE - Serviço de Apoio às Micro e Pequenas Empresas do Estado de Rondônia",
+        "titulo": "SEBRAE - RO abre processo seletivo para Analista Técnico I em diversas cidades",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "vagas": null,
+        "salarioMaximo": 6992.29,
+        "inscricaoTexto": "16/12/2026",
+        "inscricaoFim": "2026-12-16"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1100049,
+    "cidade": "Cacoal",
+    "uf": "RO",
+    "latitude": -11.4343,
+    "longitude": -61.4562,
+    "concursos": [
+      {
+        "id": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades:1100049",
+        "concursoId": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "codigoIbge": 1100049,
+        "cidade": "Cacoal",
+        "uf": "RO",
+        "latitude": -11.4343,
+        "longitude": -61.4562,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Analista Técnico I, atendimento e desenvolvimento empresarial, Cacoal (AN16)",
+        "orgao": "SEBRAE - Serviço de Apoio às Micro e Pequenas Empresas do Estado de Rondônia",
+        "titulo": "SEBRAE - RO abre processo seletivo para Analista Técnico I em diversas cidades",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "vagas": null,
+        "salarioMaximo": 6992.29,
+        "inscricaoTexto": "16/12/2026",
+        "inscricaoFim": "2026-12-16"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 1100056,
     "cidade": "Cerejeiras",
     "uf": "RO",
@@ -10935,6 +11162,99 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 1100106,
+    "cidade": "Guajará-Mirim",
+    "uf": "RO",
+    "latitude": -10.7889,
+    "longitude": -65.3296,
+    "concursos": [
+      {
+        "id": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades:1100106",
+        "concursoId": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "codigoIbge": 1100106,
+        "cidade": "Guajará-Mirim",
+        "uf": "RO",
+        "latitude": -10.7889,
+        "longitude": -65.3296,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Analista Técnico I, atendimento e desenvolvimento empresarial, Guajará-Mirim (AN12)",
+        "orgao": "SEBRAE - Serviço de Apoio às Micro e Pequenas Empresas do Estado de Rondônia",
+        "titulo": "SEBRAE - RO abre processo seletivo para Analista Técnico I em diversas cidades",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "vagas": null,
+        "salarioMaximo": 6992.29,
+        "inscricaoTexto": "16/12/2026",
+        "inscricaoFim": "2026-12-16"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1100114,
+    "cidade": "Jaru",
+    "uf": "RO",
+    "latitude": -10.4318,
+    "longitude": -62.4788,
+    "concursos": [
+      {
+        "id": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades:1100114",
+        "concursoId": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "codigoIbge": 1100114,
+        "cidade": "Jaru",
+        "uf": "RO",
+        "latitude": -10.4318,
+        "longitude": -62.4788,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Analista Técnico I, atendimento e desenvolvimento empresarial, Jaru (AN14)",
+        "orgao": "SEBRAE - Serviço de Apoio às Micro e Pequenas Empresas do Estado de Rondônia",
+        "titulo": "SEBRAE - RO abre processo seletivo para Analista Técnico I em diversas cidades",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "vagas": null,
+        "salarioMaximo": 6992.29,
+        "inscricaoTexto": "16/12/2026",
+        "inscricaoFim": "2026-12-16"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1100122,
+    "cidade": "Ji-Paraná",
+    "uf": "RO",
+    "latitude": -10.8777,
+    "longitude": -61.9322,
+    "concursos": [
+      {
+        "id": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades:1100122",
+        "concursoId": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "codigoIbge": 1100122,
+        "cidade": "Ji-Paraná",
+        "uf": "RO",
+        "latitude": -10.8777,
+        "longitude": -61.9322,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Analista Técnico I, atendimento e desenvolvimento empresarial, Ji-Paraná (AN15)",
+        "orgao": "SEBRAE - Serviço de Apoio às Micro e Pequenas Empresas do Estado de Rondônia",
+        "titulo": "SEBRAE - RO abre processo seletivo para Analista Técnico I em diversas cidades",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "vagas": null,
+        "salarioMaximo": 6992.29,
+        "inscricaoTexto": "16/12/2026",
+        "inscricaoFim": "2026-12-16"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 1100338,
     "cidade": "Nova Mamoré",
     "uf": "RO",
@@ -10966,6 +11286,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 1100189,
+    "cidade": "Pimenta Bueno",
+    "uf": "RO",
+    "latitude": -11.672,
+    "longitude": -61.198,
+    "concursos": [
+      {
+        "id": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades:1100189",
+        "concursoId": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "codigoIbge": 1100189,
+        "cidade": "Pimenta Bueno",
+        "uf": "RO",
+        "latitude": -11.672,
+        "longitude": -61.198,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Analista Técnico I, atendimento e desenvolvimento empresarial, Pimenta Bueno (AN17)",
+        "orgao": "SEBRAE - Serviço de Apoio às Micro e Pequenas Empresas do Estado de Rondônia",
+        "titulo": "SEBRAE - RO abre processo seletivo para Analista Técnico I em diversas cidades",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "vagas": null,
+        "salarioMaximo": 6992.29,
+        "inscricaoTexto": "16/12/2026",
+        "inscricaoFim": "2026-12-16"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 1100205,
     "cidade": "Porto Velho",
     "uf": "RO",
@@ -10991,6 +11342,120 @@
         "vagas": 71,
         "salarioMaximo": 5000,
         "inscricaoTexto": "Prorrogado até16/12/2026",
+        "inscricaoFim": "2026-12-16"
+      },
+      {
+        "id": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades:1100205",
+        "concursoId": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "codigoIbge": 1100205,
+        "cidade": "Porto Velho",
+        "uf": "RO",
+        "latitude": -8.76077,
+        "longitude": -63.8999,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Analista Técnico I, tecnologia da informação, Porto Velho (AN01)",
+        "orgao": "SEBRAE - Serviço de Apoio às Micro e Pequenas Empresas do Estado de Rondônia",
+        "titulo": "SEBRAE - RO abre processo seletivo para Analista Técnico I em diversas cidades",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "vagas": null,
+        "salarioMaximo": 6992.29,
+        "inscricaoTexto": "16/12/2026",
+        "inscricaoFim": "2026-12-16"
+      }
+    ],
+    "totalConcursos": 2
+  },
+  {
+    "codigoIbge": 1100288,
+    "cidade": "Rolim de Moura",
+    "uf": "RO",
+    "latitude": -11.7271,
+    "longitude": -61.7714,
+    "concursos": [
+      {
+        "id": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades:1100288",
+        "concursoId": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "codigoIbge": 1100288,
+        "cidade": "Rolim de Moura",
+        "uf": "RO",
+        "latitude": -11.7271,
+        "longitude": -61.7714,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Analista Técnico I, atendimento e desenvolvimento empresarial, Rolim de Moura (AN18)",
+        "orgao": "SEBRAE - Serviço de Apoio às Micro e Pequenas Empresas do Estado de Rondônia",
+        "titulo": "SEBRAE - RO abre processo seletivo para Analista Técnico I em diversas cidades",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "vagas": null,
+        "salarioMaximo": 6992.29,
+        "inscricaoTexto": "16/12/2026",
+        "inscricaoFim": "2026-12-16"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1101708,
+    "cidade": "Urupá",
+    "uf": "RO",
+    "latitude": -11.1261,
+    "longitude": -62.3639,
+    "concursos": [
+      {
+        "id": "prefeitura-de-urupa-ro-abre-processo-seletivo-para-nivel-tecnico-na-saude:1101708",
+        "concursoId": "prefeitura-de-urupa-ro-abre-processo-seletivo-para-nivel-tecnico-na-saude",
+        "codigoIbge": 1101708,
+        "cidade": "Urupá",
+        "uf": "RO",
+        "latitude": -11.1261,
+        "longitude": -62.3639,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura do Município de Urupá — Prefeitura de Urupá - RO abre processo seletivo para nível técnico na saúde",
+        "orgao": "Prefeitura do Município de Urupá",
+        "titulo": "Prefeitura de Urupá - RO abre processo seletivo para nível técnico na saúde",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-urupa-ro-abre-processo-seletivo-para-nivel-tecnico-na-saude",
+        "vagas": 1,
+        "salarioMaximo": 2764.77,
+        "inscricaoTexto": "17/12/2026",
+        "inscricaoFim": "2026-12-17"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1100304,
+    "cidade": "Vilhena",
+    "uf": "RO",
+    "latitude": -12.7502,
+    "longitude": -60.1488,
+    "concursos": [
+      {
+        "id": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades:1100304",
+        "concursoId": "sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "codigoIbge": 1100304,
+        "cidade": "Vilhena",
+        "uf": "RO",
+        "latitude": -12.7502,
+        "longitude": -60.1488,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Analista Técnico I, atendimento e desenvolvimento empresarial, Vilhena (AN19)",
+        "orgao": "SEBRAE - Serviço de Apoio às Micro e Pequenas Empresas do Estado de Rondônia",
+        "titulo": "SEBRAE - RO abre processo seletivo para Analista Técnico I em diversas cidades",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/sebrae-ro-abre-processo-seletivo-para-analista-tecnico-i-em-diversas-cidades",
+        "vagas": null,
+        "salarioMaximo": 6992.29,
+        "inscricaoTexto": "16/12/2026",
         "inscricaoFim": "2026-12-16"
       }
     ],
@@ -11023,6 +11488,37 @@
         "salarioMaximo": 3500,
         "inscricaoTexto": "14 a18/12/2026",
         "inscricaoFim": "2026-12-18"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1400100,
+    "cidade": "Boa Vista",
+    "uf": "RR",
+    "latitude": 2.82384,
+    "longitude": -60.6753,
+    "concursos": [
+      {
+        "id": "uerr-rr-abre-selecao-com-40-vagas-de-preceptores-para-o-curso-de-medicina:1400100",
+        "concursoId": "uerr-rr-abre-selecao-com-40-vagas-de-preceptores-para-o-curso-de-medicina",
+        "codigoIbge": 1400100,
+        "cidade": "Boa Vista",
+        "uf": "RR",
+        "latitude": 2.82384,
+        "longitude": -60.6753,
+        "tipoLocalidade": "lotacao",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Em Boa Vista (RR), a Universidade Estadual de Roraima (UERR) abriu Processo Seletivo Simplificado para preencher 40 vagas de preceptores bolsistas do curso de Medicina e formar cadastro de reserva.",
+        "orgao": "UERR - Universidade Estadual de Roraima",
+        "titulo": "UERR - RR abre seleção com 40 vagas de preceptores para o curso de Medicina",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/uerr-rr-abre-selecao-com-40-vagas-de-preceptores-para-o-curso-de-medicina",
+        "vagas": 40,
+        "salarioMaximo": 3000,
+        "inscricaoTexto": "14 a16/12/2026",
+        "inscricaoFim": "2026-12-16"
       }
     ],
     "totalConcursos": 1
@@ -11509,6 +12005,37 @@
         "salarioMaximo": 10063.14,
         "inscricaoTexto": "08/01/2027",
         "inscricaoFim": "2027-01-08"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4309571,
+    "cidade": "Herveiras",
+    "uf": "RS",
+    "latitude": -29.4552,
+    "longitude": -52.6553,
+    "concursos": [
+      {
+        "id": "prefeitura-de-herveiras-rs-abre-processo-seletivo-para-profissionais-da-educacao-com-27-vagas:4309571",
+        "concursoId": "prefeitura-de-herveiras-rs-abre-processo-seletivo-para-profissionais-da-educacao-com-27-vagas",
+        "codigoIbge": 4309571,
+        "cidade": "Herveiras",
+        "uf": "RS",
+        "latitude": -29.4552,
+        "longitude": -52.6553,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Herveiras — Prefeitura de Herveiras - RS abre processo seletivo para profissionais da educação com 27 vagas",
+        "orgao": "Prefeitura de Herveiras",
+        "titulo": "Prefeitura de Herveiras - RS abre processo seletivo para profissionais da educação com 27 vagas",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-herveiras-rs-abre-processo-seletivo-para-profissionais-da-educacao-com-27-vagas",
+        "vagas": 27,
+        "salarioMaximo": 2657.31,
+        "inscricaoTexto": "21/12/2026",
+        "inscricaoFim": "2026-12-21"
       }
     ],
     "totalConcursos": 1
@@ -12264,6 +12791,37 @@
         "salarioMaximo": 23365.04,
         "inscricaoTexto": "14 a23/12/2026",
         "inscricaoFim": "2026-12-23"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4322152,
+    "cidade": "Tunas",
+    "uf": "RS",
+    "latitude": -29.1039,
+    "longitude": -52.9538,
+    "concursos": [
+      {
+        "id": "prefeitura-de-tunas-rs-anuncia-selecao-para-cadastro-reserva-de-monitor-escolar-com-salario-de-1590:4322152",
+        "concursoId": "prefeitura-de-tunas-rs-anuncia-selecao-para-cadastro-reserva-de-monitor-escolar-com-salario-de-1590",
+        "codigoIbge": 4322152,
+        "cidade": "Tunas",
+        "uf": "RS",
+        "latitude": -29.1039,
+        "longitude": -52.9538,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Tunas — Prefeitura de Tunas - RS anuncia seleção para cadastro reserva de monitor escolar com salário de R$ 1.590,52",
+        "orgao": "Prefeitura de Tunas",
+        "titulo": "Prefeitura de Tunas - RS anuncia seleção para cadastro reserva de monitor escolar com salário de R$ 1.590,52",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tunas-rs-anuncia-selecao-para-cadastro-reserva-de-monitor-escolar-com-salario-de-1590",
+        "vagas": null,
+        "salarioMaximo": 1590.52,
+        "inscricaoTexto": "15/12/2026",
+        "inscricaoFim": "2026-12-15"
       }
     ],
     "totalConcursos": 1
@@ -13362,6 +13920,27 @@
     "longitude": -50.3259,
     "concursos": [
       {
+        "id": "cisama-sc-abre-processo-seletivo-para-niveis-fundamental-e-medio-com-4-vagas-imediatas:4209300",
+        "concursoId": "cisama-sc-abre-processo-seletivo-para-niveis-fundamental-e-medio-com-4-vagas-imediatas",
+        "codigoIbge": 4209300,
+        "cidade": "Lages",
+        "uf": "SC",
+        "latitude": -27.815,
+        "longitude": -50.3259,
+        "tipoLocalidade": "lotacao",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Em Lages, Santa Catarina, o Consórcio Intermunicipal Serra Catarinense (CISAMA) realiza Processo Seletivo para preencher quatro vagas temporárias e formar cadastro reserva.",
+        "orgao": "CISAMA - Consórcio Intermunicipal Serra Catarinense",
+        "titulo": "CISAMA - SC abre processo seletivo para níveis fundamental e médio com 4 vagas imediatas",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/cisama-sc-abre-processo-seletivo-para-niveis-fundamental-e-medio-com-4-vagas-imediatas",
+        "vagas": 4,
+        "salarioMaximo": 2829.08,
+        "inscricaoTexto": "16/12/2026",
+        "inscricaoFim": "2026-12-16"
+      },
+      {
         "id": "municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487:4209300",
         "concursoId": "municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487",
         "codigoIbge": 4209300,
@@ -13383,7 +13962,7 @@
         "inscricaoFim": "2027-01-14"
       }
     ],
-    "totalConcursos": 1
+    "totalConcursos": 2
   },
   {
     "codigoIbge": 4209458,
@@ -13412,6 +13991,37 @@
         "salarioMaximo": 8770.89,
         "inscricaoTexto": "16/12/2026 a17/01/2027",
         "inscricaoFim": "2027-01-17"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4209805,
+    "cidade": "Leoberto Leal",
+    "uf": "SC",
+    "latitude": -27.5081,
+    "longitude": -49.2789,
+    "concursos": [
+      {
+        "id": "prefeitura-de-leoberto-leal-sc-abre-processo-seletivo-com-salarios-de-ate-7352:4209805",
+        "concursoId": "prefeitura-de-leoberto-leal-sc-abre-processo-seletivo-com-salarios-de-ate-7352",
+        "codigoIbge": 4209805,
+        "cidade": "Leoberto Leal",
+        "uf": "SC",
+        "latitude": -27.5081,
+        "longitude": -49.2789,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Leoberto Leal — Prefeitura de Leoberto Leal - SC abre processo seletivo com salários de até R$ 7.352,95",
+        "orgao": "Prefeitura de Leoberto Leal",
+        "titulo": "Prefeitura de Leoberto Leal - SC abre processo seletivo com salários de até R$ 7.352,95",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-leoberto-leal-sc-abre-processo-seletivo-com-salarios-de-ate-7352",
+        "vagas": 1,
+        "salarioMaximo": 7352.95,
+        "inscricaoTexto": "18/12/2026",
+        "inscricaoFim": "2026-12-18"
       }
     ],
     "totalConcursos": 1
@@ -13619,37 +14229,6 @@
         "salarioMaximo": 5371.55,
         "inscricaoTexto": "14 a18/12/2026",
         "inscricaoFim": "2026-12-18"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 4212106,
-    "cidade": "Palmitos",
-    "uf": "SC",
-    "latitude": -27.0702,
-    "longitude": -53.1586,
-    "concursos": [
-      {
-        "id": "prefeitura-de-palmitos-sc-abre-processo-seletivo-com-salarios-de-ate-26258:4212106",
-        "concursoId": "prefeitura-de-palmitos-sc-abre-processo-seletivo-com-salarios-de-ate-26258",
-        "codigoIbge": 4212106,
-        "cidade": "Palmitos",
-        "uf": "SC",
-        "latitude": -27.0702,
-        "longitude": -53.1586,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Palmitos — Prefeitura de Palmitos - SC abre processo seletivo com salários de até R$ 26.258,84",
-        "orgao": "Prefeitura de Palmitos",
-        "titulo": "Prefeitura de Palmitos - SC abre processo seletivo com salários de até R$ 26.258,84",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmitos-sc-abre-processo-seletivo-com-salarios-de-ate-26258",
-        "vagas": null,
-        "salarioMaximo": 26258.84,
-        "inscricaoTexto": "12/12/2026",
-        "inscricaoFim": "2026-12-12"
       }
     ],
     "totalConcursos": 1
