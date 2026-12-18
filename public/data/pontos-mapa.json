@@ -269,6 +269,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 2702405,
+    "cidade": "Delmiro Gouveia",
+    "uf": "AL",
+    "latitude": -9.38534,
+    "longitude": -37.9987,
+    "concursos": [
+      {
+        "id": "semed-de-delmiro-gouveia-al-abre-selecao-para-111-vagas-na-educacao:2702405",
+        "concursoId": "semed-de-delmiro-gouveia-al-abre-selecao-para-111-vagas-na-educacao",
+        "codigoIbge": 2702405,
+        "cidade": "Delmiro Gouveia",
+        "uf": "AL",
+        "latitude": -9.38534,
+        "longitude": -37.9987,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "SEMED - Secretaria Municipal de Educação de Delmiro Gouveia — SEMED de Delmiro Gouveia - AL abre seleção para 111 vagas na educação",
+        "orgao": "SEMED - Secretaria Municipal de Educação de Delmiro Gouveia",
+        "titulo": "SEMED de Delmiro Gouveia - AL abre seleção para 111 vagas na educação",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/semed-de-delmiro-gouveia-al-abre-selecao-para-111-vagas-na-educacao",
+        "vagas": 111,
+        "salarioMaximo": 2200,
+        "inscricaoTexto": "22 a27/12/2026",
+        "inscricaoFim": "2026-12-27"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 2708709,
     "cidade": "São Miguel dos Milagres",
     "uf": "AL",
@@ -765,32 +796,32 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 2927408,
-    "cidade": "Salvador",
+    "codigoIbge": 2928802,
+    "cidade": "Santo Estêvão",
     "uf": "BA",
-    "latitude": -12.9718,
-    "longitude": -38.5011,
+    "latitude": -12.428,
+    "longitude": -39.2505,
     "concursos": [
       {
-        "id": "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao:2927408",
-        "concursoId": "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
-        "codigoIbge": 2927408,
-        "cidade": "Salvador",
+        "id": "prefeitura-de-santo-estevao-ba-abre-selecao-com-167-vagas-temporarias-via-reda:2928802",
+        "concursoId": "prefeitura-de-santo-estevao-ba-abre-selecao-com-167-vagas-temporarias-via-reda",
+        "codigoIbge": 2928802,
+        "cidade": "Santo Estêvão",
         "uf": "BA",
-        "latitude": -12.9718,
-        "longitude": -38.5011,
-        "tipoLocalidade": "prova",
-        "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas estão previstas para 31 de janeiro de 2027, em Brasília, Rio de Janeiro, Salvador e São Luís.",
-        "orgao": "APS - Associação das Pioneiras Sociais",
-        "titulo": "Associação das Pioneiras Sociais abre processo seletivo para analista de tecnologia da informação",
+        "latitude": -12.428,
+        "longitude": -39.2505,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Santo Estêvão — Prefeitura de Santo Estêvão - BA abre seleção com 167 vagas temporárias via REDA",
+        "orgao": "Prefeitura de Santo Estêvão",
+        "titulo": "Prefeitura de Santo Estêvão - BA abre seleção com 167 vagas temporárias via REDA",
         "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
-        "vagas": 11,
-        "salarioMaximo": 14972.56,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-estevao-ba-abre-selecao-com-167-vagas-temporarias-via-reda",
+        "vagas": 167,
+        "salarioMaximo": 3022.73,
+        "inscricaoTexto": "03/01/2027",
+        "inscricaoFim": "2027-01-03"
       }
     ],
     "totalConcursos": 1
@@ -908,7 +939,7 @@
         "contextoLocalidade": "Prefeitura de Boa Viagem — Prefeitura de Boa Viagem - CE abre concurso público com vagas para diversas áreas de atuação",
         "orgao": "Prefeitura de Boa Viagem",
         "titulo": "Prefeitura de Boa Viagem - CE abre concurso público com vagas para diversas áreas de atuação",
-        "status": "aberto",
+        "status": "encerrado",
         "tipoSelecao": "concurso_publico",
         "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-viagem-ce-abre-concurso-publico-com-vagas-para-diversas-areas-de-atuacao",
         "vagas": 1001,
@@ -920,32 +951,63 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 2304608,
-    "cidade": "General Sampaio",
+    "codigoIbge": 2303600,
+    "cidade": "Catarina",
     "uf": "CE",
-    "latitude": -4.04351,
-    "longitude": -39.454,
+    "latitude": -6.12291,
+    "longitude": -39.8736,
     "concursos": [
       {
-        "id": "prefeitura-de-general-sampaio-ce-abre-selecao-com-salarios-de-ate-3266:2304608",
-        "concursoId": "prefeitura-de-general-sampaio-ce-abre-selecao-com-salarios-de-ate-3266",
-        "codigoIbge": 2304608,
-        "cidade": "General Sampaio",
+        "id": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros:2303600",
+        "concursoId": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "codigoIbge": 2303600,
+        "cidade": "Catarina",
         "uf": "CE",
-        "latitude": -4.04351,
-        "longitude": -39.454,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de General Sampaio — Prefeitura de General Sampaio - CE abre seleção com salários de até R$ 3.266,64",
-        "orgao": "Prefeitura de General Sampaio",
-        "titulo": "Prefeitura de General Sampaio - CE abre seleção com salários de até R$ 3.266,64",
+        "latitude": -6.12291,
+        "longitude": -39.8736,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Escola de Aprendizes-Marinheiros de Santa Catarina (EAMSC), em Florianópolis/SC",
+        "orgao": "Marinha do Brasil",
+        "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
         "status": "aberto",
         "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-general-sampaio-ce-abre-selecao-com-salarios-de-ate-3266",
-        "vagas": 11,
-        "salarioMaximo": 3266.64,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "vagas": 1000,
+        "salarioMaximo": 2505.1,
+        "inscricaoTexto": "25/01 a24/02/2027",
+        "inscricaoFim": "2027-02-24"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 2304400,
+    "cidade": "Fortaleza",
+    "uf": "CE",
+    "latitude": -3.71664,
+    "longitude": -38.5423,
+    "concursos": [
+      {
+        "id": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros:2304400",
+        "concursoId": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "codigoIbge": 2304400,
+        "cidade": "Fortaleza",
+        "uf": "CE",
+        "latitude": -3.71664,
+        "longitude": -38.5423,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Escola de Aprendizes-Marinheiros do Ceará (EAMCE), em Fortaleza/CE",
+        "orgao": "Marinha do Brasil",
+        "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "vagas": 1000,
+        "salarioMaximo": 2505.1,
+        "inscricaoTexto": "25/01 a24/02/2027",
+        "inscricaoFim": "2027-02-24"
       }
     ],
     "totalConcursos": 1
@@ -1193,7 +1255,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-mucambo-ce-abre-selecao-para-diretores-escolares",
         "vagas": null,
         "salarioMaximo": null,
-        "inscricaoTexto": "18 a23/12/2026",
+        "inscricaoTexto": "23/12/2026",
         "inscricaoFim": "2026-12-23"
       }
     ],
@@ -1342,46 +1404,46 @@
         "inscricaoFim": "2026-12-21"
       },
       {
-        "id": "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao:5300108",
-        "concursoId": "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
+        "id": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros:5300108",
+        "concursoId": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
         "codigoIbge": 5300108,
         "cidade": "Brasília",
         "uf": "DF",
         "latitude": -15.7795,
         "longitude": -47.9297,
-        "tipoLocalidade": "prova",
-        "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas estão previstas para 31 de janeiro de 2027, em Brasília, Rio de Janeiro, Salvador e São Luís.",
-        "orgao": "APS - Associação das Pioneiras Sociais",
-        "titulo": "Associação das Pioneiras Sociais abre processo seletivo para analista de tecnologia da informação",
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "As inscrições serão feitas exclusivamente pelo site do SSPM, das 8h de 25 de janeiro de 2027 às 23h59 de 24 de fevereiro de 2027, pelo horário de Brasília.",
+        "orgao": "Marinha do Brasil",
+        "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
         "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
-        "vagas": 11,
-        "salarioMaximo": 14972.56,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "vagas": 1000,
+        "salarioMaximo": 2505.1,
+        "inscricaoTexto": "25/01 a24/02/2027",
+        "inscricaoFim": "2027-02-24"
       },
       {
-        "id": "associacao-das-pioneiras-sociais-aps-abre-processo-seletivo-para-estatistico:5300108",
-        "concursoId": "associacao-das-pioneiras-sociais-aps-abre-processo-seletivo-para-estatistico",
+        "id": "receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921:5300108",
+        "concursoId": "receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
         "codigoIbge": 5300108,
         "cidade": "Brasília",
         "uf": "DF",
         "latitude": -15.7795,
         "longitude": -47.9297,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Estatístico em Brasília (1 vaga)",
-        "orgao": "APS - Associação das Pioneiras Sociais",
-        "titulo": "Associação das Pioneiras Sociais (APS) abre processo seletivo para estatístico",
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "As inscrições serão feitas pelo site da Fundação Getulio Vargas (FGV), das 16h de 21 de dezembro de 2026 às 16h de 4 de fevereiro de 2027, no horário de Brasília.",
+        "orgao": "RFB - Secretaria Especial da Receita Federal do Brasil",
+        "titulo": "Receita Federal do Brasil - Concurso abre 146 vagas para Auditor e Analista com salários de até R$ 22.921,71",
         "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/associacao-das-pioneiras-sociais-aps-abre-processo-seletivo-para-estatistico",
-        "vagas": 2,
-        "salarioMaximo": 14700.93,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
+        "vagas": 146,
+        "salarioMaximo": 22921.71,
+        "inscricaoTexto": "21/12/2026 a04/02/2027",
+        "inscricaoFim": "2027-02-04"
       },
       {
         "id": "cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior:5300108",
@@ -1675,27 +1737,6 @@
     "longitude": -41.1198,
     "concursos": [
       {
-        "id": "camara-de-cachoeiro-de-itapemirim-es-abre-concurso-publico-com-salarios-de-ate-7046:3201209",
-        "concursoId": "camara-de-cachoeiro-de-itapemirim-es-abre-concurso-publico-com-salarios-de-ate-7046",
-        "codigoIbge": 3201209,
-        "cidade": "Cachoeiro de Itapemirim",
-        "uf": "ES",
-        "latitude": -20.8462,
-        "longitude": -41.1198,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Câmara de Cachoeiro de Itapemirim — Câmara de Cachoeiro de Itapemirim - ES abre concurso público com salários de até R$ 7.046,62",
-        "orgao": "Câmara de Cachoeiro de Itapemirim",
-        "titulo": "Câmara de Cachoeiro de Itapemirim - ES abre concurso público com salários de até R$ 7.046,62",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/camara-de-cachoeiro-de-itapemirim-es-abre-concurso-publico-com-salarios-de-ate-7046",
-        "vagas": 15,
-        "salarioMaximo": 7046.62,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
-      {
         "id": "hospital-materno-infantil-francisco-de-assis-es-abre-11-vagas-para-residencia-multiprofissional:3201209",
         "concursoId": "hospital-materno-infantil-francisco-de-assis-es-abre-11-vagas-para-residencia-multiprofissional",
         "codigoIbge": 3201209,
@@ -1717,7 +1758,7 @@
         "inscricaoFim": "2026-12-28"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3201308,
@@ -1770,37 +1811,6 @@
       }
     ],
     "totalConcursos": 2
-  },
-  {
-    "codigoIbge": 3201407,
-    "cidade": "Castelo",
-    "uf": "ES",
-    "latitude": -20.6033,
-    "longitude": -41.2031,
-    "concursos": [
-      {
-        "id": "prefeitura-de-castelo-es-abre-processo-seletivo-para-formacao-de-cadastro-reserva-em-diversas-areas:3201407",
-        "concursoId": "prefeitura-de-castelo-es-abre-processo-seletivo-para-formacao-de-cadastro-reserva-em-diversas-areas",
-        "codigoIbge": 3201407,
-        "cidade": "Castelo",
-        "uf": "ES",
-        "latitude": -20.6033,
-        "longitude": -41.2031,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Castelo — Prefeitura de Castelo - ES abre processo seletivo para formação de cadastro reserva em diversas áreas",
-        "orgao": "Prefeitura de Castelo",
-        "titulo": "Prefeitura de Castelo - ES abre processo seletivo para formação de cadastro reserva em diversas áreas",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-castelo-es-abre-processo-seletivo-para-formacao-de-cadastro-reserva-em-diversas-areas",
-        "vagas": null,
-        "salarioMaximo": 3127.8,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
   },
   {
     "codigoIbge": 3202207,
@@ -1886,64 +1896,12 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3202900,
-    "cidade": "Itarana",
-    "uf": "ES",
-    "latitude": -19.875,
-    "longitude": -40.8753,
-    "concursos": [
-      {
-        "id": "prefeitura-de-itarana-es-abre-processo-seletivo-para-cargos-de-nivel-fundamental:3202900",
-        "concursoId": "prefeitura-de-itarana-es-abre-processo-seletivo-para-cargos-de-nivel-fundamental",
-        "codigoIbge": 3202900,
-        "cidade": "Itarana",
-        "uf": "ES",
-        "latitude": -19.875,
-        "longitude": -40.8753,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Itarana — Prefeitura de Itarana - ES abre processo seletivo para cargos de nível fundamental",
-        "orgao": "Prefeitura de Itarana",
-        "titulo": "Prefeitura de Itarana - ES abre processo seletivo para cargos de nível fundamental",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itarana-es-abre-processo-seletivo-para-cargos-de-nivel-fundamental",
-        "vagas": null,
-        "salarioMaximo": 1621,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3203130,
     "cidade": "João Neiva",
     "uf": "ES",
     "latitude": -19.7577,
     "longitude": -40.386,
     "concursos": [
-      {
-        "id": "prefeitura-de-joao-neiva-es-abre-processo-seletivo-para-o-setor-educacional:3203130",
-        "concursoId": "prefeitura-de-joao-neiva-es-abre-processo-seletivo-para-o-setor-educacional",
-        "codigoIbge": 3203130,
-        "cidade": "João Neiva",
-        "uf": "ES",
-        "latitude": -19.7577,
-        "longitude": -40.386,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de João Neiva — Prefeitura de João Neiva - ES abre processo seletivo para o setor educacional",
-        "orgao": "Prefeitura de João Neiva",
-        "titulo": "Prefeitura de João Neiva - ES abre processo seletivo para o setor educacional",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-joao-neiva-es-abre-processo-seletivo-para-o-setor-educacional",
-        "vagas": null,
-        "salarioMaximo": 1959.65,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
       {
         "id": "saae-de-joao-neiva-es-abre-processo-seletivo-com-11-vagas-e-cadastro-reserva:3203130",
         "concursoId": "saae-de-joao-neiva-es-abre-processo-seletivo-com-11-vagas-e-cadastro-reserva",
@@ -1966,7 +1924,7 @@
         "inscricaoFim": "2027-01-08"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3203809,
@@ -1995,37 +1953,6 @@
         "salarioMaximo": 4554,
         "inscricaoTexto": "Reaberto até21/12/2026",
         "inscricaoFim": "2026-12-21"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 3204401,
-    "cidade": "Rio Novo do Sul",
-    "uf": "ES",
-    "latitude": -20.8556,
-    "longitude": -40.9388,
-    "concursos": [
-      {
-        "id": "prefeitura-de-rio-novo-do-sul-es-abre-selecao-com-20-vagas-para-monitor-de-sala-de-aula:3204401",
-        "concursoId": "prefeitura-de-rio-novo-do-sul-es-abre-selecao-com-20-vagas-para-monitor-de-sala-de-aula",
-        "codigoIbge": 3204401,
-        "cidade": "Rio Novo do Sul",
-        "uf": "ES",
-        "latitude": -20.8556,
-        "longitude": -40.9388,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Rio Novo do Sul — Prefeitura de Rio Novo do Sul - ES abre seleção com 20 vagas para monitor de sala de aula",
-        "orgao": "Prefeitura de Rio Novo do Sul",
-        "titulo": "Prefeitura de Rio Novo do Sul - ES abre seleção com 20 vagas para monitor de sala de aula",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-novo-do-sul-es-abre-selecao-com-20-vagas-para-monitor-de-sala-de-aula",
-        "vagas": 20,
-        "salarioMaximo": 1621,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -2190,7 +2117,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/semuma-de-sooretama-es-abre-selecao-para-analistas-ambientais-com-salarios-de-5175",
         "vagas": 4,
         "salarioMaximo": 5175,
-        "inscricaoTexto": "18 a29/12/2026",
+        "inscricaoTexto": "29/12/2026",
         "inscricaoFim": "2026-12-29"
       }
     ],
@@ -2223,37 +2150,6 @@
         "salarioMaximo": 3344,
         "inscricaoTexto": "21/12/2026",
         "inscricaoFim": "2026-12-21"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 3205150,
-    "cidade": "Vila Pavão",
-    "uf": "ES",
-    "latitude": -18.6091,
-    "longitude": -40.609,
-    "concursos": [
-      {
-        "id": "prefeitura-de-vila-pavao-es-abre-processo-seletivo-para-cadastro-reserva-na-educacao:3205150",
-        "concursoId": "prefeitura-de-vila-pavao-es-abre-processo-seletivo-para-cadastro-reserva-na-educacao",
-        "codigoIbge": 3205150,
-        "cidade": "Vila Pavão",
-        "uf": "ES",
-        "latitude": -18.6091,
-        "longitude": -40.609,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Vila Pavão — Prefeitura de Vila Pavão - ES abre processo seletivo para cadastro reserva na educação",
-        "orgao": "Prefeitura de Vila Pavão",
-        "titulo": "Prefeitura de Vila Pavão - ES abre processo seletivo para cadastro reserva na educação",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vila-pavao-es-abre-processo-seletivo-para-cadastro-reserva-na-educacao",
-        "vagas": null,
-        "salarioMaximo": 4682.27,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -2297,25 +2193,25 @@
     "longitude": -40.2875,
     "concursos": [
       {
-        "id": "prefeitura-de-vila-velha-es-abre-selecao-para-cadastro-de-reserva-no-magisterio-municipal:3205200",
-        "concursoId": "prefeitura-de-vila-velha-es-abre-selecao-para-cadastro-de-reserva-no-magisterio-municipal",
+        "id": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros:3205200",
+        "concursoId": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
         "codigoIbge": 3205200,
         "cidade": "Vila Velha",
         "uf": "ES",
         "latitude": -20.3417,
         "longitude": -40.2875,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Semed - Secretaria Municipal de Educação de Vila Velha — Prefeitura de Vila Velha - ES abre seleção para cadastro de reserva no magistério municipal",
-        "orgao": "Semed - Secretaria Municipal de Educação de Vila Velha",
-        "titulo": "Prefeitura de Vila Velha - ES abre seleção para cadastro de reserva no magistério municipal",
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Escola de Aprendizes-Marinheiros do Espírito Santo (EAMES), em Vila Velha/ES",
+        "orgao": "Marinha do Brasil",
+        "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
         "status": "aberto",
         "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vila-velha-es-abre-selecao-para-cadastro-de-reserva-no-magisterio-municipal",
-        "vagas": null,
-        "salarioMaximo": 6712,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "vagas": 1000,
+        "salarioMaximo": 2505.1,
+        "inscricaoTexto": "25/01 a24/02/2027",
+        "inscricaoFim": "2027-02-24"
       }
     ],
     "totalConcursos": 1
@@ -2559,6 +2455,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 5211909,
+    "cidade": "Jataí",
+    "uf": "GO",
+    "latitude": -17.8784,
+    "longitude": -51.7204,
+    "concursos": [
+      {
+        "id": "camara-de-jatai-go-abre-concurso-com-salarios-de-ate-9313:5211909",
+        "concursoId": "camara-de-jatai-go-abre-concurso-com-salarios-de-ate-9313",
+        "codigoIbge": 5211909,
+        "cidade": "Jataí",
+        "uf": "GO",
+        "latitude": -17.8784,
+        "longitude": -51.7204,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Câmara de Jataí — Câmara de Jataí - GO abre concurso com salários de até R$ 9.313,11",
+        "orgao": "Câmara de Jataí",
+        "titulo": "Câmara de Jataí - GO abre concurso com salários de até R$ 9.313,11",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/camara-de-jatai-go-abre-concurso-com-salarios-de-ate-9313",
+        "vagas": 7,
+        "salarioMaximo": 9313.11,
+        "inscricaoTexto": "18/01 a17/02/2027",
+        "inscricaoFim": "2027-02-17"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 5217708,
     "cidade": "Pontalina",
     "uf": "GO",
@@ -2616,9 +2543,30 @@
         "salarioMaximo": 3701.34,
         "inscricaoTexto": "18/12/2026",
         "inscricaoFim": "2026-12-18"
+      },
+      {
+        "id": "prefeitura-de-santa-cruz-de-goias-go-abre-vaga-para-motorista-de-transporte-escolar:5219209",
+        "concursoId": "prefeitura-de-santa-cruz-de-goias-go-abre-vaga-para-motorista-de-transporte-escolar",
+        "codigoIbge": 5219209,
+        "cidade": "Santa Cruz de Goiás",
+        "uf": "GO",
+        "latitude": -17.3155,
+        "longitude": -48.4809,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Santa Cruz de Goiás — Prefeitura de Santa Cruz de Goiás - GO abre vaga para Motorista de Transporte Escolar",
+        "orgao": "Prefeitura de Santa Cruz de Goiás",
+        "titulo": "Prefeitura de Santa Cruz de Goiás - GO abre vaga para Motorista de Transporte Escolar",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-cruz-de-goias-go-abre-vaga-para-motorista-de-transporte-escolar",
+        "vagas": 1,
+        "salarioMaximo": null,
+        "inscricaoTexto": "04 a07/01/2027",
+        "inscricaoFim": "2027-01-07"
       }
     ],
-    "totalConcursos": 1
+    "totalConcursos": 2
   },
   {
     "codigoIbge": 5219308,
@@ -3284,64 +3232,12 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 2111201,
-    "cidade": "São José de Ribamar",
-    "uf": "MA",
-    "latitude": -2.54704,
-    "longitude": -44.0597,
-    "concursos": [
-      {
-        "id": "prefeitura-de-sao-jose-de-ribamar-ma-abre-selecao-com-263-vagas-e-salarios-de-ate-3500:2111201",
-        "concursoId": "prefeitura-de-sao-jose-de-ribamar-ma-abre-selecao-com-263-vagas-e-salarios-de-ate-3500",
-        "codigoIbge": 2111201,
-        "cidade": "São José de Ribamar",
-        "uf": "MA",
-        "latitude": -2.54704,
-        "longitude": -44.0597,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de São José de Ribamar — Prefeitura de São José de Ribamar - MA abre seleção com 263 vagas e salários de até R$ 3.500,00",
-        "orgao": "Prefeitura de São José de Ribamar",
-        "titulo": "Prefeitura de São José de Ribamar - MA abre seleção com 263 vagas e salários de até R$ 3.500,00",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-de-ribamar-ma-abre-selecao-com-263-vagas-e-salarios-de-ate-3500",
-        "vagas": 263,
-        "salarioMaximo": 3500,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 2111300,
     "cidade": "São Luís",
     "uf": "MA",
     "latitude": -2.53874,
     "longitude": -44.2825,
     "concursos": [
-      {
-        "id": "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao:2111300",
-        "concursoId": "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
-        "codigoIbge": 2111300,
-        "cidade": "São Luís",
-        "uf": "MA",
-        "latitude": -2.53874,
-        "longitude": -44.2825,
-        "tipoLocalidade": "prova",
-        "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas estão previstas para 31 de janeiro de 2027, em Brasília, Rio de Janeiro, Salvador e São Luís.",
-        "orgao": "APS - Associação das Pioneiras Sociais",
-        "titulo": "Associação das Pioneiras Sociais abre processo seletivo para analista de tecnologia da informação",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
-        "vagas": 11,
-        "salarioMaximo": 14972.56,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
       {
         "id": "semed-de-sao-luis-ma-abre-seletivo-para-banco-de-ate-350-gestores-escolares:2111300",
         "concursoId": "semed-de-sao-luis-ma-abre-seletivo-para-banco-de-ate-350-gestores-escolares",
@@ -3385,7 +3281,7 @@
         "inscricaoFim": null
       }
     ],
-    "totalConcursos": 3
+    "totalConcursos": 2
   },
   {
     "codigoIbge": 2111508,
@@ -3647,37 +3543,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3105608,
-    "cidade": "Barbacena",
-    "uf": "MG",
-    "latitude": -21.2214,
-    "longitude": -43.7703,
-    "concursos": [
-      {
-        "id": "fhemig-mg-abre-31-vagas-para-medicos-com-salarios-de-ate-13212:3105608",
-        "concursoId": "fhemig-mg-abre-31-vagas-para-medicos-com-salarios-de-ate-13212",
-        "codigoIbge": 3105608,
-        "cidade": "Barbacena",
-        "uf": "MG",
-        "latitude": -21.2214,
-        "longitude": -43.7703,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Em Barbacena (MG), a Fundação Hospitalar do Estado de Minas Gerais (Fhemig) abriu Processo Seletivo Simplificado para preencher 31 vagas e formar cadastro reserva no Complexo Hospitalar de Barbacena.",
-        "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
-        "titulo": "Fhemig - MG abre 31 vagas para médicos com salários de até R$ 13.212,64",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-31-vagas-para-medicos-com-salarios-de-ate-13212",
-        "vagas": 31,
-        "salarioMaximo": 13212.64,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3106200,
     "cidade": "Belo Horizonte",
     "uf": "MG",
@@ -3727,48 +3592,6 @@
         "inscricaoFim": "2026-12-21"
       },
       {
-        "id": "fhemig-mg-abre-selecao-para-enfermeiro-especialista-com-salario-de-6145:3106200",
-        "concursoId": "fhemig-mg-abre-selecao-para-enfermeiro-especialista-com-salario-de-6145",
-        "codigoIbge": 3106200,
-        "cidade": "Belo Horizonte",
-        "uf": "MG",
-        "latitude": -19.9102,
-        "longitude": -43.9266,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Em Belo Horizonte, Minas Gerais, a Fundação Hospitalar do Estado de Minas Gerais (Fhemig) abriu Processo Seletivo Simplificado para preencher uma vaga e formar cadastro de reserva.",
-        "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
-        "titulo": "Fhemig - MG abre seleção para enfermeiro especialista com salário de R$ 6.145,38",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-selecao-para-enfermeiro-especialista-com-salario-de-6145",
-        "vagas": 1,
-        "salarioMaximo": 6145.38,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
-      {
-        "id": "fhemig-mg-abre-selecao-para-medicos-com-salarios-de-7040:3106200",
-        "concursoId": "fhemig-mg-abre-selecao-para-medicos-com-salarios-de-7040",
-        "codigoIbge": 3106200,
-        "cidade": "Belo Horizonte",
-        "uf": "MG",
-        "latitude": -19.9102,
-        "longitude": -43.9266,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Em Belo Horizonte, Minas Gerais, a Fundação Hospitalar do Estado de Minas Gerais (Fhemig) abriu Processo Seletivo Simplificado para preencher uma vaga e formar cadastro reserva para profissional de nível superior em Medicina.",
-        "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
-        "titulo": "Fhemig - MG abre seleção para médicos com salários de R$ 7.040,85",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-selecao-para-medicos-com-salarios-de-7040",
-        "vagas": 1,
-        "salarioMaximo": 7040.85,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
-      {
         "id": "fhemig-mg-abre-selecao-para-medicos-com-salarios-de-ate-7040-na-capital:3106200",
         "concursoId": "fhemig-mg-abre-selecao-para-medicos-com-salarios-de-ate-7040-na-capital",
         "codigoIbge": 3106200,
@@ -3788,27 +3611,6 @@
         "salarioMaximo": 7040.85,
         "inscricaoTexto": "22/12/2026",
         "inscricaoFim": "2026-12-22"
-      },
-      {
-        "id": "hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-medicos-com-salarios-de-ate-18067:3106200",
-        "concursoId": "hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-medicos-com-salarios-de-ate-18067",
-        "codigoIbge": 3106200,
-        "cidade": "Belo Horizonte",
-        "uf": "MG",
-        "latitude": -19.9102,
-        "longitude": -43.9266,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Em Belo Horizonte (MG), o Hospital Metropolitano Odilon Behrens (HOB) abriu Processo Seletivo Simplificado para formar cadastro reserva de médicos, sem vagas imediatas.",
-        "orgao": "HOB - Hospital Metropolitano Odilon Behrens",
-        "titulo": "Hospital Metropolitano Odilon Behrens - MG abre seleção para médicos com salários de até R$ 18.067,43",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-medicos-com-salarios-de-ate-18067",
-        "vagas": null,
-        "salarioMaximo": 18067.43,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       },
       {
         "id": "hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-enfermeiro-supervisor:3106200",
@@ -3832,7 +3634,7 @@
         "inscricaoFim": "2026-12-27"
       }
     ],
-    "totalConcursos": 7
+    "totalConcursos": 4
   },
   {
     "codigoIbge": 3107307,
@@ -3980,37 +3782,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3111309,
-    "cidade": "Campo do Meio",
-    "uf": "MG",
-    "latitude": -21.1127,
-    "longitude": -45.8273,
-    "concursos": [
-      {
-        "id": "secretaria-de-educacao-de-campo-do-meio-mg-abre-selecao-para-diretores-escolares:3111309",
-        "concursoId": "secretaria-de-educacao-de-campo-do-meio-mg-abre-selecao-para-diretores-escolares",
-        "codigoIbge": 3111309,
-        "cidade": "Campo do Meio",
-        "uf": "MG",
-        "latitude": -21.1127,
-        "longitude": -45.8273,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Secretaria Municipal de Educação e Cultura de Campo do Meio — Secretaria de Educação de Campo do Meio - MG abre seleção para diretores escolares",
-        "orgao": "Secretaria Municipal de Educação e Cultura de Campo do Meio",
-        "titulo": "Secretaria de Educação de Campo do Meio - MG abre seleção para diretores escolares",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-de-campo-do-meio-mg-abre-selecao-para-diretores-escolares",
-        "vagas": null,
-        "salarioMaximo": null,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3112208,
     "cidade": "Capela Nova",
     "uf": "MG",
@@ -4099,30 +3870,9 @@
         "salarioMaximo": 2729.95,
         "inscricaoTexto": "14/01/2027",
         "inscricaoFim": "2027-01-14"
-      },
-      {
-        "id": "prefeitura-de-carmo-da-cachoeira-mg-abre-selecao-para-agentes-de-saude-e-de-endemias:3113909",
-        "concursoId": "prefeitura-de-carmo-da-cachoeira-mg-abre-selecao-para-agentes-de-saude-e-de-endemias",
-        "codigoIbge": 3113909,
-        "cidade": "Carmo da Cachoeira",
-        "uf": "MG",
-        "latitude": -21.4633,
-        "longitude": -45.2201,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Carmo da Cachoeira — Prefeitura de Carmo da Cachoeira - MG abre seleção para agentes de saúde e de endemias",
-        "orgao": "Prefeitura de Carmo da Cachoeira",
-        "titulo": "Prefeitura de Carmo da Cachoeira - MG abre seleção para agentes de saúde e de endemias",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carmo-da-cachoeira-mg-abre-selecao-para-agentes-de-saude-e-de-endemias",
-        "vagas": 2,
-        "salarioMaximo": 3242,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3114006,
@@ -4151,37 +3901,6 @@
         "salarioMaximo": 3233.84,
         "inscricaoTexto": "28/12/2026",
         "inscricaoFim": "2026-12-28"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 3114303,
-    "cidade": "Carmo do Paranaíba",
-    "uf": "MG",
-    "latitude": -18.991,
-    "longitude": -46.3167,
-    "concursos": [
-      {
-        "id": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior:3114303",
-        "concursoId": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "codigoIbge": 3114303,
-        "cidade": "Carmo do Paranaíba",
-        "uf": "MG",
-        "latitude": -18.991,
-        "longitude": -46.3167,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Médico Veterinário - Carmo do Paranaíba (1 vaga)",
-        "orgao": "CISPAR - Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Alto Paranaíba",
-        "titulo": "CISPAR - MG abre concurso público para profissionais de nível superior",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "vagas": 11,
-        "salarioMaximo": 4786.59,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -4405,37 +4124,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3119302,
-    "cidade": "Coromandel",
-    "uf": "MG",
-    "latitude": -18.4734,
-    "longitude": -47.1933,
-    "concursos": [
-      {
-        "id": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior:3119302",
-        "concursoId": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "codigoIbge": 3119302,
-        "cidade": "Coromandel",
-        "uf": "MG",
-        "latitude": -18.4734,
-        "longitude": -47.1933,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Médico Veterinário - Coromandel (1 vaga)",
-        "orgao": "CISPAR - Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Alto Paranaíba",
-        "titulo": "CISPAR - MG abre concurso público para profissionais de nível superior",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "vagas": 11,
-        "salarioMaximo": 4786.59,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3119708,
     "cidade": "Coronel Xavier Chaves",
     "uf": "MG",
@@ -4591,37 +4279,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3124906,
-    "cidade": "Eugenópolis",
-    "uf": "MG",
-    "latitude": -21.1002,
-    "longitude": -42.1878,
-    "concursos": [
-      {
-        "id": "secretaria-municipal-de-educacao-de-eugenopolis-mg-abre-selecao-para-profissionais-de-ensino:3124906",
-        "concursoId": "secretaria-municipal-de-educacao-de-eugenopolis-mg-abre-selecao-para-profissionais-de-ensino",
-        "codigoIbge": 3124906,
-        "cidade": "Eugenópolis",
-        "uf": "MG",
-        "latitude": -21.1002,
-        "longitude": -42.1878,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Secretaria Municipal de Educação de Eugenópolis — Secretaria Municipal de Educação de Eugenópolis - MG abre seleção para profissionais de ensino",
-        "orgao": "Secretaria Municipal de Educação de Eugenópolis",
-        "titulo": "Secretaria Municipal de Educação de Eugenópolis - MG abre seleção para profissionais de ensino",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-eugenopolis-mg-abre-selecao-para-profissionais-de-ensino",
-        "vagas": null,
-        "salarioMaximo": null,
-        "inscricaoTexto": "Reaberto até17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3125101,
     "cidade": "Extrema",
     "uf": "MG",
@@ -4753,27 +4410,6 @@
     "longitude": -42.8561,
     "concursos": [
       {
-        "id": "prefeitura-de-itamarandiba-mg-abre-selecao-para-o-cargo-de-motorista:3132503",
-        "concursoId": "prefeitura-de-itamarandiba-mg-abre-selecao-para-o-cargo-de-motorista",
-        "codigoIbge": 3132503,
-        "cidade": "Itamarandiba",
-        "uf": "MG",
-        "latitude": -17.8552,
-        "longitude": -42.8561,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Itamarandiba — Prefeitura de Itamarandiba - MG abre seleção para o cargo de motorista",
-        "orgao": "Prefeitura de Itamarandiba",
-        "titulo": "Prefeitura de Itamarandiba - MG abre seleção para o cargo de motorista",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itamarandiba-mg-abre-selecao-para-o-cargo-de-motorista",
-        "vagas": 2,
-        "salarioMaximo": 1647.9,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
-      {
         "id": "prefeitura-de-itamarandiba-mg-abre-vagas-para-enfermeiro-e-cuidador-social:3132503",
         "concursoId": "prefeitura-de-itamarandiba-mg-abre-vagas-para-enfermeiro-e-cuidador-social",
         "codigoIbge": 3132503,
@@ -4795,7 +4431,7 @@
         "inscricaoFim": "2026-12-18"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3133006,
@@ -5052,37 +4688,6 @@
         "salarioMaximo": null,
         "inscricaoTexto": "28/12/2026",
         "inscricaoFim": "2026-12-28"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 3136306,
-    "cidade": "João Pinheiro",
-    "uf": "MG",
-    "latitude": -17.7398,
-    "longitude": -46.1715,
-    "concursos": [
-      {
-        "id": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior:3136306",
-        "concursoId": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "codigoIbge": 3136306,
-        "cidade": "João Pinheiro",
-        "uf": "MG",
-        "latitude": -17.7398,
-        "longitude": -46.1715,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Médico Veterinário - João Pinheiro (1 vaga)",
-        "orgao": "CISPAR - Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Alto Paranaíba",
-        "titulo": "CISPAR - MG abre concurso público para profissionais de nível superior",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "vagas": 11,
-        "salarioMaximo": 4786.59,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -5352,37 +4957,6 @@
         "salarioMaximo": 10000,
         "inscricaoTexto": "06/01/2027",
         "inscricaoFim": "2027-01-06"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 3139607,
-    "cidade": "Mantena",
-    "uf": "MG",
-    "latitude": -18.7761,
-    "longitude": -40.9874,
-    "concursos": [
-      {
-        "id": "prefeitura-de-mantena-mg-abre-processo-seletivo-com-54-vagas-para-a-educacao:3139607",
-        "concursoId": "prefeitura-de-mantena-mg-abre-processo-seletivo-com-54-vagas-para-a-educacao",
-        "codigoIbge": 3139607,
-        "cidade": "Mantena",
-        "uf": "MG",
-        "latitude": -18.7761,
-        "longitude": -40.9874,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Mantena — Prefeitura de Mantena - MG abre processo seletivo com 54 vagas para a educação",
-        "orgao": "Prefeitura de Mantena",
-        "titulo": "Prefeitura de Mantena - MG abre processo seletivo com 54 vagas para a educação",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mantena-mg-abre-processo-seletivo-com-54-vagas-para-a-educacao",
-        "vagas": 54,
-        "salarioMaximo": 3053.28,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -5699,37 +5273,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3147006,
-    "cidade": "Paracatu",
-    "uf": "MG",
-    "latitude": -17.2252,
-    "longitude": -46.8711,
-    "concursos": [
-      {
-        "id": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior:3147006",
-        "concursoId": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "codigoIbge": 3147006,
-        "cidade": "Paracatu",
-        "uf": "MG",
-        "latitude": -17.2252,
-        "longitude": -46.8711,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Médico Veterinário - Paracatu (2 vagas)",
-        "orgao": "CISPAR - Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Alto Paranaíba",
-        "titulo": "CISPAR - MG abre concurso público para profissionais de nível superior",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "vagas": 11,
-        "salarioMaximo": 4786.59,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3147204,
     "cidade": "Paraguaçu",
     "uf": "MG",
@@ -5816,70 +5359,8 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-patis-mg-abre-concurso-com-salarios-de-ate-13500",
         "vagas": 155,
         "salarioMaximo": 13500,
-        "inscricaoTexto": "Prorrogado de18/12/2026 a15/01/2027",
+        "inscricaoTexto": "Prorrogado até15/01/2027",
         "inscricaoFim": "2027-01-15"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 3148004,
-    "cidade": "Patos de Minas",
-    "uf": "MG",
-    "latitude": -18.5699,
-    "longitude": -46.5013,
-    "concursos": [
-      {
-        "id": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior:3148004",
-        "concursoId": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "codigoIbge": 3148004,
-        "cidade": "Patos de Minas",
-        "uf": "MG",
-        "latitude": -18.5699,
-        "longitude": -46.5013,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Médico Veterinário - Patos de Minas (2 vagas)",
-        "orgao": "CISPAR - Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Alto Paranaíba",
-        "titulo": "CISPAR - MG abre concurso público para profissionais de nível superior",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "vagas": 11,
-        "salarioMaximo": 4786.59,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 3148103,
-    "cidade": "Patrocínio",
-    "uf": "MG",
-    "latitude": -18.9379,
-    "longitude": -46.9934,
-    "concursos": [
-      {
-        "id": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior:3148103",
-        "concursoId": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "codigoIbge": 3148103,
-        "cidade": "Patrocínio",
-        "uf": "MG",
-        "latitude": -18.9379,
-        "longitude": -46.9934,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Médico Veterinário - Patrocínio (1 vaga)",
-        "orgao": "CISPAR - Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Alto Paranaíba",
-        "titulo": "CISPAR - MG abre concurso público para profissionais de nível superior",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "vagas": 11,
-        "salarioMaximo": 4786.59,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -6040,37 +5521,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3151206,
-    "cidade": "Pirapora",
-    "uf": "MG",
-    "latitude": -17.3392,
-    "longitude": -44.934,
-    "concursos": [
-      {
-        "id": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior:3151206",
-        "concursoId": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "codigoIbge": 3151206,
-        "cidade": "Pirapora",
-        "uf": "MG",
-        "latitude": -17.3392,
-        "longitude": -44.934,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Médico Veterinário - Pirapora (1 vaga)",
-        "orgao": "CISPAR - Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Alto Paranaíba",
-        "titulo": "CISPAR - MG abre concurso público para profissionais de nível superior",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "vagas": 11,
-        "salarioMaximo": 4786.59,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3152105,
     "cidade": "Ponte Nova",
     "uf": "MG",
@@ -6097,37 +5547,6 @@
         "salarioMaximo": 4193.92,
         "inscricaoTexto": "29/12/2026",
         "inscricaoFim": "2026-12-29"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 3152303,
-    "cidade": "Porto Firme",
-    "uf": "MG",
-    "latitude": -20.6642,
-    "longitude": -43.0834,
-    "concursos": [
-      {
-        "id": "prefeitura-de-porto-firme-mg-abre-novo-concurso-publico-com-salarios-de-ate-3873:3152303",
-        "concursoId": "prefeitura-de-porto-firme-mg-abre-novo-concurso-publico-com-salarios-de-ate-3873",
-        "codigoIbge": 3152303,
-        "cidade": "Porto Firme",
-        "uf": "MG",
-        "latitude": -20.6642,
-        "longitude": -43.0834,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Porto Firme — Prefeitura de Porto Firme - MG abre novo concurso público com salários de até R$ 3.873,30",
-        "orgao": "Prefeitura de Porto Firme",
-        "titulo": "Prefeitura de Porto Firme - MG abre novo concurso público com salários de até R$ 3.873,30",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-firme-mg-abre-novo-concurso-publico-com-salarios-de-ate-3873",
-        "vagas": 19,
-        "salarioMaximo": 3873.3,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -6605,27 +6024,6 @@
     "longitude": -46.0465,
     "concursos": [
       {
-        "id": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior:3162104",
-        "concursoId": "cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "codigoIbge": 3162104,
-        "cidade": "São Gotardo",
-        "uf": "MG",
-        "latitude": -19.3087,
-        "longitude": -46.0465,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Médico Veterinário - São Gotardo (1 vaga)",
-        "orgao": "CISPAR - Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Alto Paranaíba",
-        "titulo": "CISPAR - MG abre concurso público para profissionais de nível superior",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/cispar-mg-abre-concurso-publico-para-profissionais-de-nivel-superior",
-        "vagas": 11,
-        "salarioMaximo": 4786.59,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
-      {
         "id": "prefeitura-de-sao-gotardo-mg-abre-processo-seletivo-para-area-da-educacao-com-diversas-vagas-e-cadastro-reserva:3162104",
         "concursoId": "prefeitura-de-sao-gotardo-mg-abre-processo-seletivo-para-area-da-educacao-com-diversas-vagas-e-cadastro-reserva",
         "codigoIbge": 3162104,
@@ -6647,7 +6045,7 @@
         "inscricaoFim": "2026-12-21"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3162708,
@@ -7044,37 +6442,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3167301,
-    "cidade": "Silveirânia",
-    "uf": "MG",
-    "latitude": -21.1615,
-    "longitude": -43.2128,
-    "concursos": [
-      {
-        "id": "prefeitura-de-silveirania-mg-abre-selecao-para-cargos-de-niveis-medio-e-superior:3167301",
-        "concursoId": "prefeitura-de-silveirania-mg-abre-selecao-para-cargos-de-niveis-medio-e-superior",
-        "codigoIbge": 3167301,
-        "cidade": "Silveirânia",
-        "uf": "MG",
-        "latitude": -21.1615,
-        "longitude": -43.2128,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Silveirânia — Prefeitura de Silveirânia - MG abre seleção para cargos de níveis médio e superior",
-        "orgao": "Prefeitura de Silveirânia",
-        "titulo": "Prefeitura de Silveirânia - MG abre seleção para cargos de níveis médio e superior",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silveirania-mg-abre-selecao-para-cargos-de-niveis-medio-e-superior",
-        "vagas": 3,
-        "salarioMaximo": 2930.81,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3168002,
     "cidade": "Taiobeiras",
     "uf": "MG",
@@ -7385,37 +6752,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 5004304,
-    "cidade": "Iguatemi",
-    "uf": "MS",
-    "latitude": -23.6736,
-    "longitude": -54.5637,
-    "concursos": [
-      {
-        "id": "prefeitura-de-iguatemi-ms-abre-selecao-para-20-vagas-de-auxiliar-de-desenvolvimento-infantil:5004304",
-        "concursoId": "prefeitura-de-iguatemi-ms-abre-selecao-para-20-vagas-de-auxiliar-de-desenvolvimento-infantil",
-        "codigoIbge": 5004304,
-        "cidade": "Iguatemi",
-        "uf": "MS",
-        "latitude": -23.6736,
-        "longitude": -54.5637,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "SEMED - Secretaria Municipal de Educação de Iguatemi — Prefeitura de Iguatemi - MS abre seleção para 20 vagas de Auxiliar de Desenvolvimento Infantil",
-        "orgao": "SEMED - Secretaria Municipal de Educação de Iguatemi",
-        "titulo": "Prefeitura de Iguatemi - MS abre seleção para 20 vagas de Auxiliar de Desenvolvimento Infantil",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-iguatemi-ms-abre-selecao-para-20-vagas-de-auxiliar-de-desenvolvimento-infantil",
-        "vagas": 20,
-        "salarioMaximo": 1753.62,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 5004502,
     "cidade": "Itaporã",
     "uf": "MS",
@@ -7703,8 +7039,8 @@
     "longitude": -55.0141,
     "concursos": [
       {
-        "id": "prefeitura-de-tacuru-ms-abre-concurso-publico-com-154-vagas-e-cadastro-reserva:5007950",
-        "concursoId": "prefeitura-de-tacuru-ms-abre-concurso-publico-com-154-vagas-e-cadastro-reserva",
+        "id": "prefeitura-de-tacuru-ms-prorroga-concurso-publico-com-151-vagas-e-cadastro-reserva:5007950",
+        "concursoId": "prefeitura-de-tacuru-ms-prorroga-concurso-publico-com-151-vagas-e-cadastro-reserva",
         "codigoIbge": 5007950,
         "cidade": "Tacuru",
         "uf": "MS",
@@ -7712,16 +7048,16 @@
         "longitude": -55.0141,
         "tipoLocalidade": "nome_orgao_ou_titulo",
         "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Tacuru — Prefeitura de Tacuru - MS abre concurso público com 154 vagas e cadastro reserva",
+        "contextoLocalidade": "Prefeitura de Tacuru — Prefeitura de Tacuru - MS prorroga concurso público com 151 vagas e cadastro reserva",
         "orgao": "Prefeitura de Tacuru",
-        "titulo": "Prefeitura de Tacuru - MS abre concurso público com 154 vagas e cadastro reserva",
+        "titulo": "Prefeitura de Tacuru - MS prorroga concurso público com 151 vagas e cadastro reserva",
         "status": "aberto",
         "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-abre-concurso-publico-com-154-vagas-e-cadastro-reserva",
-        "vagas": 154,
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-prorroga-concurso-publico-com-151-vagas-e-cadastro-reserva",
+        "vagas": 151,
         "salarioMaximo": 3900,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
+        "inscricaoTexto": "Prorrogado até10/01/2027",
+        "inscricaoFim": "2027-01-10"
       }
     ],
     "totalConcursos": 1
@@ -7986,64 +7322,12 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 5103353,
-    "cidade": "Confresa",
-    "uf": "MT",
-    "latitude": -10.6437,
-    "longitude": -51.5699,
-    "concursos": [
-      {
-        "id": "prefeitura-de-confresa-mt-abre-processo-seletivo-com-206-vagas-na-area-da-saude:5103353",
-        "concursoId": "prefeitura-de-confresa-mt-abre-processo-seletivo-com-206-vagas-na-area-da-saude",
-        "codigoIbge": 5103353,
-        "cidade": "Confresa",
-        "uf": "MT",
-        "latitude": -10.6437,
-        "longitude": -51.5699,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Secretaria Municipal de Saúde de Confresa — Prefeitura de Confresa - MT abre processo seletivo com 206 vagas na área da saúde",
-        "orgao": "Secretaria Municipal de Saúde de Confresa",
-        "titulo": "Prefeitura de Confresa - MT abre processo seletivo com 206 vagas na área da saúde",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-confresa-mt-abre-processo-seletivo-com-206-vagas-na-area-da-saude",
-        "vagas": 206,
-        "salarioMaximo": 7169.87,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 5103403,
     "cidade": "Cuiabá",
     "uf": "MT",
     "latitude": -15.601,
     "longitude": -56.0974,
     "concursos": [
-      {
-        "id": "sms-cuiaba-mt-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva-com-salarios-de-ate-10-9-mil:5103403",
-        "concursoId": "sms-cuiaba-mt-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva-com-salarios-de-ate-10-9-mil",
-        "codigoIbge": 5103403,
-        "cidade": "Cuiabá",
-        "uf": "MT",
-        "latitude": -15.601,
-        "longitude": -56.0974,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "SMS - Secretaria Municipal de Saúde de Cuiabá — SMS Cuiabá - MT abre processo seletivo para formação de cadastro de reserva com salários de até R$ 10,9 mil",
-        "orgao": "SMS - Secretaria Municipal de Saúde de Cuiabá",
-        "titulo": "SMS Cuiabá - MT abre processo seletivo para formação de cadastro de reserva com salários de até R$ 10,9 mil",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/sms-cuiaba-mt-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva-com-salarios-de-ate-10-9-mil",
-        "vagas": null,
-        "salarioMaximo": 10980.96,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
       {
         "id": "trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios:5103403",
         "concursoId": "trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios",
@@ -8066,7 +7350,7 @@
         "inscricaoFim": "2027-02-12"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 5104104,
@@ -8472,6 +7756,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 5107107,
+    "cidade": "São José dos Quatro Marcos",
+    "uf": "MT",
+    "latitude": -15.6276,
+    "longitude": -58.1772,
+    "concursos": [
+      {
+        "id": "prefeitura-de-sao-jose-dos-quatro-marcos-mt-abre-selecao-com-89-vagas-e-cadastro-reserva:5107107",
+        "concursoId": "prefeitura-de-sao-jose-dos-quatro-marcos-mt-abre-selecao-com-89-vagas-e-cadastro-reserva",
+        "codigoIbge": 5107107,
+        "cidade": "São José dos Quatro Marcos",
+        "uf": "MT",
+        "latitude": -15.6276,
+        "longitude": -58.1772,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de São José dos Quatro Marcos — Prefeitura de São José dos Quatro Marcos - MT abre seleção com 89 vagas e cadastro reserva",
+        "orgao": "Prefeitura de São José dos Quatro Marcos",
+        "titulo": "Prefeitura de São José dos Quatro Marcos - MT abre seleção com 89 vagas e cadastro reserva",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-abre-selecao-com-89-vagas-e-cadastro-reserva",
+        "vagas": 89,
+        "salarioMaximo": 11910,
+        "inscricaoTexto": "22/12/2026 a04/01/2027",
+        "inscricaoFim": "2027-01-04"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 5107925,
     "cidade": "Sorriso",
     "uf": "MT",
@@ -8498,6 +7813,37 @@
         "salarioMaximo": 8424.82,
         "inscricaoTexto": "29/12/2026",
         "inscricaoFim": "2026-12-29"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 5108055,
+    "cidade": "Terra Nova do Norte",
+    "uf": "MT",
+    "latitude": -10.517,
+    "longitude": -55.231,
+    "concursos": [
+      {
+        "id": "prefeitura-de-terra-nova-do-norte-mt-abre-processo-seletivo-com-38-vagas-e-cadastro-reserva:5108055",
+        "concursoId": "prefeitura-de-terra-nova-do-norte-mt-abre-processo-seletivo-com-38-vagas-e-cadastro-reserva",
+        "codigoIbge": 5108055,
+        "cidade": "Terra Nova do Norte",
+        "uf": "MT",
+        "latitude": -10.517,
+        "longitude": -55.231,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Terra Nova do Norte — Prefeitura de Terra Nova do Norte - MT abre processo seletivo com 38 vagas e cadastro reserva",
+        "orgao": "Prefeitura de Terra Nova do Norte",
+        "titulo": "Prefeitura de Terra Nova do Norte - MT abre processo seletivo com 38 vagas e cadastro reserva",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terra-nova-do-norte-mt-abre-processo-seletivo-com-38-vagas-e-cadastro-reserva",
+        "vagas": 38,
+        "salarioMaximo": 16104.5,
+        "inscricaoTexto": "28/12/2026 a05/01/2027",
+        "inscricaoFim": "2027-01-05"
       }
     ],
     "totalConcursos": 1
@@ -8558,7 +7904,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/semed-de-anapu-pa-abre-processo-seletivo-com-370-vagas-na-educacao",
         "vagas": 370,
         "salarioMaximo": 2565.31,
-        "inscricaoTexto": "18 a27/12/2026",
+        "inscricaoTexto": "27/12/2026",
         "inscricaoFim": "2026-12-27"
       }
     ],
@@ -8615,6 +7961,68 @@
       }
     ],
     "totalConcursos": 2
+  },
+  {
+    "codigoIbge": 1503606,
+    "cidade": "Itaituba",
+    "uf": "PA",
+    "latitude": -4.2667,
+    "longitude": -55.9926,
+    "concursos": [
+      {
+        "id": "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais:1503606",
+        "concursoId": "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais",
+        "codigoIbge": 1503606,
+        "cidade": "Itaituba",
+        "uf": "PA",
+        "latitude": -4.2667,
+        "longitude": -55.9926,
+        "tipoLocalidade": "lotacao",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Campus de Itaituba",
+        "orgao": "Ufopa - Universidade Federal do Oeste do Pará",
+        "titulo": "Ufopa - PA abre processo seletivo com 25 vagas para professores e técnicos em sinais",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais",
+        "vagas": 25,
+        "salarioMaximo": null,
+        "inscricaoTexto": "24/12/2026 a03/01/2027",
+        "inscricaoFim": "2027-01-03"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1503903,
+    "cidade": "Juruti",
+    "uf": "PA",
+    "latitude": -2.16347,
+    "longitude": -56.0889,
+    "concursos": [
+      {
+        "id": "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais:1503903",
+        "concursoId": "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais",
+        "codigoIbge": 1503903,
+        "cidade": "Juruti",
+        "uf": "PA",
+        "latitude": -2.16347,
+        "longitude": -56.0889,
+        "tipoLocalidade": "lotacao",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Campus de Juruti",
+        "orgao": "Ufopa - Universidade Federal do Oeste do Pará",
+        "titulo": "Ufopa - PA abre processo seletivo com 25 vagas para professores e técnicos em sinais",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais",
+        "vagas": 25,
+        "salarioMaximo": null,
+        "inscricaoTexto": "24/12/2026 a03/01/2027",
+        "inscricaoFim": "2027-01-03"
+      }
+    ],
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 1504208,
@@ -8674,6 +8082,99 @@
         "salarioMaximo": 1800,
         "inscricaoTexto": "Reaberto até08/12/2026",
         "inscricaoFim": "2026-12-08"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1505106,
+    "cidade": "Óbidos",
+    "uf": "PA",
+    "latitude": -1.90107,
+    "longitude": -55.5208,
+    "concursos": [
+      {
+        "id": "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais:1505106",
+        "concursoId": "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais",
+        "codigoIbge": 1505106,
+        "cidade": "Óbidos",
+        "uf": "PA",
+        "latitude": -1.90107,
+        "longitude": -55.5208,
+        "tipoLocalidade": "lotacao",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Campus de Óbidos",
+        "orgao": "Ufopa - Universidade Federal do Oeste do Pará",
+        "titulo": "Ufopa - PA abre processo seletivo com 25 vagas para professores e técnicos em sinais",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais",
+        "vagas": 25,
+        "salarioMaximo": null,
+        "inscricaoTexto": "24/12/2026 a03/01/2027",
+        "inscricaoFim": "2027-01-03"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1505304,
+    "cidade": "Oriximiná",
+    "uf": "PA",
+    "latitude": -1.75989,
+    "longitude": -55.8579,
+    "concursos": [
+      {
+        "id": "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais:1505304",
+        "concursoId": "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais",
+        "codigoIbge": 1505304,
+        "cidade": "Oriximiná",
+        "uf": "PA",
+        "latitude": -1.75989,
+        "longitude": -55.8579,
+        "tipoLocalidade": "lotacao",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Campus de Oriximiná",
+        "orgao": "Ufopa - Universidade Federal do Oeste do Pará",
+        "titulo": "Ufopa - PA abre processo seletivo com 25 vagas para professores e técnicos em sinais",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais",
+        "vagas": 25,
+        "salarioMaximo": null,
+        "inscricaoTexto": "24/12/2026 a03/01/2027",
+        "inscricaoFim": "2027-01-03"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1506195,
+    "cidade": "Rurópolis",
+    "uf": "PA",
+    "latitude": -4.10028,
+    "longitude": -54.9092,
+    "concursos": [
+      {
+        "id": "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais:1506195",
+        "concursoId": "ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais",
+        "codigoIbge": 1506195,
+        "cidade": "Rurópolis",
+        "uf": "PA",
+        "latitude": -4.10028,
+        "longitude": -54.9092,
+        "tipoLocalidade": "lotacao",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Campus de Rurópolis",
+        "orgao": "Ufopa - Universidade Federal do Oeste do Pará",
+        "titulo": "Ufopa - PA abre processo seletivo com 25 vagas para professores e técnicos em sinais",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais",
+        "vagas": 25,
+        "salarioMaximo": null,
+        "inscricaoTexto": "24/12/2026 a03/01/2027",
+        "inscricaoFim": "2027-01-03"
       }
     ],
     "totalConcursos": 1
@@ -9130,9 +8631,30 @@
         "salarioMaximo": 2376,
         "inscricaoTexto": "15/02/2027",
         "inscricaoFim": "2027-02-15"
+      },
+      {
+        "id": "prefeitura-de-gloria-do-goita-pe-abre-279-vagas-na-area-da-educacao:2606101",
+        "concursoId": "prefeitura-de-gloria-do-goita-pe-abre-279-vagas-na-area-da-educacao",
+        "codigoIbge": 2606101,
+        "cidade": "Glória do Goitá",
+        "uf": "PE",
+        "latitude": -8.00568,
+        "longitude": -35.2904,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Glória do Goitá — Prefeitura de Glória do Goitá - PE abre 279 vagas na área da educação",
+        "orgao": "Prefeitura de Glória do Goitá",
+        "titulo": "Prefeitura de Glória do Goitá - PE abre 279 vagas na área da educação",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gloria-do-goita-pe-abre-279-vagas-na-area-da-educacao",
+        "vagas": 279,
+        "salarioMaximo": 2800,
+        "inscricaoTexto": "28/12/2026 a08/01/2027",
+        "inscricaoFim": "2027-01-08"
       }
     ],
-    "totalConcursos": 1
+    "totalConcursos": 2
   },
   {
     "codigoIbge": 2606200,
@@ -9254,6 +8776,37 @@
         "salarioMaximo": 10000,
         "inscricaoTexto": "Reaberto até28/12/2026",
         "inscricaoFim": "2026-12-28"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 2609600,
+    "cidade": "Olinda",
+    "uf": "PE",
+    "latitude": -8.01017,
+    "longitude": -34.8545,
+    "concursos": [
+      {
+        "id": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros:2609600",
+        "concursoId": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "codigoIbge": 2609600,
+        "cidade": "Olinda",
+        "uf": "PE",
+        "latitude": -8.01017,
+        "longitude": -34.8545,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Escola de Aprendizes-Marinheiros de Pernambuco (EAMPE), em Olinda/PE",
+        "orgao": "Marinha do Brasil",
+        "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "vagas": 1000,
+        "salarioMaximo": 2505.1,
+        "inscricaoTexto": "25/01 a24/02/2027",
+        "inscricaoFim": "2027-02-24"
       }
     ],
     "totalConcursos": 1
@@ -9441,6 +8994,37 @@
         "salarioMaximo": 3242,
         "inscricaoTexto": "Prorrogado até07/01/2027",
         "inscricaoFim": "2027-01-07"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 2613909,
+    "cidade": "Serra Talhada",
+    "uf": "PE",
+    "latitude": -7.98178,
+    "longitude": -38.289,
+    "concursos": [
+      {
+        "id": "prefeitura-de-serra-talhada-pe-abre-selecao-para-cadastro-reserva-na-assistencia-social:2613909",
+        "concursoId": "prefeitura-de-serra-talhada-pe-abre-selecao-para-cadastro-reserva-na-assistencia-social",
+        "codigoIbge": 2613909,
+        "cidade": "Serra Talhada",
+        "uf": "PE",
+        "latitude": -7.98178,
+        "longitude": -38.289,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Serra Talhada — Prefeitura de Serra Talhada - PE abre seleção para cadastro reserva na Assistência Social",
+        "orgao": "Prefeitura de Serra Talhada",
+        "titulo": "Prefeitura de Serra Talhada - PE abre seleção para cadastro reserva na Assistência Social",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-talhada-pe-abre-selecao-para-cadastro-reserva-na-assistencia-social",
+        "vagas": null,
+        "salarioMaximo": 3052.4,
+        "inscricaoTexto": "26/12/2026",
+        "inscricaoFim": "2026-12-26"
       }
     ],
     "totalConcursos": 1
@@ -9746,6 +9330,68 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 2208304,
+    "cidade": "Piracuruca",
+    "uf": "PI",
+    "latitude": -3.93335,
+    "longitude": -41.7088,
+    "concursos": [
+      {
+        "id": "prefeitura-de-piracuruca-pi-abre-selecao-com-250-vagas-para-cuidador-escolar:2208304",
+        "concursoId": "prefeitura-de-piracuruca-pi-abre-selecao-com-250-vagas-para-cuidador-escolar",
+        "codigoIbge": 2208304,
+        "cidade": "Piracuruca",
+        "uf": "PI",
+        "latitude": -3.93335,
+        "longitude": -41.7088,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Piracuruca — Prefeitura de Piracuruca - PI abre seleção com 250 vagas para cuidador escolar",
+        "orgao": "Prefeitura de Piracuruca",
+        "titulo": "Prefeitura de Piracuruca - PI abre seleção com 250 vagas para cuidador escolar",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piracuruca-pi-abre-selecao-com-250-vagas-para-cuidador-escolar",
+        "vagas": 250,
+        "salarioMaximo": 1621,
+        "inscricaoTexto": "18/01/2027",
+        "inscricaoFim": "2027-01-18"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 2210300,
+    "cidade": "São Julião",
+    "uf": "PI",
+    "latitude": -7.08391,
+    "longitude": -40.8246,
+    "concursos": [
+      {
+        "id": "prefeitura-de-sao-juliao-pi-retoma-concurso-publico-com-110-vagas-efetivas:2210300",
+        "concursoId": "prefeitura-de-sao-juliao-pi-retoma-concurso-publico-com-110-vagas-efetivas",
+        "codigoIbge": 2210300,
+        "cidade": "São Julião",
+        "uf": "PI",
+        "latitude": -7.08391,
+        "longitude": -40.8246,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de São Julião — Prefeitura de São Julião - PI retoma concurso público com 110 vagas efetivas",
+        "orgao": "Prefeitura de São Julião",
+        "titulo": "Prefeitura de São Julião - PI retoma concurso público com 110 vagas efetivas",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-juliao-pi-retoma-concurso-publico-com-110-vagas-efetivas",
+        "vagas": 110,
+        "salarioMaximo": 6000,
+        "inscricaoTexto": "Reabertura de22/12/2026 a22/01/2027",
+        "inscricaoFim": "2027-01-22"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 4100103,
     "cidade": "Abatiá",
     "uf": "PR",
@@ -9772,6 +9418,37 @@
         "salarioMaximo": 4689.33,
         "inscricaoTexto": "28/12/2026",
         "inscricaoFim": "2026-12-28"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4101101,
+    "cidade": "Andirá",
+    "uf": "PR",
+    "latitude": -23.0533,
+    "longitude": -50.2304,
+    "concursos": [
+      {
+        "id": "prefeitura-de-andira-pr-abre-processo-seletivo-para-engenheiro-civil-com-salario-de-7113:4101101",
+        "concursoId": "prefeitura-de-andira-pr-abre-processo-seletivo-para-engenheiro-civil-com-salario-de-7113",
+        "codigoIbge": 4101101,
+        "cidade": "Andirá",
+        "uf": "PR",
+        "latitude": -23.0533,
+        "longitude": -50.2304,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Andirá — Prefeitura de Andirá - PR abre processo seletivo para Engenheiro Civil com salário de R$ 7.113,87",
+        "orgao": "Prefeitura de Andirá",
+        "titulo": "Prefeitura de Andirá - PR abre processo seletivo para Engenheiro Civil com salário de R$ 7.113,87",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-andira-pr-abre-processo-seletivo-para-engenheiro-civil-com-salario-de-7113",
+        "vagas": 1,
+        "salarioMaximo": 7113.87,
+        "inscricaoTexto": "06 a21/01/2027",
+        "inscricaoFim": "2027-01-21"
       }
     ],
     "totalConcursos": 1
@@ -9988,7 +9665,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaguaje-pr-abre-concurso-publico-com-10-vagas-e-cadastro-reserva",
         "vagas": 10,
         "salarioMaximo": 5656.41,
-        "inscricaoTexto": "18/12/2026 a14/01/2027",
+        "inscricaoTexto": "14/01/2027",
         "inscricaoFim": "2027-01-14"
       }
     ],
@@ -10064,27 +9741,6 @@
     "longitude": -51.9333,
     "concursos": [
       {
-        "id": "sbmg-sa-pr-abre-concurso-publico-com-salarios-de-ate-9-9-mil-mais-beneficios:4115200",
-        "concursoId": "sbmg-sa-pr-abre-concurso-publico-com-salarios-de-ate-9-9-mil-mais-beneficios",
-        "codigoIbge": 4115200,
-        "cidade": "Maringá",
-        "uf": "PR",
-        "latitude": -23.4205,
-        "longitude": -51.9333,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "SBMG S.A. - Terminais Aéreos de Maringá — SBMG S.A. - PR abre concurso público com salários de até R$ 9,9 mil mais benefícios",
-        "orgao": "SBMG S.A. - Terminais Aéreos de Maringá",
-        "titulo": "SBMG S.A. - PR abre concurso público com salários de até R$ 9,9 mil mais benefícios",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/sbmg-sa-pr-abre-concurso-publico-com-salarios-de-ate-9-9-mil-mais-beneficios",
-        "vagas": 5,
-        "salarioMaximo": 9921.22,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
-      {
         "id": "uem-pr-abre-concurso-publico-com-60-vagas-em-diferentes-areas-profissionais:4115200",
         "concursoId": "uem-pr-abre-concurso-publico-com-60-vagas-em-diferentes-areas-profissionais",
         "codigoIbge": 4115200,
@@ -10106,7 +9762,7 @@
         "inscricaoFim": "2027-03-04"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 4115606,
@@ -10352,37 +10008,6 @@
         "salarioMaximo": 21415.26,
         "inscricaoTexto": "07/01/2027",
         "inscricaoFim": "2027-01-07"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 4119202,
-    "cidade": "Pinhalão",
-    "uf": "PR",
-    "latitude": -23.7982,
-    "longitude": -50.0536,
-    "concursos": [
-      {
-        "id": "prefeitura-de-pinhalao-pr-abre-selecao-com-salarios-de-ate-4441:4119202",
-        "concursoId": "prefeitura-de-pinhalao-pr-abre-selecao-com-salarios-de-ate-4441",
-        "codigoIbge": 4119202,
-        "cidade": "Pinhalão",
-        "uf": "PR",
-        "latitude": -23.7982,
-        "longitude": -50.0536,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Pinhalão — Prefeitura de Pinhalão - PR abre seleção com salários de até R$ 4.441,82",
-        "orgao": "Prefeitura de Pinhalão",
-        "titulo": "Prefeitura de Pinhalão - PR abre seleção com salários de até R$ 4.441,82",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pinhalao-pr-abre-selecao-com-salarios-de-ate-4441",
-        "vagas": 5,
-        "salarioMaximo": 4441.82,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -10736,27 +10361,6 @@
     "longitude": -41.3181,
     "concursos": [
       {
-        "id": "crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313:3301009",
-        "concursoId": "crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313",
-        "codigoIbge": 3301009,
-        "cidade": "Campos dos Goytacazes",
-        "uf": "RJ",
-        "latitude": -21.7622,
-        "longitude": -41.3181,
-        "tipoLocalidade": "prova",
-        "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas do Concurso Pblico sero realizadas no Estado do Rio de Janeiro, nas cidades de Rio de Janeiro, Petrópolis, Campos dos Goytacazes e Volta Redonda.",
-        "orgao": "CRP/05 - Conselho Regional de Psicologia da 5ª Região",
-        "titulo": "CRP 05 - RJ abre concurso público com salários de até R$ 7.313,35",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313",
-        "vagas": 37,
-        "salarioMaximo": 7313.35,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
-      {
         "id": "iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas:3301009",
         "concursoId": "iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas",
         "codigoIbge": 3301009,
@@ -10778,7 +10382,7 @@
         "inscricaoFim": "2027-01-18"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3302056,
@@ -10895,32 +10499,32 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3303906,
-    "cidade": "Petrópolis",
+    "codigoIbge": 3304524,
+    "cidade": "Rio das Ostras",
     "uf": "RJ",
-    "latitude": -22.52,
-    "longitude": -43.1926,
+    "latitude": -22.5174,
+    "longitude": -41.9475,
     "concursos": [
       {
-        "id": "crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313:3303906",
-        "concursoId": "crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313",
-        "codigoIbge": 3303906,
-        "cidade": "Petrópolis",
+        "id": "rio-das-ostras-rj-abre-selecao-na-educacao-com-650-vagas-e-cadastro-reserva:3304524",
+        "concursoId": "rio-das-ostras-rj-abre-selecao-na-educacao-com-650-vagas-e-cadastro-reserva",
+        "codigoIbge": 3304524,
+        "cidade": "Rio das Ostras",
         "uf": "RJ",
-        "latitude": -22.52,
-        "longitude": -43.1926,
-        "tipoLocalidade": "prova",
-        "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas do Concurso Pblico sero realizadas no Estado do Rio de Janeiro, nas cidades de Rio de Janeiro, Petrópolis, Campos dos Goytacazes e Volta Redonda.",
-        "orgao": "CRP/05 - Conselho Regional de Psicologia da 5ª Região",
-        "titulo": "CRP 05 - RJ abre concurso público com salários de até R$ 7.313,35",
+        "latitude": -22.5174,
+        "longitude": -41.9475,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "SEMEDE - Secretaria Municipal de Educação, Esporte e Lazer de Rio das Ostras — Rio das Ostras - RJ abre seleção na Educação com 650 vagas e cadastro reserva",
+        "orgao": "SEMEDE - Secretaria Municipal de Educação, Esporte e Lazer de Rio das Ostras",
+        "titulo": "Rio das Ostras - RJ abre seleção na Educação com 650 vagas e cadastro reserva",
         "status": "aberto",
         "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313",
-        "vagas": 37,
-        "salarioMaximo": 7313.35,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/rio-das-ostras-rj-abre-selecao-na-educacao-com-650-vagas-e-cadastro-reserva",
+        "vagas": 650,
+        "salarioMaximo": 3544.31,
+        "inscricaoTexto": "21 a23/12/2026",
+        "inscricaoFim": "2026-12-23"
       }
     ],
     "totalConcursos": 1
@@ -10932,27 +10536,6 @@
     "latitude": -22.9129,
     "longitude": -43.2003,
     "concursos": [
-      {
-        "id": "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao:3304557",
-        "concursoId": "associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
-        "codigoIbge": 3304557,
-        "cidade": "Rio de Janeiro",
-        "uf": "RJ",
-        "latitude": -22.9129,
-        "longitude": -43.2003,
-        "tipoLocalidade": "prova",
-        "confiancaLocalidade": "media",
-        "contextoLocalidade": "As provas estão previstas para 31 de janeiro de 2027, em Brasília, Rio de Janeiro, Salvador e São Luís.",
-        "orgao": "APS - Associação das Pioneiras Sociais",
-        "titulo": "Associação das Pioneiras Sociais abre processo seletivo para analista de tecnologia da informação",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
-        "vagas": 11,
-        "salarioMaximo": 14972.56,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
       {
         "id": "mobi-rio-rj-abre-processo-seletivo-com-49-vagas-e-salarios-de-ate-5960:3304557",
         "concursoId": "mobi-rio-rj-abre-processo-seletivo-com-49-vagas-e-salarios-de-ate-5960",
@@ -10973,27 +10556,6 @@
         "salarioMaximo": 5960.63,
         "inscricaoTexto": "19/12/2026",
         "inscricaoFim": "2026-12-19"
-      },
-      {
-        "id": "crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313:3304557",
-        "concursoId": "crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313",
-        "codigoIbge": 3304557,
-        "cidade": "Rio de Janeiro",
-        "uf": "RJ",
-        "latitude": -22.9129,
-        "longitude": -43.2003,
-        "tipoLocalidade": "sede",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Sede, no Rio de Janeiro",
-        "orgao": "CRP/05 - Conselho Regional de Psicologia da 5ª Região",
-        "titulo": "CRP 05 - RJ abre concurso público com salários de até R$ 7.313,35",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/crp-05-rj-abre-concurso-publico-com-salarios-de-ate-7313",
-        "vagas": 37,
-        "salarioMaximo": 7313.35,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       },
       {
         "id": "iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas:3304557",
@@ -11038,7 +10600,7 @@
         "inscricaoFim": "2027-01-12"
       }
     ],
-    "totalConcursos": 5
+    "totalConcursos": 3
   },
   {
     "codigoIbge": 3304904,
@@ -11134,37 +10696,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3305802,
-    "cidade": "Teresópolis",
-    "uf": "RJ",
-    "latitude": -22.4165,
-    "longitude": -42.9752,
-    "concursos": [
-      {
-        "id": "saude-de-teresopolis-rj-abre-selecao-com-560-vagas-de-nivel-superior:3305802",
-        "concursoId": "saude-de-teresopolis-rj-abre-selecao-com-560-vagas-de-nivel-superior",
-        "codigoIbge": 3305802,
-        "cidade": "Teresópolis",
-        "uf": "RJ",
-        "latitude": -22.4165,
-        "longitude": -42.9752,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Secretaria Municipal de Saúde de Teresópolis — Saúde de Teresópolis - RJ abre seleção com 560 vagas de nível superior",
-        "orgao": "Secretaria Municipal de Saúde de Teresópolis",
-        "titulo": "Saúde de Teresópolis - RJ abre seleção com 560 vagas de nível superior",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/saude-de-teresopolis-rj-abre-selecao-com-560-vagas-de-nivel-superior",
-        "vagas": 560,
-        "salarioMaximo": 13207.2,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3306107,
     "cidade": "Valença",
     "uf": "RJ",
@@ -11220,7 +10751,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas",
         "vagas": 11,
         "salarioMaximo": 2500,
-        "inscricaoTexto": "18/12/2026 a18/01/2027",
+        "inscricaoTexto": "18/01/2027",
         "inscricaoFim": "2027-01-18"
       }
     ],
@@ -11258,6 +10789,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 2403509,
+    "cidade": "Espírito Santo",
+    "uf": "RN",
+    "latitude": -6.33563,
+    "longitude": -35.3052,
+    "concursos": [
+      {
+        "id": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros:2403509",
+        "concursoId": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "codigoIbge": 2403509,
+        "cidade": "Espírito Santo",
+        "uf": "RN",
+        "latitude": -6.33563,
+        "longitude": -35.3052,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Escola de Aprendizes-Marinheiros do Espírito Santo (EAMES), em Vila Velha/ES",
+        "orgao": "Marinha do Brasil",
+        "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "vagas": 1000,
+        "salarioMaximo": 2505.1,
+        "inscricaoTexto": "25/01 a24/02/2027",
+        "inscricaoFim": "2027-02-24"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 2403608,
     "cidade": "Extremoz",
     "uf": "RN",
@@ -11284,6 +10846,37 @@
         "salarioMaximo": 5130.63,
         "inscricaoTexto": "08/01/2027",
         "inscricaoFim": "2027-01-08"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 2405207,
+    "cidade": "Janduís",
+    "uf": "RN",
+    "latitude": -6.01474,
+    "longitude": -37.4048,
+    "concursos": [
+      {
+        "id": "prefeitura-de-janduis-rn-abre-processo-seletivo-para-preencher-8-vagas-temporarias:2405207",
+        "concursoId": "prefeitura-de-janduis-rn-abre-processo-seletivo-para-preencher-8-vagas-temporarias",
+        "codigoIbge": 2405207,
+        "cidade": "Janduís",
+        "uf": "RN",
+        "latitude": -6.01474,
+        "longitude": -37.4048,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Janduís — Prefeitura de Janduís - RN abre processo seletivo para preencher 8 vagas temporárias",
+        "orgao": "Prefeitura de Janduís",
+        "titulo": "Prefeitura de Janduís - RN abre processo seletivo para preencher 8 vagas temporárias",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-janduis-rn-abre-processo-seletivo-para-preencher-8-vagas-temporarias",
+        "vagas": 8,
+        "salarioMaximo": 2532.81,
+        "inscricaoTexto": "21 a24/12/2026",
+        "inscricaoFim": "2026-12-24"
       }
     ],
     "totalConcursos": 1
@@ -11413,6 +11006,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 2409100,
+    "cidade": "Passa e Fica",
+    "uf": "RN",
+    "latitude": -6.43018,
+    "longitude": -35.6442,
+    "concursos": [
+      {
+        "id": "prefeitura-de-passa-e-fica-rn-abre-processo-seletivo-com-60-vagas-em-diversos-niveis:2409100",
+        "concursoId": "prefeitura-de-passa-e-fica-rn-abre-processo-seletivo-com-60-vagas-em-diversos-niveis",
+        "codigoIbge": 2409100,
+        "cidade": "Passa e Fica",
+        "uf": "RN",
+        "latitude": -6.43018,
+        "longitude": -35.6442,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Passa e Fica — Prefeitura de Passa e Fica - RN abre processo seletivo com 60 vagas em diversos níveis",
+        "orgao": "Prefeitura de Passa e Fica",
+        "titulo": "Prefeitura de Passa e Fica - RN abre processo seletivo com 60 vagas em diversos níveis",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passa-e-fica-rn-abre-processo-seletivo-com-60-vagas-em-diversos-niveis",
+        "vagas": 60,
+        "salarioMaximo": 3000,
+        "inscricaoTexto": "21 a29/12/2026",
+        "inscricaoFim": "2026-12-29"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 1100064,
     "cidade": "Colorado do Oeste",
     "uf": "RO",
@@ -11470,37 +11094,6 @@
         "salarioMaximo": null,
         "inscricaoTexto": "15/01/2027",
         "inscricaoFim": "2027-01-15"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 1101708,
-    "cidade": "Urupá",
-    "uf": "RO",
-    "latitude": -11.1261,
-    "longitude": -62.3639,
-    "concursos": [
-      {
-        "id": "prefeitura-de-urupa-ro-abre-processo-seletivo-para-nivel-tecnico-na-saude:1101708",
-        "concursoId": "prefeitura-de-urupa-ro-abre-processo-seletivo-para-nivel-tecnico-na-saude",
-        "codigoIbge": 1101708,
-        "cidade": "Urupá",
-        "uf": "RO",
-        "latitude": -11.1261,
-        "longitude": -62.3639,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura do Município de Urupá — Prefeitura de Urupá - RO abre processo seletivo para nível técnico na saúde",
-        "orgao": "Prefeitura do Município de Urupá",
-        "titulo": "Prefeitura de Urupá - RO abre processo seletivo para nível técnico na saúde",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-urupa-ro-abre-processo-seletivo-para-nivel-tecnico-na-saude",
-        "vagas": 1,
-        "salarioMaximo": 2764.77,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -11661,6 +11254,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 4300661,
+    "cidade": "André da Rocha",
+    "uf": "RS",
+    "latitude": -28.6283,
+    "longitude": -51.5797,
+    "concursos": [
+      {
+        "id": "prefeitura-de-andre-da-rocha-rs-abre-processo-seletivo-para-medico-veterinario:4300661",
+        "concursoId": "prefeitura-de-andre-da-rocha-rs-abre-processo-seletivo-para-medico-veterinario",
+        "codigoIbge": 4300661,
+        "cidade": "André da Rocha",
+        "uf": "RS",
+        "latitude": -28.6283,
+        "longitude": -51.5797,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de André da Rocha — Prefeitura de André da Rocha - RS abre processo seletivo para médico veterinário",
+        "orgao": "Prefeitura de André da Rocha",
+        "titulo": "Prefeitura de André da Rocha - RS abre processo seletivo para médico veterinário",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-andre-da-rocha-rs-abre-processo-seletivo-para-medico-veterinario",
+        "vagas": 1,
+        "salarioMaximo": 4381.86,
+        "inscricaoTexto": "21/12/2026",
+        "inscricaoFim": "2026-12-21"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 4300851,
     "cidade": "Arambaré",
     "uf": "RS",
@@ -11739,6 +11363,37 @@
         "salarioMaximo": 2387.2,
         "inscricaoTexto": "06/01/2027",
         "inscricaoFim": "2027-01-06"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4303004,
+    "cidade": "Cachoeira do Sul",
+    "uf": "RS",
+    "latitude": -30.033,
+    "longitude": -52.8928,
+    "concursos": [
+      {
+        "id": "prefeitura-de-cachoeira-do-sul-rs-abre-processo-seletivo-com-40-vagas-para-niveis-fundamental-e-medio:4303004",
+        "concursoId": "prefeitura-de-cachoeira-do-sul-rs-abre-processo-seletivo-com-40-vagas-para-niveis-fundamental-e-medio",
+        "codigoIbge": 4303004,
+        "cidade": "Cachoeira do Sul",
+        "uf": "RS",
+        "latitude": -30.033,
+        "longitude": -52.8928,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Cachoeira do Sul — Prefeitura de Cachoeira do Sul - RS abre processo seletivo com 40 vagas para níveis fundamental e médio",
+        "orgao": "Prefeitura de Cachoeira do Sul",
+        "titulo": "Prefeitura de Cachoeira do Sul - RS abre processo seletivo com 40 vagas para níveis fundamental e médio",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cachoeira-do-sul-rs-abre-processo-seletivo-com-40-vagas-para-niveis-fundamental-e-medio",
+        "vagas": 40,
+        "salarioMaximo": 1744.66,
+        "inscricaoTexto": "18/12/2026",
+        "inscricaoFim": "2026-12-18"
       }
     ],
     "totalConcursos": 1
@@ -11832,6 +11487,37 @@
         "salarioMaximo": 2878.29,
         "inscricaoTexto": "29/12/2026",
         "inscricaoFim": "2026-12-29"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4305371,
+    "cidade": "Charrua",
+    "uf": "RS",
+    "latitude": -27.9493,
+    "longitude": -52.015,
+    "concursos": [
+      {
+        "id": "prefeitura-de-charrua-rs-abre-processo-seletivo-para-area-da-educacao:4305371",
+        "concursoId": "prefeitura-de-charrua-rs-abre-processo-seletivo-para-area-da-educacao",
+        "codigoIbge": 4305371,
+        "cidade": "Charrua",
+        "uf": "RS",
+        "latitude": -27.9493,
+        "longitude": -52.015,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Charrua — Prefeitura de Charrua - RS abre processo seletivo para área da educação",
+        "orgao": "Prefeitura de Charrua",
+        "titulo": "Prefeitura de Charrua - RS abre processo seletivo para área da educação",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-charrua-rs-abre-processo-seletivo-para-area-da-educacao",
+        "vagas": null,
+        "salarioMaximo": 2825.03,
+        "inscricaoTexto": "Prorrogado até18/12/2026",
+        "inscricaoFim": "2026-12-18"
       }
     ],
     "totalConcursos": 1
@@ -12344,6 +12030,37 @@
     "totalConcursos": 2
   },
   {
+    "codigoIbge": 4314100,
+    "cidade": "Passo Fundo",
+    "uf": "RS",
+    "latitude": -28.2576,
+    "longitude": -52.4091,
+    "concursos": [
+      {
+        "id": "prefeitura-de-passo-fundo-rs-abre-selecao-para-profissionais-de-saude-com-salarios-de-ate-17937:4314100",
+        "concursoId": "prefeitura-de-passo-fundo-rs-abre-selecao-para-profissionais-de-saude-com-salarios-de-ate-17937",
+        "codigoIbge": 4314100,
+        "cidade": "Passo Fundo",
+        "uf": "RS",
+        "latitude": -28.2576,
+        "longitude": -52.4091,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Passo Fundo — Prefeitura de Passo Fundo - RS abre seleção para profissionais de saúde com salários de até R$ 17.937,33",
+        "orgao": "Prefeitura de Passo Fundo",
+        "titulo": "Prefeitura de Passo Fundo - RS abre seleção para profissionais de saúde com salários de até R$ 17.937,33",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passo-fundo-rs-abre-selecao-para-profissionais-de-saude-com-salarios-de-ate-17937",
+        "vagas": 3,
+        "salarioMaximo": 17937.33,
+        "inscricaoTexto": "28/12/2026 a05/01/2027",
+        "inscricaoFim": "2027-01-05"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 4314605,
     "cidade": "Piratini",
     "uf": "RS",
@@ -12468,37 +12185,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 4317301,
-    "cidade": "Santa Vitória do Palmar",
-    "uf": "RS",
-    "latitude": -33.525,
-    "longitude": -53.3717,
-    "concursos": [
-      {
-        "id": "prefeitura-de-santa-vitoria-do-palmar-rs-abre-selecao-para-cadastro-reserva-e-contratacoes-temporarias:4317301",
-        "concursoId": "prefeitura-de-santa-vitoria-do-palmar-rs-abre-selecao-para-cadastro-reserva-e-contratacoes-temporarias",
-        "codigoIbge": 4317301,
-        "cidade": "Santa Vitória do Palmar",
-        "uf": "RS",
-        "latitude": -33.525,
-        "longitude": -53.3717,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Santa Vitória do Palmar — Prefeitura de Santa Vitória do Palmar - RS abre seleção para cadastro reserva e contratações temporárias",
-        "orgao": "Prefeitura de Santa Vitória do Palmar",
-        "titulo": "Prefeitura de Santa Vitória do Palmar - RS abre seleção para cadastro reserva e contratações temporárias",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-vitoria-do-palmar-rs-abre-selecao-para-cadastro-reserva-e-contratacoes-temporarias",
-        "vagas": null,
-        "salarioMaximo": 2572.12,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 4317004,
     "cidade": "Santana da Boa Vista",
     "uf": "RS",
@@ -12577,37 +12263,6 @@
         "salarioMaximo": 19574.72,
         "inscricaoTexto": "29/12/2026",
         "inscricaoFim": "2026-12-29"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 4319505,
-    "cidade": "São Sebastião do Caí",
-    "uf": "RS",
-    "latitude": -29.5885,
-    "longitude": -51.3749,
-    "concursos": [
-      {
-        "id": "prefeitura-de-sao-sebastiao-do-cai-rs-abre-processo-seletivo-para-fiscal-municipal:4319505",
-        "concursoId": "prefeitura-de-sao-sebastiao-do-cai-rs-abre-processo-seletivo-para-fiscal-municipal",
-        "codigoIbge": 4319505,
-        "cidade": "São Sebastião do Caí",
-        "uf": "RS",
-        "latitude": -29.5885,
-        "longitude": -51.3749,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de São Sebastião do Caí — Prefeitura de São Sebastião do Caí - RS abre processo seletivo para Fiscal Municipal",
-        "orgao": "Prefeitura de São Sebastião do Caí",
-        "titulo": "Prefeitura de São Sebastião do Caí - RS abre processo seletivo para Fiscal Municipal",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-sebastiao-do-cai-rs-abre-processo-seletivo-para-fiscal-municipal",
-        "vagas": 1,
-        "salarioMaximo": 3657.02,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -12830,37 +12485,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 4322533,
-    "cidade": "Vale do Sol",
-    "uf": "RS",
-    "latitude": -29.5967,
-    "longitude": -52.6839,
-    "concursos": [
-      {
-        "id": "prefeitura-de-vale-do-sol-rs-abre-selecao-para-monitor-social-com-cadastro-reserva:4322533",
-        "concursoId": "prefeitura-de-vale-do-sol-rs-abre-selecao-para-monitor-social-com-cadastro-reserva",
-        "codigoIbge": 4322533,
-        "cidade": "Vale do Sol",
-        "uf": "RS",
-        "latitude": -29.5967,
-        "longitude": -52.6839,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Vale do Sol — Prefeitura de Vale do Sol - RS abre seleção para Monitor Social com cadastro reserva",
-        "orgao": "Prefeitura de Vale do Sol",
-        "titulo": "Prefeitura de Vale do Sol - RS abre seleção para Monitor Social com cadastro reserva",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vale-do-sol-rs-abre-selecao-para-monitor-social-com-cadastro-reserva",
-        "vagas": null,
-        "salarioMaximo": 1978.83,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 4322525,
     "cidade": "Vale Verde",
     "uf": "RS",
@@ -12918,37 +12542,6 @@
         "salarioMaximo": 8487,
         "inscricaoTexto": "07/01/2027",
         "inscricaoFim": "2027-01-07"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 4322806,
-    "cidade": "Veranópolis",
-    "uf": "RS",
-    "latitude": -28.9312,
-    "longitude": -51.5516,
-    "concursos": [
-      {
-        "id": "prefeitura-de-veranopolis-rs-abre-processo-seletivo-para-area-da-educacao:4322806",
-        "concursoId": "prefeitura-de-veranopolis-rs-abre-processo-seletivo-para-area-da-educacao",
-        "codigoIbge": 4322806,
-        "cidade": "Veranópolis",
-        "uf": "RS",
-        "latitude": -28.9312,
-        "longitude": -51.5516,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Veranópolis — Prefeitura de Veranópolis - RS abre processo seletivo para área da educação",
-        "orgao": "Prefeitura de Veranópolis",
-        "titulo": "Prefeitura de Veranópolis - RS abre processo seletivo para área da educação",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-veranopolis-rs-abre-processo-seletivo-para-area-da-educacao",
-        "vagas": null,
-        "salarioMaximo": 6092.5,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -13140,6 +12733,68 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 4201000,
+    "cidade": "Anita Garibaldi",
+    "uf": "SC",
+    "latitude": -27.6897,
+    "longitude": -51.1271,
+    "concursos": [
+      {
+        "id": "prefeitura-de-anita-garibaldi-sc-abre-processo-seletivo-para-diversos-niveis-de-escolaridade:4201000",
+        "concursoId": "prefeitura-de-anita-garibaldi-sc-abre-processo-seletivo-para-diversos-niveis-de-escolaridade",
+        "codigoIbge": 4201000,
+        "cidade": "Anita Garibaldi",
+        "uf": "SC",
+        "latitude": -27.6897,
+        "longitude": -51.1271,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Anita Garibaldi — Prefeitura de Anita Garibaldi - SC abre processo seletivo para diversos níveis de escolaridade",
+        "orgao": "Prefeitura de Anita Garibaldi",
+        "titulo": "Prefeitura de Anita Garibaldi - SC abre processo seletivo para diversos níveis de escolaridade",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anita-garibaldi-sc-abre-processo-seletivo-para-diversos-niveis-de-escolaridade",
+        "vagas": null,
+        "salarioMaximo": 4668.99,
+        "inscricaoTexto": "23/12/2026 a08/01/2027",
+        "inscricaoFim": "2027-01-08"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4201208,
+    "cidade": "Antônio Carlos",
+    "uf": "SC",
+    "latitude": -27.5191,
+    "longitude": -48.766,
+    "concursos": [
+      {
+        "id": "prefeitura-de-antonio-carlos-sc-abre-processo-seletivo-com-salarios-de-ate-5130:4201208",
+        "concursoId": "prefeitura-de-antonio-carlos-sc-abre-processo-seletivo-com-salarios-de-ate-5130",
+        "codigoIbge": 4201208,
+        "cidade": "Antônio Carlos",
+        "uf": "SC",
+        "latitude": -27.5191,
+        "longitude": -48.766,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Antônio Carlos — Prefeitura de Antônio Carlos - SC abre processo seletivo com salários de até R$ 5.130,63",
+        "orgao": "Prefeitura de Antônio Carlos",
+        "titulo": "Prefeitura de Antônio Carlos - SC abre processo seletivo com salários de até R$ 5.130,63",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-antonio-carlos-sc-abre-processo-seletivo-com-salarios-de-ate-5130",
+        "vagas": null,
+        "salarioMaximo": 5130.63,
+        "inscricaoTexto": "28/12/2026",
+        "inscricaoFim": "2026-12-28"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 4202008,
     "cidade": "Balneário Camboriú",
     "uf": "SC",
@@ -13166,37 +12821,6 @@
         "salarioMaximo": 3768.23,
         "inscricaoTexto": "05/01 a03/02/2027",
         "inscricaoFim": "2027-02-03"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
-    "codigoIbge": 4202099,
-    "cidade": "Barra Bonita",
-    "uf": "SC",
-    "latitude": -26.654,
-    "longitude": -53.44,
-    "concursos": [
-      {
-        "id": "prefeitura-de-barra-bonita-sc-abre-processo-seletivo-para-farmaceutico-com-salario-de-6240:4202099",
-        "concursoId": "prefeitura-de-barra-bonita-sc-abre-processo-seletivo-para-farmaceutico-com-salario-de-6240",
-        "codigoIbge": 4202099,
-        "cidade": "Barra Bonita",
-        "uf": "SC",
-        "latitude": -26.654,
-        "longitude": -53.44,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Barra Bonita — Prefeitura de Barra Bonita - SC abre processo seletivo para farmacêutico com salário de R$ 6.240,38",
-        "orgao": "Prefeitura de Barra Bonita",
-        "titulo": "Prefeitura de Barra Bonita - SC abre processo seletivo para farmacêutico com salário de R$ 6.240,38",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-barra-bonita-sc-abre-processo-seletivo-para-farmaceutico-com-salario-de-6240",
-        "vagas": 1,
-        "salarioMaximo": 6240.38,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
       }
     ],
     "totalConcursos": 1
@@ -13342,9 +12966,30 @@
         "salarioMaximo": 2209.5,
         "inscricaoTexto": "22/12/2026",
         "inscricaoFim": "2026-12-22"
+      },
+      {
+        "id": "prefeitura-de-braco-do-norte-sc-abre-vaga-para-orientador-social:4202800",
+        "concursoId": "prefeitura-de-braco-do-norte-sc-abre-vaga-para-orientador-social",
+        "codigoIbge": 4202800,
+        "cidade": "Braço do Norte",
+        "uf": "SC",
+        "latitude": -28.2681,
+        "longitude": -49.1701,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Secretaria Municipal de Assistência Social de Braço do Norte — Prefeitura de Braço do Norte - SC abre vaga para orientador social",
+        "orgao": "Secretaria Municipal de Assistência Social de Braço do Norte",
+        "titulo": "Prefeitura de Braço do Norte - SC abre vaga para orientador social",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-braco-do-norte-sc-abre-vaga-para-orientador-social",
+        "vagas": 1,
+        "salarioMaximo": 3796.74,
+        "inscricaoTexto": "08/01/2027",
+        "inscricaoFim": "2027-01-08"
       }
     ],
-    "totalConcursos": 1
+    "totalConcursos": 2
   },
   {
     "codigoIbge": 4202859,
@@ -13456,6 +13101,37 @@
         "salarioMaximo": 5130.63,
         "inscricaoTexto": "20/12/2026",
         "inscricaoFim": "2026-12-20"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4204152,
+    "cidade": "Celso Ramos",
+    "uf": "SC",
+    "latitude": -27.6327,
+    "longitude": -51.335,
+    "concursos": [
+      {
+        "id": "camara-de-celso-ramos-sc-abre-concurso-para-controlador-interno:4204152",
+        "concursoId": "camara-de-celso-ramos-sc-abre-concurso-para-controlador-interno",
+        "codigoIbge": 4204152,
+        "cidade": "Celso Ramos",
+        "uf": "SC",
+        "latitude": -27.6327,
+        "longitude": -51.335,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Câmara de Celso Ramos — Câmara de Celso Ramos - SC abre concurso para controlador interno",
+        "orgao": "Câmara de Celso Ramos",
+        "titulo": "Câmara de Celso Ramos - SC abre concurso para controlador interno",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/camara-de-celso-ramos-sc-abre-concurso-para-controlador-interno",
+        "vagas": 1,
+        "salarioMaximo": 2498.49,
+        "inscricaoTexto": "15/01/2027",
+        "inscricaoFim": "2027-01-15"
       }
     ],
     "totalConcursos": 1
@@ -13675,6 +13351,27 @@
     "longitude": -48.5477,
     "concursos": [
       {
+        "id": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros:4205407",
+        "concursoId": "marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "codigoIbge": 4205407,
+        "cidade": "Florianópolis",
+        "uf": "SC",
+        "latitude": -27.5945,
+        "longitude": -48.5477,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "Escola de Aprendizes-Marinheiros de Santa Catarina (EAMSC), em Florianópolis/SC",
+        "orgao": "Marinha do Brasil",
+        "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+        "vagas": 1000,
+        "salarioMaximo": 2505.1,
+        "inscricaoTexto": "25/01 a24/02/2027",
+        "inscricaoFim": "2027-02-24"
+      },
+      {
         "id": "scgas-sc-abre-concurso-publico-com-salarios-de-ate-10-2-mil-em-florianopolis:4205407",
         "concursoId": "scgas-sc-abre-concurso-publico-com-salarios-de-ate-10-2-mil-em-florianopolis",
         "codigoIbge": 4205407,
@@ -13696,7 +13393,7 @@
         "inscricaoFim": "2027-01-15"
       }
     ],
-    "totalConcursos": 1
+    "totalConcursos": 2
   },
   {
     "codigoIbge": 4205605,
@@ -14201,9 +13898,30 @@
         "salarioMaximo": 10581.16,
         "inscricaoTexto": "18/12/2026",
         "inscricaoFim": "2026-12-18"
+      },
+      {
+        "id": "unc-sc-abre-processos-seletivos-para-cargos-de-niveis-medio-e-superior-em-mafra:4210100",
+        "concursoId": "unc-sc-abre-processos-seletivos-para-cargos-de-niveis-medio-e-superior-em-mafra",
+        "codigoIbge": 4210100,
+        "cidade": "Mafra",
+        "uf": "SC",
+        "latitude": -26.1159,
+        "longitude": -49.8086,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "UNC - Universidade do Contestado — UNC - SC abre processos seletivos para cargos de níveis médio e superior em Mafra",
+        "orgao": "UNC - Universidade do Contestado",
+        "titulo": "UNC - SC abre processos seletivos para cargos de níveis médio e superior em Mafra",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/unc-sc-abre-processos-seletivos-para-cargos-de-niveis-medio-e-superior-em-mafra",
+        "vagas": 2,
+        "salarioMaximo": 4637.99,
+        "inscricaoTexto": "02/02/2027",
+        "inscricaoFim": "2027-02-02"
       }
     ],
-    "totalConcursos": 1
+    "totalConcursos": 2
   },
   {
     "codigoIbge": 4210209,
@@ -14232,6 +13950,68 @@
         "salarioMaximo": 5000,
         "inscricaoTexto": "07/01/2027",
         "inscricaoFim": "2027-01-07"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4210308,
+    "cidade": "Major Vieira",
+    "uf": "SC",
+    "latitude": -26.3709,
+    "longitude": -50.3266,
+    "concursos": [
+      {
+        "id": "major-vieira-sc-abre-selecao-com-cinco-vagas-e-cadastro-reserva:4210308",
+        "concursoId": "major-vieira-sc-abre-selecao-com-cinco-vagas-e-cadastro-reserva",
+        "codigoIbge": 4210308,
+        "cidade": "Major Vieira",
+        "uf": "SC",
+        "latitude": -26.3709,
+        "longitude": -50.3266,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Major Vieira — Major Vieira - SC abre seleção com cinco vagas e cadastro reserva",
+        "orgao": "Prefeitura de Major Vieira",
+        "titulo": "Major Vieira - SC abre seleção com cinco vagas e cadastro reserva",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/major-vieira-sc-abre-selecao-com-cinco-vagas-e-cadastro-reserva",
+        "vagas": 5,
+        "salarioMaximo": 23087.45,
+        "inscricaoTexto": "21/12/2026 a11/01/2027",
+        "inscricaoFim": "2027-01-11"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 4210407,
+    "cidade": "Maracajá",
+    "uf": "SC",
+    "latitude": -28.8463,
+    "longitude": -49.4605,
+    "concursos": [
+      {
+        "id": "prefeitura-de-maracaja-sc-abre-processo-seletivo-com-29-vagas-e-salarios-de-ate-9807:4210407",
+        "concursoId": "prefeitura-de-maracaja-sc-abre-processo-seletivo-com-29-vagas-e-salarios-de-ate-9807",
+        "codigoIbge": 4210407,
+        "cidade": "Maracajá",
+        "uf": "SC",
+        "latitude": -28.8463,
+        "longitude": -49.4605,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Maracajá — Prefeitura de Maracajá - SC abre processo seletivo com 29 vagas e salários de até R$ 9.807,87",
+        "orgao": "Prefeitura de Maracajá",
+        "titulo": "Prefeitura de Maracajá - SC abre processo seletivo com 29 vagas e salários de até R$ 9.807,87",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maracaja-sc-abre-processo-seletivo-com-29-vagas-e-salarios-de-ate-9807",
+        "vagas": 29,
+        "salarioMaximo": 9807.87,
+        "inscricaoTexto": "04/01/2027",
+        "inscricaoFim": "2027-01-04"
       }
     ],
     "totalConcursos": 1
@@ -14599,37 +14379,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 4214300,
-    "cidade": "Rancho Queimado",
-    "uf": "SC",
-    "latitude": -27.6727,
-    "longitude": -49.0191,
-    "concursos": [
-      {
-        "id": "prefeitura-de-rancho-queimado-sc-abre-selecao-para-condutor-de-ambulancia:4214300",
-        "concursoId": "prefeitura-de-rancho-queimado-sc-abre-selecao-para-condutor-de-ambulancia",
-        "codigoIbge": 4214300,
-        "cidade": "Rancho Queimado",
-        "uf": "SC",
-        "latitude": -27.6727,
-        "longitude": -49.0191,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Rancho Queimado — Prefeitura de Rancho Queimado - SC abre seleção para condutor de ambulância",
-        "orgao": "Prefeitura de Rancho Queimado",
-        "titulo": "Prefeitura de Rancho Queimado - SC abre seleção para condutor de ambulância",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rancho-queimado-sc-abre-selecao-para-condutor-de-ambulancia",
-        "vagas": 1,
-        "salarioMaximo": 2891.4,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 4215075,
     "cidade": "Riqueza",
     "uf": "SC",
@@ -14923,7 +14672,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-vagas-para-niveis-tecnico-e-superior-na-saude",
         "vagas": 3,
         "salarioMaximo": 22843.97,
-        "inscricaoTexto": "18 a27/12/2026",
+        "inscricaoTexto": "27/12/2026",
         "inscricaoFim": "2026-12-27"
       }
     ],
@@ -15209,37 +14958,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 2806107,
-    "cidade": "Rosário do Catete",
-    "uf": "SE",
-    "latitude": -10.6904,
-    "longitude": -37.0357,
-    "concursos": [
-      {
-        "id": "prefeitura-de-rosario-do-catete-se-abre-processo-seletivo-com-67-vagas-para-diversas-areas-na-educacao:2806107",
-        "concursoId": "prefeitura-de-rosario-do-catete-se-abre-processo-seletivo-com-67-vagas-para-diversas-areas-na-educacao",
-        "codigoIbge": 2806107,
-        "cidade": "Rosário do Catete",
-        "uf": "SE",
-        "latitude": -10.6904,
-        "longitude": -37.0357,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Semed - Secretaria Municipal de Educação de Rosário do Catete — Prefeitura de Rosário do Catete - SE abre processo seletivo com 67 vagas para diversas áreas na educação",
-        "orgao": "Semed - Secretaria Municipal de Educação de Rosário do Catete",
-        "titulo": "Prefeitura de Rosário do Catete - SE abre processo seletivo com 67 vagas para diversas áreas na educação",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rosario-do-catete-se-abre-processo-seletivo-com-67-vagas-para-diversas-areas-na-educacao",
-        "vagas": 67,
-        "salarioMaximo": 5130.63,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3500204,
     "cidade": "Adolfo",
     "uf": "SP",
@@ -15468,37 +15186,6 @@
     "totalConcursos": 2
   },
   {
-    "codigoIbge": 3502705,
-    "cidade": "Apiaí",
-    "uf": "SP",
-    "latitude": -24.5108,
-    "longitude": -48.8443,
-    "concursos": [
-      {
-        "id": "prefeitura-de-apiai-sp-abre-processo-seletivo-com-105-vagas-para-niveis-medio:3502705",
-        "concursoId": "prefeitura-de-apiai-sp-abre-processo-seletivo-com-105-vagas-para-niveis-medio",
-        "codigoIbge": 3502705,
-        "cidade": "Apiaí",
-        "uf": "SP",
-        "latitude": -24.5108,
-        "longitude": -48.8443,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura da Estância Turística de Apiaí — Prefeitura de Apiaí - SP abre processo seletivo com 105 vagas para níveis médio",
-        "orgao": "Prefeitura da Estância Turística de Apiaí",
-        "titulo": "Prefeitura de Apiaí - SP abre processo seletivo com 105 vagas para níveis médio",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-apiai-sp-abre-processo-seletivo-com-105-vagas-para-niveis-medio",
-        "vagas": 105,
-        "salarioMaximo": 1797.54,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3502804,
     "cidade": "Araçatuba",
     "uf": "SP",
@@ -15592,6 +15279,37 @@
     "totalConcursos": 1
   },
   {
+    "codigoIbge": 3503604,
+    "cidade": "Areiópolis",
+    "uf": "SP",
+    "latitude": -22.6672,
+    "longitude": -48.6681,
+    "concursos": [
+      {
+        "id": "prefeitura-de-areiopolis-sp-abre-processo-seletivo-com-16-vagas-e-salarios-de-ate-5130:3503604",
+        "concursoId": "prefeitura-de-areiopolis-sp-abre-processo-seletivo-com-16-vagas-e-salarios-de-ate-5130",
+        "codigoIbge": 3503604,
+        "cidade": "Areiópolis",
+        "uf": "SP",
+        "latitude": -22.6672,
+        "longitude": -48.6681,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Areiópolis — Prefeitura de Areiópolis - SP abre processo seletivo com 16 vagas e salários de até R$ 5.130,63",
+        "orgao": "Prefeitura de Areiópolis",
+        "titulo": "Prefeitura de Areiópolis - SP abre processo seletivo com 16 vagas e salários de até R$ 5.130,63",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-areiopolis-sp-abre-processo-seletivo-com-16-vagas-e-salarios-de-ate-5130",
+        "vagas": 16,
+        "salarioMaximo": 5130.63,
+        "inscricaoTexto": "23/12/2026",
+        "inscricaoFim": "2026-12-23"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 3505609,
     "cidade": "Barrinha",
     "uf": "SP",
@@ -15668,7 +15386,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-medicos-com-salarios-de-ate-4934-em-bauru",
         "vagas": 12,
         "salarioMaximo": 4934.38,
-        "inscricaoTexto": "18 a27/12/2026",
+        "inscricaoTexto": "27/12/2026",
         "inscricaoFim": "2026-12-27"
       },
       {
@@ -15689,7 +15407,7 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/famesp-sp-anuncia-7-vagas-e-cadastro-reserva-com-salarios-de-ate-2456-em-bauru",
         "vagas": 7,
         "salarioMaximo": 2456.27,
-        "inscricaoTexto": "18 a27/12/2026",
+        "inscricaoTexto": "27/12/2026",
         "inscricaoFim": "2026-12-27"
       },
       {
@@ -15786,27 +15504,6 @@
     "longitude": -48.4437,
     "concursos": [
       {
-        "id": "famesp-sp-abre-processos-seletivos-para-medicos-e-psicologos:3507506",
-        "concursoId": "famesp-sp-abre-processos-seletivos-para-medicos-e-psicologos",
-        "codigoIbge": 3507506,
-        "cidade": "Botucatu",
-        "uf": "SP",
-        "latitude": -22.8837,
-        "longitude": -48.4437,
-        "tipoLocalidade": "lotacao",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Em Botucatu (SP), a Fundação para o Desenvolvimento Médico e Hospitalar (FAMESP) abriu dois processos seletivos para preencher duas vagas, com possibilidade de convocação para outras que surgirem durante a validade das seleções.",
-        "orgao": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",
-        "titulo": "FAMESP - SP abre processos seletivos para médicos e psicólogos",
-        "status": "aberto",
-        "tipoSelecao": "processo_seletivo",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-medicos-e-psicologos",
-        "vagas": 2,
-        "salarioMaximo": 6077.09,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
-      {
         "id": "famesp-sp-abre-oito-processos-seletivos-com-salarios-de-ate-6577-em-bauru-e-botucatu:3507506",
         "concursoId": "famesp-sp-abre-oito-processos-seletivos-com-salarios-de-ate-6577-em-bauru-e-botucatu",
         "codigoIbge": 3507506,
@@ -15824,11 +15521,11 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-oito-processos-seletivos-com-salarios-de-ate-6577-em-bauru-e-botucatu",
         "vagas": 8,
         "salarioMaximo": 6577.1,
-        "inscricaoTexto": "18 a27/12/2026",
+        "inscricaoTexto": "27/12/2026",
         "inscricaoFim": "2026-12-27"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3507902,
@@ -16319,37 +16016,6 @@
     "totalConcursos": 1
   },
   {
-    "codigoIbge": 3513504,
-    "cidade": "Cubatão",
-    "uf": "SP",
-    "latitude": -23.8911,
-    "longitude": -46.424,
-    "concursos": [
-      {
-        "id": "prefeitura-de-cubatao-sp-abre-concurso-publico-para-assistente-social:3513504",
-        "concursoId": "prefeitura-de-cubatao-sp-abre-concurso-publico-para-assistente-social",
-        "codigoIbge": 3513504,
-        "cidade": "Cubatão",
-        "uf": "SP",
-        "latitude": -23.8911,
-        "longitude": -46.424,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura de Cubatão — Prefeitura de Cubatão - SP abre concurso público para assistente social",
-        "orgao": "Prefeitura de Cubatão",
-        "titulo": "Prefeitura de Cubatão - SP abre concurso público para assistente social",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cubatao-sp-abre-concurso-publico-para-assistente-social",
-        "vagas": null,
-        "salarioMaximo": 5565,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      }
-    ],
-    "totalConcursos": 1
-  },
-  {
     "codigoIbge": 3513900,
     "cidade": "Divinolândia",
     "uf": "SP",
@@ -16630,6 +16296,37 @@
     "totalConcursos": 2
   },
   {
+    "codigoIbge": 3516200,
+    "cidade": "Franca",
+    "uf": "SP",
+    "latitude": -20.5352,
+    "longitude": -47.4039,
+    "concursos": [
+      {
+        "id": "prefeitura-de-franca-sp-abre-concursos-publicos-para-cadastro-reserva-em-diversas-areas:3516200",
+        "concursoId": "prefeitura-de-franca-sp-abre-concursos-publicos-para-cadastro-reserva-em-diversas-areas",
+        "codigoIbge": 3516200,
+        "cidade": "Franca",
+        "uf": "SP",
+        "latitude": -20.5352,
+        "longitude": -47.4039,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Franca — Prefeitura de Franca - SP abre concursos públicos para cadastro reserva em diversas áreas",
+        "orgao": "Prefeitura de Franca",
+        "titulo": "Prefeitura de Franca - SP abre concursos públicos para cadastro reserva em diversas áreas",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-franca-sp-abre-concursos-publicos-para-cadastro-reserva-em-diversas-areas",
+        "vagas": null,
+        "salarioMaximo": 6431.85,
+        "inscricaoTexto": "18/01/2027",
+        "inscricaoFim": "2027-01-18"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
     "codigoIbge": 3518404,
     "cidade": "Guaratinguetá",
     "uf": "SP",
@@ -16784,6 +16481,37 @@
       }
     ],
     "totalConcursos": 2
+  },
+  {
+    "codigoIbge": 3519006,
+    "cidade": "Herculândia",
+    "uf": "SP",
+    "latitude": -22.0038,
+    "longitude": -50.3907,
+    "concursos": [
+      {
+        "id": "prefeitura-de-herculandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis:3519006",
+        "concursoId": "prefeitura-de-herculandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis",
+        "codigoIbge": 3519006,
+        "cidade": "Herculândia",
+        "uf": "SP",
+        "latitude": -22.0038,
+        "longitude": -50.3907,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Herculândia — Prefeitura de Herculândia - SP abre processo seletivo para cadastro reserva em diversos níveis",
+        "orgao": "Prefeitura de Herculândia",
+        "titulo": "Prefeitura de Herculândia - SP abre processo seletivo para cadastro reserva em diversos níveis",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-herculandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis",
+        "vagas": null,
+        "salarioMaximo": 3855.68,
+        "inscricaoTexto": "21 a30/12/2026",
+        "inscricaoFim": "2026-12-30"
+      }
+    ],
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3519907,
@@ -17300,27 +17028,6 @@
     "longitude": -46.7916,
     "concursos": [
       {
-        "id": "camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060:3534401",
-        "concursoId": "camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060",
-        "codigoIbge": 3534401,
-        "cidade": "Osasco",
-        "uf": "SP",
-        "latitude": -23.5324,
-        "longitude": -46.7916,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Câmara de Osasco — Câmara de Osasco - SP abre concurso com salários de até R$ 14.060,34",
-        "orgao": "Câmara de Osasco",
-        "titulo": "Câmara de Osasco - SP abre concurso com salários de até R$ 14.060,34",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060",
-        "vagas": 5,
-        "salarioMaximo": 14060.34,
-        "inscricaoTexto": "04/01/2027",
-        "inscricaoFim": "2027-01-04"
-      },
-      {
         "id": "prefeitura-de-osasco-sp-abre-concurso-com-107-vagas-e-salarios-de-ate-8856:3534401",
         "concursoId": "prefeitura-de-osasco-sp-abre-concurso-com-107-vagas-e-salarios-de-ate-8856",
         "codigoIbge": 3534401,
@@ -17340,6 +17047,27 @@
         "salarioMaximo": 8856.7,
         "inscricaoTexto": "18/01/2027",
         "inscricaoFim": "2027-01-18"
+      },
+      {
+        "id": "camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060:3534401",
+        "concursoId": "camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060",
+        "codigoIbge": 3534401,
+        "cidade": "Osasco",
+        "uf": "SP",
+        "latitude": -23.5324,
+        "longitude": -46.7916,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Câmara de Osasco — Câmara de Osasco - SP abre concurso com salários de até R$ 14.060,34",
+        "orgao": "Câmara de Osasco",
+        "titulo": "Câmara de Osasco - SP abre concurso com salários de até R$ 14.060,34",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060",
+        "vagas": 5,
+        "salarioMaximo": 14060.34,
+        "inscricaoTexto": "04/01/2027",
+        "inscricaoFim": "2027-01-04"
       }
     ],
     "totalConcursos": 2
@@ -17402,6 +17130,37 @@
         "salarioMaximo": 13951.68,
         "inscricaoTexto": "29/12/2026",
         "inscricaoFim": "2026-12-29"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 3536802,
+    "cidade": "Pedra Bela",
+    "uf": "SP",
+    "latitude": -22.7902,
+    "longitude": -46.4455,
+    "concursos": [
+      {
+        "id": "prefeitura-de-pedra-bela-sp-abre-processo-seletivo-com-20-vagas-temporarias:3536802",
+        "concursoId": "prefeitura-de-pedra-bela-sp-abre-processo-seletivo-com-20-vagas-temporarias",
+        "codigoIbge": 3536802,
+        "cidade": "Pedra Bela",
+        "uf": "SP",
+        "latitude": -22.7902,
+        "longitude": -46.4455,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Pedra Bela — Prefeitura de Pedra Bela - SP abre processo seletivo com 20 vagas temporárias",
+        "orgao": "Prefeitura de Pedra Bela",
+        "titulo": "Prefeitura de Pedra Bela - SP abre processo seletivo com 20 vagas temporárias",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedra-bela-sp-abre-processo-seletivo-com-20-vagas-temporarias",
+        "vagas": 20,
+        "salarioMaximo": 3797.67,
+        "inscricaoTexto": "21/12/2026 a05/01/2027",
+        "inscricaoFim": "2027-01-05"
       }
     ],
     "totalConcursos": 1
@@ -17744,9 +17503,30 @@
         "salarioMaximo": 12023.52,
         "inscricaoTexto": "Prorrogado até11/01/2027",
         "inscricaoFim": "2027-01-11"
+      },
+      {
+        "id": "ciop-sp-abre-concurso-publico-com-40-vagas-de-nivel-medio-em-presidente-prudente:3541406",
+        "concursoId": "ciop-sp-abre-concurso-publico-com-40-vagas-de-nivel-medio-em-presidente-prudente",
+        "codigoIbge": 3541406,
+        "cidade": "Presidente Prudente",
+        "uf": "SP",
+        "latitude": -22.1207,
+        "longitude": -51.3925,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "CIOP - Consórcio Intermunicipal do Oeste Paulista — CIOP - SP abre concurso público com 40 vagas de nível médio em Presidente Prudente",
+        "orgao": "CIOP - Consórcio Intermunicipal do Oeste Paulista",
+        "titulo": "CIOP - SP abre concurso público com 40 vagas de nível médio em Presidente Prudente",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/ciop-sp-abre-concurso-publico-com-40-vagas-de-nivel-medio-em-presidente-prudente",
+        "vagas": 40,
+        "salarioMaximo": 1833.32,
+        "inscricaoTexto": "03/01/2027",
+        "inscricaoFim": "2027-01-03"
       }
     ],
-    "totalConcursos": 1
+    "totalConcursos": 2
   },
   {
     "codigoIbge": 3541505,
@@ -17942,27 +17722,6 @@
     "longitude": -46.9178,
     "concursos": [
       {
-        "id": "prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de-3587:3547304",
-        "concursoId": "prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de-3587",
-        "codigoIbge": 3547304,
-        "cidade": "Santana de Parnaíba",
-        "uf": "SP",
-        "latitude": -23.4439,
-        "longitude": -46.9178,
-        "tipoLocalidade": "nome_orgao_ou_titulo",
-        "confiancaLocalidade": "alta",
-        "contextoLocalidade": "Prefeitura do Município de Santana de Parnaíba — Prefeitura de Santana de Parnaíba - SP abre concurso público com salários de R$ 3.587,62",
-        "orgao": "Prefeitura do Município de Santana de Parnaíba",
-        "titulo": "Prefeitura de Santana de Parnaíba - SP abre concurso público com salários de R$ 3.587,62",
-        "status": "aberto",
-        "tipoSelecao": "concurso_publico",
-        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de-3587",
-        "vagas": 24,
-        "salarioMaximo": 3587.62,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
-      },
-      {
         "id": "prefeitura-de-santana-de-parnaiba-sp-abre-concurso-para-medicos-com-14-vagas-e-cadastro-reserva:3547304",
         "concursoId": "prefeitura-de-santana-de-parnaiba-sp-abre-concurso-para-medicos-com-14-vagas-e-cadastro-reserva",
         "codigoIbge": 3547304,
@@ -17984,7 +17743,38 @@
         "inscricaoFim": "2027-01-14"
       }
     ],
-    "totalConcursos": 2
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 3548401,
+    "cidade": "Santópolis do Aguapeí",
+    "uf": "SP",
+    "latitude": -21.6376,
+    "longitude": -50.5044,
+    "concursos": [
+      {
+        "id": "prefeitura-de-santopolis-do-aguapei-sp-abre-concurso-e-processo-seletivo-para-diversos-cargos:3548401",
+        "concursoId": "prefeitura-de-santopolis-do-aguapei-sp-abre-concurso-e-processo-seletivo-para-diversos-cargos",
+        "codigoIbge": 3548401,
+        "cidade": "Santópolis do Aguapeí",
+        "uf": "SP",
+        "latitude": -21.6376,
+        "longitude": -50.5044,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de Santópolis do Aguapeí — Prefeitura de Santópolis do Aguapeí - SP abre concurso e processo seletivo para diversos cargos",
+        "orgao": "Prefeitura de Santópolis do Aguapeí",
+        "titulo": "Prefeitura de Santópolis do Aguapeí - SP abre concurso e processo seletivo para diversos cargos",
+        "status": "aberto",
+        "tipoSelecao": "processo_seletivo",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santopolis-do-aguapei-sp-abre-concurso-e-processo-seletivo-para-diversos-cargos",
+        "vagas": 2,
+        "salarioMaximo": 3708.83,
+        "inscricaoTexto": "21/12/2026 a09/01/2027",
+        "inscricaoFim": "2027-01-09"
+      }
+    ],
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3548500,
@@ -18068,6 +17858,37 @@
       }
     ],
     "totalConcursos": 2
+  },
+  {
+    "codigoIbge": 3549003,
+    "cidade": "São Francisco",
+    "uf": "SP",
+    "latitude": -20.3623,
+    "longitude": -50.6952,
+    "concursos": [
+      {
+        "id": "prefeitura-de-sao-francisco-sp-abre-concurso-com-salarios-de-ate-12719:3549003",
+        "concursoId": "prefeitura-de-sao-francisco-sp-abre-concurso-com-salarios-de-ate-12719",
+        "codigoIbge": 3549003,
+        "cidade": "São Francisco",
+        "uf": "SP",
+        "latitude": -20.3623,
+        "longitude": -50.6952,
+        "tipoLocalidade": "nome_orgao_ou_titulo",
+        "confiancaLocalidade": "alta",
+        "contextoLocalidade": "Prefeitura de São Francisco — Prefeitura de São Francisco - SP abre concurso com salários de até R$ 12.719,44",
+        "orgao": "Prefeitura de São Francisco",
+        "titulo": "Prefeitura de São Francisco - SP abre concurso com salários de até R$ 12.719,44",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-francisco-sp-abre-concurso-com-salarios-de-ate-12719",
+        "vagas": 8,
+        "salarioMaximo": 12719.44,
+        "inscricaoTexto": "21/12/2026 a12/01/2027",
+        "inscricaoFim": "2027-01-12"
+      }
+    ],
+    "totalConcursos": 1
   },
   {
     "codigoIbge": 3549805,
@@ -18212,6 +18033,27 @@
     "longitude": -46.6395,
     "concursos": [
       {
+        "id": "receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921:3550308",
+        "concursoId": "receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
+        "codigoIbge": 3550308,
+        "cidade": "São Paulo",
+        "uf": "SP",
+        "latitude": -23.5329,
+        "longitude": -46.6395,
+        "tipoLocalidade": "mencao",
+        "confiancaLocalidade": "baixa",
+        "contextoLocalidade": "A segunda etapa inclui curso de formação profissional presencial em São Paulo (SP) e investigação social.",
+        "orgao": "RFB - Secretaria Especial da Receita Federal do Brasil",
+        "titulo": "Receita Federal do Brasil - Concurso abre 146 vagas para Auditor e Analista com salários de até R$ 22.921,71",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
+        "vagas": 146,
+        "salarioMaximo": 22921.71,
+        "inscricaoTexto": "21/12/2026 a04/02/2027",
+        "inscricaoFim": "2027-02-04"
+      },
+      {
         "id": "coren-sp-abre-concurso-com-76-vagas-e-salarios-de-ate-10692:3550308",
         "concursoId": "coren-sp-abre-concurso-com-76-vagas-e-salarios-de-ate-10692",
         "codigoIbge": 3550308,
@@ -18250,8 +18092,8 @@
         "urlPCI": "https://www.pciconcursos.com.br/noticias/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070",
         "vagas": 190,
         "salarioMaximo": 12070,
-        "inscricaoTexto": "17/12/2026",
-        "inscricaoFim": "2026-12-17"
+        "inscricaoTexto": "Prorrogado até21/12/2026",
+        "inscricaoFim": "2026-12-21"
       },
       {
         "id": "cetesb-sp-abre-concursos-publicos-para-diversos-cargos:3550308",
@@ -18380,7 +18222,7 @@
         "inscricaoFim": "2027-01-07"
       }
     ],
-    "totalConcursos": 8
+    "totalConcursos": 9
   },
   {
     "codigoIbge": 3550605,
@@ -18771,6 +18613,68 @@
         "salarioMaximo": 4510.8,
         "inscricaoTexto": "03/01/2027",
         "inscricaoFim": "2027-01-03"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1702109,
+    "cidade": "Araguaína",
+    "uf": "TO",
+    "latitude": -7.19238,
+    "longitude": -48.2044,
+    "concursos": [
+      {
+        "id": "policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior:1702109",
+        "concursoId": "policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+        "codigoIbge": 1702109,
+        "cidade": "Araguaína",
+        "uf": "TO",
+        "latitude": -7.19238,
+        "longitude": -48.2044,
+        "tipoLocalidade": "prova",
+        "confiancaLocalidade": "media",
+        "contextoLocalidade": "As provas objetiva e discursiva para delegado e perito oficial estão previstas para 18 de abril de 2027, em Araguaína, Gurupi e Palmas.",
+        "orgao": "PCTO - Polícia Civil do Estado do Tocantins",
+        "titulo": "Polícia Civil do Estado do Tocantins (PCTO) abre 452 vagas para nível superior",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+        "vagas": 452,
+        "salarioMaximo": 21901.7,
+        "inscricaoTexto": "11/01 a01/02/2027",
+        "inscricaoFim": "2027-02-01"
+      }
+    ],
+    "totalConcursos": 1
+  },
+  {
+    "codigoIbge": 1709500,
+    "cidade": "Gurupi",
+    "uf": "TO",
+    "latitude": -11.7279,
+    "longitude": -49.068,
+    "concursos": [
+      {
+        "id": "policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior:1709500",
+        "concursoId": "policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+        "codigoIbge": 1709500,
+        "cidade": "Gurupi",
+        "uf": "TO",
+        "latitude": -11.7279,
+        "longitude": -49.068,
+        "tipoLocalidade": "prova",
+        "confiancaLocalidade": "media",
+        "contextoLocalidade": "As provas objetiva e discursiva para delegado e perito oficial estão previstas para 18 de abril de 2027, em Araguaína, Gurupi e Palmas.",
+        "orgao": "PCTO - Polícia Civil do Estado do Tocantins",
+        "titulo": "Polícia Civil do Estado do Tocantins (PCTO) abre 452 vagas para nível superior",
+        "status": "aberto",
+        "tipoSelecao": "concurso_publico",
+        "urlPCI": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+        "vagas": 452,
+        "salarioMaximo": 21901.7,
+        "inscricaoTexto": "11/01 a01/02/2027",
+        "inscricaoFim": "2027-02-01"
       }
     ],
     "totalConcursos": 1
